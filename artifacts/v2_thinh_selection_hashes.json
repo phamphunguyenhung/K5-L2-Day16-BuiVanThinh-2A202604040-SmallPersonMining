@@ -1,0 +1,33 @@
+{
+  "_meta": {
+    "status": "ACTIVE_SSOT",
+    "ttl": "permanent",
+    "owner": "A07",
+    "created": "2026-11-30",
+    "expires": "never"
+  },
+  "timestamp_utc": "2026-11-30T09:41:16Z",
+  "method": "M04_SAHI_t224",
+  "hashes": {
+    "artifacts/v2_thinh_baseline_locked.csv": "e3a86137a700869d0b2df6eb1098b76c3d17638524bf8020a7c06efa9335dad2",
+    "artifacts/v2_thinh_proposed_locked.csv": "52c8f1bcf687af6a2bef1c208f8727ec1f4e0fa2abc5ad6024d1c42bb647a104",
+    "artifacts/v2_thinh_pool_preds.json": "b9f8a5f4c9450f965329edf29db8b983df117f101573392e1d7f599fd3985c9a",
+    "artifacts/v2_thinh_frozen_protocol.json": "e3a6c3872f929390d8fca59fa47a851313f1972a284da7eaaa66e91854e9d13d"
+  },
+  "verification": {
+    "pool_count": 150,
+    "k": 30,
+    "baseline_unique_count": 30,
+    "proposed_unique_count": 30,
+    "overlap_count": 7,
+    "overlap_image_ids": [
+      125572,
+      188465,
+      239274,
+      254814,
+      266981,
+      282037,
+      432898
+    ]
+  }
+}
