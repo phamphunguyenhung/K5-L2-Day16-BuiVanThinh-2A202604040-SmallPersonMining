@@ -167,3 +167,32 @@ python -m unittest discover -s tests -v
 | **Bùi Văn Thịnh** *(Trưởng nhóm)* | `2A202604040` · `@buivanthinhtxt-del` | Nghiên cứu tài liệu COCO/SAHI (`docs/RESEARCH.md`), tải & tách 200 ảnh (`src/download_coco.py`, `src/split_data.py`), kiểm tra bản quyền `data_manifest.csv` (200/200 `allowed`), phân tích tương quan DEV (`src/correlation.py`, `reports/CORRELATION.md`). |
 | **Phạm Phú Nguyễn Hưng** | `2A202604062` · `@phamphunguyenhung` | Thiết kế giao thức chống rò rỉ (`docs/PROTOCOL.md`), chạy `yolo26n-seg` & SAHI-480 (`src/detect.py`, `src/mine.py`), khóa SHA-256 Top-30 (`src/select.py`, commit `783aabb`), kiểm định `src/verify.py`, hoàn thiện `submission.json`, `reports/EXPERIMENT_RESULTS.md`, `reports/DATA_LEAKAGE_AUDIT.md`, `docs/HOW_IT_WORKS.md`, `README.md`. |
 | **Bảo** | *Cần xác minh MSSV* · `@baodu1204` | Chuẩn bị pipeline xuất CVAT XML 1.1 (`src/cvat_export.py`, `src/build_cvat_bundle.py`), tạo 4 ảnh minh chứng (`evidence/screenshots/`), phân tích ca sai `image_id=225670`. **Trạng thái hiện tại:** Đang chờ làm mới token CVAT (`401`) và hoàn tất rà soát thủ công 53 frame (`PENDING_BAO_REVIEW`); MSSV đầy đủ được giữ nguyên trạng thái *cần xác minh*. |
+
+---
+
+## Protocol V2 (`PedMine` — M38 Framework)
+
+> **Nhánh nghiên cứu:** `research/protocol-v2` · **Trạng thái hiện tại:** Hoàn tất hạ tầng kiểm định **DEV-only** (`N=40`), Data Quality Gate 9 bước, và benchmark GPU thực đo (`Quadro P1000`); **V2 POOL đang chờ** bộ dữ liệu độc lập mới từ trưởng nhóm **Bùi Văn Thịnh** (*cấm tuyệt đối tái sử dụng V1 POOL đã mở nhãn*).
+>
+> **Tài liệu cốt lõi V2:** [docs/BEGINNER_EXPLANATION.md](docs/BEGINNER_EXPLANATION.md) *(Dễ hiểu cho 3 thành viên)* · [docs/PROTOCOL_V2.md](docs/PROTOCOL_V2.md) *(Đặc tả đầy đủ)* · [docs/EXPERIMENT_DESIGN.md](docs/EXPERIMENT_DESIGN.md) *(Thiết kế M38 & Cascade)* · [docs/METRIC_DICTIONARY.md](docs/METRIC_DICTIONARY.md) · [reports/DATASET_ACCEPTANCE_V2.md](reports/DATASET_ACCEPTANCE_V2.md) · [reports/DATA_LEAKAGE_AUDIT_V2.md](reports/DATA_LEAKAGE_AUDIT_V2.md)
+
+### 4 Thẻ KPI Cốt lõi (Observed V1 POOL PoC & V2 DEV Benchmarks)
+
+| `Yield@30` *(V1 POOL PoC)* | `FN Recovery` *(V2 DEV, 18 hộp FN)* | `p50 ms` *(Quadro P1000 DEV)* | `FN/hour` *(45s/ảnh, K=30)* |
+| :---: | :---: | :---: | :---: |
+| **`43.33%`** (`13/30` ảnh)<br>**`+30.00 pp`** (**`3.25×`** vs Baseline `13.33%`)<br>*(V2 POOL chờ dữ liệu mới)* | **`38.9%`** (`7/18`) @ `High-Res 1280` (`0` ảnh FP)<br>**`50.0%`** (`9/18`) @ `SAHI-224` · **`55.6%`** (`10/18`) @ `SAHI-160 c=0.15`<br>*(Baseline `640` bỏ sót `18/23 = 78.26%`)* | **`24.0 ms`** (`640` 1-pass)<br>**`25.5 ms`** (`lowconf 0.05`) · **`65.1 ms`** (`1280`, $\rho=0.9148$)<br>**`50.4 ms`** (`SAHI-480`) · **`294.9 ms`** (`SAHI-224`) | **`34.67` ảnh lỗi/giờ** (`3.25×` vs `10.67` Baseline)<br>Mô phỏng `300` ảnh: **`3.75 giờ`** duyệt tay vs **`22.5 phút`** (`K=30`) |
+
+### Nâng cấp Chính của Protocol V2 (`configs/protocol_v2.yaml`)
+
+- **Data Quality Gate 9 bước (`src/protocol/dataset_contract.py`):** Kiểm tra toàn vẹn tệp, PIL, bản quyền, trùng lặp SHA-256/`pHash`, chồng chéo DEV–POOL, chặn `100%` ảnh trùng V1 (`cross_version_overlap=0`), kiểm tra `public_pool/` sạch GT, và siết phân bố DEV (`coverage >= 0.20`, `concentration <= 0.35`).
+- **6-Bin Taxonomy & Matching Chuẩn hóa (`src/protocol/matching.py`):** Phân tầng `ultra_tiny [0,8)`, `tiny [8,16)`, `small [16,24)`, `upper_small [24,32)`, `medium [32,64)`, `large [64,∞)`; bắt buộc ghép 1-1 toàn bộ `person` **trước** khi lọc `< 32 px`, đối chiếu chéo `greedy_conf` vs `hungarian`.
+- **Đánh giá Đa chiều M38 (`src/metrics/evaluator.py`, `M00..M07`):** Đo đồng thời **Mining Quality** (`Yield@K`, `Delta Yield`, `Lift@K`, `AP Ranking`, `Spearman rho`, `FN Recovery`), **Compute Cost** (`p50/p95 ms`, `VRAM`, `tiles`), và **Annotation Efficiency** (`verified_discoveries_per_hour`, `images_per_discovery`).
+
+### 5 Điểm Nhấn Hỏi–Đáp Bảo vệ (5 Defense Q&A Highlights)
+
+1. **Nỗi đau dữ liệu FN:** Trong AI pre-labeling, lỗi vẽ nhầm (FP) chỉ mất 2 giây để xóa, nhưng lỗi bỏ sót người nhỏ `< 32 px` (FN) để lại vùng ảnh trống trơn khiến người duyệt dễ bỏ qua; `yolo26n-seg` (`imgsz=640`) bỏ sót tới **`78.26%` (`18/23`)** người nhỏ trên DEV (và **`100%`** ở bin `< 8 px`).
+2. **Dữ liệu sạch & Không leakage:** Tách cứng DEV/POOL, kiểm tra bản quyền `200/200` mẫu, khử trùng lặp SHA-256 + `pHash`, khóa SHA-256 trước khi mở GT V1 (`783aabb`), và sang V2 chạy **DEV-only** (`assert_dev_only()`), cấm dùng lại V1 POOL trong lúc chờ bộ dữ liệu mới của Thịnh vượt qua 9/9 cổng Quality Gate.
+3. **Lý do chọn `yolo26n-seg`:** Đây là mô hình mục tiêu cố định cực nhẹ (`24.0 ms/ảnh`, `122.9 MB` VRAM trên Quadro P1000) dùng cho thực tế; PedMine không thay thế mô hình đích mà dùng chính nó ở góc nhìn phóng đại/bất đồng chi phí thấp để phát hiện điểm mù `< 32 px` gửi về CVAT sửa nhãn.
+4. **Ưu điểm Protocol V2:** Bổ sung Data Quality Gate 9 bước (phát hiện V1 DEV mới đạt `15%` coverage và `39.1%` concentration), matching 6-bin không tái sử dụng hộp, thước đo đa chiều M38 (chứng minh `imgsz=1280` đạt $\rho=0.9148$ chỉ trong `65.1 ms` thay vì đốt `485 ms` cho `SAHI-160`), và thiết kế **Cascade + Exploration Quota** tránh thiên lệch điểm mù.
+5. **PoC & Mô phỏng 300 ảnh (`3.75 giờ`):** Ở định mức `45 giây/ảnh`, rà soát toàn bộ `300` ảnh tốn **`3.75 giờ`**, trong khi chọn Top-`30` (`22.5 phút`) tiết kiệm `90%` nhân lực; theo PoC V1 thực nghiệm, PedMine nâng hiệu suất tìm lỗi từ `10.67` lên **`34.67` ca/giờ** (`3.25×` — xem `2.31` ảnh trúng `1` lỗi thay vì `7.50` ảnh).
+
