@@ -145,27 +145,36 @@ flowchart LR
   - **`R02` ROI-Gated + Horizon-Band `SAHI-224` (`<= 3` tiles/ảnh):** Giảm `73.2–79.1%` số tile, tăng tốc **`3.22×–4.31×`** (`p50 = 68.4 ms` V1 DEV / `96.1 ms` Thịnh V2 DEV), nâng `Recovery Precision` lên **`46.2%–48.6%`** và `AP Ranking` lên **`0.7309` (V1) / `0.9934` (Thịnh V2)**.
   - **`R03` `IoA >= 0.50` Containment Filter:** Giảm `33–36%` ứng viên rác và tăng `Recovery Precision` thêm **`+7.64` đến `+12.50 pp`** (`48/48` unit tests PASS).
 
-#### Bảng Benchmark đầy đủ 17 cấu hình (`M00–M07` trên Thịnh V2 DEV, xem chi tiết tại [reports/THINH_V2_DEV_TOURNAMENT.md](reports/THINH_V2_DEV_TOURNAMENT.md))
+#### Bảng Benchmark đầy đủ 17 cấu hình trên tập Thịnh V2 DEV (`M00–M07`, 50 ảnh; chi tiết tại [reports/THINH_V2_DEV_TOURNAMENT.md](reports/THINH_V2_DEV_TOURNAMENT.md))
 
-| Method | Family | Y@5 | Y@10 | Y@20 | Y@30 | AP Rank | FN Rec | Rec Prec | p50 (ms) | Total (s) | Compute Red. |
+**Giải thích các cột chỉ số (không viết tắt):**
+- **Phương pháp & Nhóm kỹ thuật:** Tên cấu hình thử nghiệm và họ phương pháp (`SAHI cắt ô cố định`, `SAHI cắt ô thích ứng`, `Đa độ phân giải 1 lượt`, `Lọc 1 lượt ngưỡng thấp`, `Tầng lọc tiết kiệm chi phí (Cascade)`, `Kết hợp đa tín hiệu (Hybrid)`, `Chọn ngẫu nhiên đối chứng`).
+- **Tỷ lệ ảnh có lỗi ở Top 5 / Top 10 / Top 20 / Top 30 (`Yield@5..30`):** Trong `K` ảnh được xếp hạng cao nhất, tỷ lệ ảnh thực sự chứa ít nhất 1 người nhỏ bị YOLO bỏ sót (trên tập Thịnh V2 DEV có `49/50` ảnh dương tính nên các phương pháp đều đạt `0.95–1.00`).
+- **Chất lượng xếp hạng (`AP Ranking`):** Điểm trung bình độ chính xác thứ tự xếp hạng ảnh lỗi (càng gần `1.000` nghĩa là ảnh lỗi càng được đẩy lên đầu).
+- **Tỷ lệ cứu lại người nhỏ bị bỏ sót (`FN Recovery Rate`):** Tỷ lệ % số hộp người nhỏ bị YOLO bỏ sót (`234` hộp) được phương pháp phụ trợ tìm lại đúng (`IoU >= 0.50`).
+- **Độ chính xác hộp tìm lại (`Recovery Precision`):** Tỷ lệ % các hộp nghi vấn do phương pháp phụ trợ đề xuất thực sự khớp đúng người nhỏ bị bỏ sót (càng cao càng ít báo động giả).
+- **Độ trễ trung vị (`p50 ms/ảnh`) & Tổng thời gian (`giây / 50 ảnh`):** Thời gian xử lý thực đo trên GPU Quadro P1000.
+- **Mức giảm chi phí tính toán (`% Compute Reduction`):** % thời gian GPU tiết kiệm được so với phương pháp nặng nhất (`SAHI tile 160` tốn `23.53 giây`).
+
+| Cấu hình phương pháp | Nhóm kỹ thuật | Tỷ lệ ảnh lỗi Top 5 | Tỷ lệ ảnh lỗi Top 10 | Tỷ lệ ảnh lỗi Top 20 | Tỷ lệ ảnh lỗi Top 30 | Chất lượng xếp hạng (AP) | Tỷ lệ cứu người nhỏ bị sót | Độ chính xác hộp tìm lại | Độ trễ trung vị (ms/ảnh) | Tổng thời gian (giây) | Giảm chi phí tính toán |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `M04_SAHI_t320_o20_c25` | Fixed-SAHI | 1.000 | 1.000 | 1.000 | 1.000 | **0.999** | 32.5% | 45.5% | 163.3 | 7.77 | 67.0% |
-| `M03_MultiRes_960` | Multi-Res | 1.000 | 1.000 | 1.000 | 1.000 | 0.998 | 16.7% | **63.9%** | 42.8 | 2.46 | 89.6% |
-| `M03_MultiRes_1280` | Multi-Res | 1.000 | 1.000 | 1.000 | 1.000 | 0.998 | 26.5% | 58.5% | 70.6 | 3.66 | 84.5% |
-| `M04_SAHI_t480_o20_c25` | Fixed-SAHI | 1.000 | 1.000 | 1.000 | 1.000 | 0.997 | 14.5% | 52.3% | 53.6 | 3.08 | 86.9% |
-| `M00_Random` | Baseline | 1.000 | 1.000 | 1.000 | 1.000 | 0.996 | 0.0% | 0.0% | 0.0 | 0.00 | 100.0% |
-| `M02_LowConf_Small` | Single-Pass | 1.000 | 1.000 | 1.000 | 1.000 | 0.996 | 33.3% | 21.4% | 26.4 | 1.44 | 93.9% |
-| `M02_LowConf_S04` | Single-Pass | 1.000 | 1.000 | 1.000 | 1.000 | 0.994 | 33.3% | 21.4% | 26.4 | 1.44 | 93.9% |
-| `M04_SAHI_t160_o20_c25` | Fixed-SAHI | 1.000 | 1.000 | 1.000 | 1.000 | 0.991 | 40.6% | 26.7% | 506.3 | 23.53 | 0.0% |
-| `M05_Adaptive_SAHI` | Adaptive-SAHI | 1.000 | 1.000 | 1.000 | 0.967 | 0.990 | **41.0%** | 35.7% | 314.6 | 15.53 | 34.0% |
-| `M07_Cascade_B100` | Cascade | 1.000 | 1.000 | 1.000 | 0.967 | 0.990 | **41.0%** | 35.7% | 343.2 | 16.94 | 28.0% |
-| `M07_Cascade_B50` | Cascade | 1.000 | 1.000 | 1.000 | 0.967 | 0.987 | 33.3% | 29.2% | 114.0 | 9.14 | 61.2% |
-| `M07_Cascade_B75` | Cascade | 1.000 | 1.000 | 1.000 | 0.967 | 0.986 | 35.9% | 31.8% | 339.0 | 13.26 | 43.7% |
-| `M07_Cascade_B25` | Cascade | 1.000 | 1.000 | 1.000 | 0.967 | 0.985 | 34.2% | 26.3% | 26.8 | 5.22 | 77.8% |
-| `M06_Hybrid_3Signal` | Hybrid | 1.000 | 1.000 | 1.000 | 0.967 | 0.984 | **41.0%** | 35.7% | 380.5 | 19.49 | 17.2% |
-| **`M04_SAHI_t224_o20_c25`** *(Frozen POOL)* | Fixed-SAHI | 1.000 | 1.000 | 0.950 | 0.967 | 0.982 | **40.6%** | 34.2% | 309.4 | 14.09 | 40.1% |
-| `M06_Hybrid_Fusion` | Hybrid | 1.000 | 1.000 | 0.950 | 0.967 | 0.972 | **41.0%** | 35.7% | 337.5 | 17.05 | 27.6% |
-| `M01_PersonDensity` | Single-Pass | 1.000 | 0.900 | 0.950 | 0.967 | 0.958 | 0.0% | 0.0% | 22.6 | 1.53 | 93.5% |
+| `M04_SAHI_t320_o20_c25` | SAHI cắt ô cố định (`320 px`) | 1.000 | 1.000 | 1.000 | 1.000 | **0.999** | 32.5% | 45.5% | 163.3 | 7.77 | 67.0% |
+| `M03_MultiRes_960` | Đa độ phân giải 1 lượt (`960 px`) | 1.000 | 1.000 | 1.000 | 1.000 | 0.998 | 16.7% | **63.9%** | 42.8 | 2.46 | 89.6% |
+| `M03_MultiRes_1280` | Đa độ phân giải 1 lượt (`1280 px`) | 1.000 | 1.000 | 1.000 | 1.000 | 0.998 | 26.5% | 58.5% | 70.6 | 3.66 | 84.5% |
+| `M04_SAHI_t480_o20_c25` | SAHI cắt ô cố định (`480 px`) | 1.000 | 1.000 | 1.000 | 1.000 | 0.997 | 14.5% | 52.3% | 53.6 | 3.08 | 86.9% |
+| `M00_Random` | Chọn ngẫu nhiên đối chứng (`seed=16`) | 1.000 | 1.000 | 1.000 | 1.000 | 0.996 | 0.0% | 0.0% | 0.0 | 0.00 | 100.0% |
+| `M02_LowConf_Small` | Lọc 1 lượt ngưỡng thấp (`conf 0.05–0.30`, `<32px`) | 1.000 | 1.000 | 1.000 | 1.000 | 0.996 | 33.3% | 21.4% | 26.4 | 1.44 | 93.9% |
+| `M02_LowConf_S04` | Lọc 1 lượt ngưỡng thấp (đếm tất cả hộp phụ) | 1.000 | 1.000 | 1.000 | 1.000 | 0.994 | 33.3% | 21.4% | 26.4 | 1.44 | 93.9% |
+| `M04_SAHI_t160_o20_c25` | SAHI cắt ô cố định (`160 px`) | 1.000 | 1.000 | 1.000 | 1.000 | 0.991 | 40.6% | 26.7% | 506.3 | 23.53 | 0.0% |
+| `M05_Adaptive_SAHI` | SAHI cắt ô thích ứng theo kích thước ảnh | 1.000 | 1.000 | 1.000 | 0.967 | 0.990 | **41.0%** | 35.7% | 314.6 | 15.53 | 34.0% |
+| `M07_Cascade_B100` | Tầng lọc Cascade (chạy SAHI `100%` ảnh) | 1.000 | 1.000 | 1.000 | 0.967 | 0.990 | **41.0%** | 35.7% | 343.2 | 16.94 | 28.0% |
+| `M07_Cascade_B50` | Tầng lọc Cascade (chỉ chạy SAHI `50%` ảnh rủi ro) | 1.000 | 1.000 | 1.000 | 0.967 | 0.987 | 33.3% | 29.2% | 114.0 | 9.14 | 61.2% |
+| `M07_Cascade_B75` | Tầng lọc Cascade (chỉ chạy SAHI `75%` ảnh rủi ro) | 1.000 | 1.000 | 1.000 | 0.967 | 0.986 | 35.9% | 31.8% | 339.0 | 13.26 | 43.7% |
+| `M07_Cascade_B25` | Tầng lọc Cascade (chỉ chạy SAHI `25%` ảnh rủi ro) | 1.000 | 1.000 | 1.000 | 0.967 | 0.985 | 34.2% | 26.3% | 26.8 | 5.22 | 77.8% |
+| `M06_Hybrid_3Signal` | Kết hợp 3 tín hiệu (SAHI + Ngưỡng thấp + Mật độ) | 1.000 | 1.000 | 1.000 | 0.967 | 0.984 | **41.0%** | 35.7% | 380.5 | 19.49 | 17.2% |
+| **`M04_SAHI_t224_o20_c25`** *(Đã khóa chạy POOL)* | SAHI cắt ô cố định (`224 px`) | 1.000 | 1.000 | 0.950 | 0.967 | 0.982 | **40.6%** | 34.2% | 309.4 | 14.09 | 40.1% |
+| `M06_Hybrid_Fusion` | Kết hợp 2 tín hiệu (SAHI + Mật độ người) | 1.000 | 1.000 | 0.950 | 0.967 | 0.972 | **41.0%** | 35.7% | 337.5 | 17.05 | 27.6% |
+| `M01_PersonDensity` | Đếm số người YOLO dự đoán (1 lượt `640 px`) | 1.000 | 0.900 | 0.950 | 0.967 | 0.958 | 0.0% | 0.0% | 22.6 | 1.53 | 93.5% |
 
 | Pareto Frontier (Cost vs Quality) | Budget Sensitivity (`Yield@K`) | Height-Bin FN Rate (`[0,8)` đến `[64,∞)`) |
 | :---: | :---: | :---: |
