@@ -1,198 +1,229 @@
-# Day 16 · Đề A · Tìm thêm ảnh có người nhỏ bị bỏ sót
+<div align="center">
 
-Tìm thêm ảnh chứa người nhỏ mà mô hình đã bỏ sót. So sánh cách tìm của nhóm với chọn ngẫu nhiên. Đây là bài làm theo nhóm.
+# PedMine — Small Person False Negative Mining
 
-## Nộp bài theo 4 bước
+**AI20K Cohort 5 · Level 2 · Day 16 · Track A · Team T048**
 
-1. Sao chép cả thư mục mẫu của đề A. Giữ nguyên tên tệp và tiêu đề cột CSV.
-2. Mở `submission.json`. Điền mã nhóm vào `group_id` và cấu hình thử nghiệm vào mục `protocol`. Giữ nguyên `schema` và `track`. Đổi `status` thành `completed` nếu đã hoàn thành, hoặc `partial` nếu nộp phần đã làm. Với bài chạy lỗi, ghi bước lỗi, log và hướng sửa trong báo cáo.
-3. Điền `data_manifest.csv` và các bảng trong `evidence/` rồi lưu CSV dạng UTF-8. Hoàn thành phần **Khung báo cáo nộp bài** bên dưới.
-4. Chuẩn bị một link repo hoặc notebook mà người chấm có quyền xem. Đặt README, JSON và CSV cùng bài nộp. Nếu dùng notebook, đính kèm hoặc liên kết tới các tệp minh chứng từ notebook. Xem thông báo của Lab Coach về kênh nộp, thời hạn và ai cần gửi link.
+[![Status](https://img.shields.io/badge/Submission-partial_(PENDING__BAO__REVIEW)-amber)](#10--cvat-evidence-gallery)
+[![Tests](https://img.shields.io/badge/Unit_Tests-38%2F38_PASS-brightgreen)](#12--reproduce)
+[![Detector](https://img.shields.io/badge/Target_Model-yolo26n--seg.pt_(640px)-blue)](#04--problem-definition)
+[![Protocol](https://img.shields.io/badge/Anti--Leakage-SHA--256_Locked-informational)](#06--scientific-protocol)
 
-## Cách làm và ghi kết quả
+*Khai thác bất đồng không cần nhãn (Label-Free Disagreement Mining) giữa suy luận toàn ảnh và lát cắt phóng đại SAHI nhằm phát hiện sớm các ảnh chứa **người kích thước nhỏ (`0 < height < 32 px`)** bị mô hình `yolo26n-seg.pt` bỏ sót, giúp tối ưu ngân sách kiểm duyệt thủ công trên CVAT.*
 
-- Trong `protocol.target_failure`, định nghĩa người nhỏ và thế nào là một ca bỏ sót. Nếu dùng mô hình phát hiện, ghi phiên bản, ngưỡng tin cậy và ngưỡng IoU (độ chồng giữa hai khung bao) dùng để xác minh.
-- Chọn cùng `K` ảnh từ cùng kho ứng viên cho hai cách. Dùng chọn ngẫu nhiên làm đối chứng. Tách tập dùng để phát triển phương pháp khỏi kho ứng viên. Nếu giả lập kho chưa gán nhãn, chỉ mở nhãn sau khi đã chốt danh sách.
-- Điền `evidence/selected.csv`. Đặt `method=baseline` cho chọn ngẫu nhiên và `method=proposed` cho cách của nhóm. Đánh `rank` từ 1 đến `K` riêng cho mỗi cách. `verified=true` khi ảnh có lỗi mục tiêu đã xác minh, `false` khi đã kiểm và ảnh không có lỗi đó.
-- Báo tỷ lệ ảnh có lỗi mục tiêu cho từng cách và mức chênh theo điểm phần trăm. Nếu đối chứng bằng 0, chỉ báo chênh lệch. Minh họa ít nhất **3 ảnh** đúng hoặc sai bằng tư liệu được phép chia sẻ.
-
-## Các cột dễ nhầm
-
-| Trường | Cách điền |
-| --- | --- |
-| `group_id` | Trong `submission.json` là mã **nhóm học viên**. Trong `data_manifest.csv` là mã **cảnh, chuyến, phiên thu hoặc người tham gia** dùng để gom mẫu liên quan. Dùng `unknown` khi chưa xác định. |
-| `sample_id`, `source_item_id` | `sample_id` là mã nhóm đặt để nối manifest với các bảng minh chứng. `source_item_id` là mã mẫu tại nguồn. |
-| `role` | `train` = huấn luyện, `dev` = phát triển, `pool` = kho ứng viên hoặc nguồn đang phân tích, `test` = kiểm tra độc lập, `excluded` = loại khỏi thử nghiệm. Mẫu trong danh sách đã chọn phải thuộc `pool`. Tách các nhóm mẫu liên quan khi chúng thuộc những tập cần độc lập. |
-| Quyền sử dụng | Ghi nguồn, URL, giấy phép hoặc điều khoản dùng, mục đích dùng, ngày và người kiểm quyền. `rights_status` dùng `allowed`, `review` hoặc `blocked`. `share_allowed` dùng `yes`, `no` hoặc `review`. Đưa mẫu chưa rõ quyền dùng vào `excluded`. Chỉ chia sẻ tư liệu gốc khi có quyền chia sẻ. |
-| `seed`, `reference` | `seed` là số nguyên để có thể lặp lại lựa chọn ngẫu nhiên. Dùng `null` cho cách chạy tất định. `reference` ghi vị trí bằng chứng đã kiểm trong báo cáo hoặc tệp được phép chia sẻ. Các cờ trong CSV dùng `true` hoặc `false`. |
-
-## Ví dụ điền mẫu
-
-Các ID, số liệu và nguồn dưới đây là dữ liệu giả lập. Khi nộp, thay bằng dữ liệu của nhóm.
-
-`submission.json`
-
-```json
-{
-  "schema": "day16-codex-v1",
-  "group_id": "NHOM-DEMO",
-  "track": "A",
-  "status": "completed",
-  "protocol": {
-    "pool": "kho-demo-v1",
-    "evaluation_unit": "image",
-    "baseline": {
-      "name": "Lấy mẫu ngẫu nhiên",
-      "seed": 16
-    },
-    "proposed": {
-      "name": "Tìm ảnh tương tự",
-      "seed": null
-    },
-    "split_rule": "Tách tập dev khỏi kho ứng viên theo cảnh.",
-    "verification_rule": "Đối chiếu nhãn gốc và dự đoán sau khi khóa danh sách. Ngưỡng tin cậy 0,30 và IoU 0,50.",
-    "k": 2,
-    "target_failure": "Ảnh có ít nhất một người cao dưới 32 px mà detector bỏ sót."
-  }
-}
-```
-
-`data_manifest.csv` minh họa một dòng. Thêm một dòng cho mỗi mẫu dùng trong các bảng minh chứng.
-
-```csv
-sample_id,source_name,source_url,source_version,source_item_id,access_date,license_ref,rights_status,approved_use,rights_checked_on,rights_checked_by,share_allowed,transformations,checksum,role,group_id
-img-01,DuLieuDemo,https://example.org/day16-demo,v1,goc-01,2026-11-29,Giay-phep-demo,allowed,lab,2026-11-29,Nguoi-kiem-demo,no,none,,pool,scene-01
-```
-
-`evidence/selected.csv`
-
-```csv
-method,rank,sample_id,verified,reference
-baseline,1,img-02,false,README.md
-baseline,2,img-03,false,README.md
-proposed,1,img-01,true,README.md
-proposed,2,img-02,false,README.md
-```
-
-Kết quả ví dụ: đối chứng 0/2, cách của nhóm 1/2, chênh lệch **+50 điểm phần trăm**.
-
-## Khung báo cáo nộp bài — Nhóm T048
-
-> **Trạng thái nộp bài (`submission.json`):** `partial` — Toàn bộ pipeline tự động, kiểm định chống rò rỉ dữ liệu, xuất gói CVAT XML 1.1 và 4 ảnh minh chứng đã hoàn tất và vượt qua QC; chỉ còn bước làm mới token CVAT (lỗi `401` khi upload tự động) và rà soát thủ công của thành viên Bảo (`PENDING_BAO_REVIEW`).
-
-### Vấn đề và nghiên cứu
-
-- **Phạm vi & Định nghĩa lỗi mục tiêu (`target_failure`):** Nhóm T048 nghiên cứu bài toán tìm thêm ảnh chứa **người kích thước nhỏ bị bỏ sót** (`Small Person False Negative Mining`) trên bộ dữ liệu COCO 2017 Validation. Một ca lỗi được xác định khi ảnh có ít nhất một nhãn thật `person` hợp lệ (`category_id == 1`, `iscrowd == 0`, chiều cao khung bao trên ảnh gốc `0 < height < 32` px) bị mô hình mục tiêu **`yolo26n-seg.pt`** (`imgsz = 640`, `conf >= 0.30`) bỏ sót qua quy tắc khớp 1-1 (`IoU >= 0.50`).
-- **Giả thuyết kỹ thuật:** Khi chạy suy luận toàn ảnh ở `imgsz = 640`, người cao `< 32` px bị nén chỉ còn vài ô đặc trưng trên feature map nên dễ rơi xuống dưới ngưỡng `conf = 0.30`. Nếu cắt ảnh thành các lát cắt chồng lấn bằng **SAHI** (`tile_size = 480`, `overlap_ratio = 0.20`, `aux_conf = 0.25`) và đối chiếu với dự đoán toàn ảnh (`IoU < 0.50`), các vùng **bất đồng (disagreement)** mà SAHI phát hiện nhưng YOLO toàn ảnh bỏ qua sẽ là tín hiệu mạnh để định vị ảnh chứa người nhỏ bị bỏ sót mà không cần chạm vào nhãn thật.
-- **Tài liệu kỹ thuật đã tham khảo (`docs/RESEARCH.md`):**
-  1. **Microsoft COCO: Common Objects in Context** — Lin et al., ECCV 2014 ([arXiv:1405.0312](https://arxiv.org/abs/1405.0312)) và cổng dữ liệu chính thức [cocodataset.org](https://cocodataset.org/): làm rõ cấu trúc JSON, cờ `iscrowd`, và sự khác biệt giữa `AP_small` (`area < 32^2`) với tiêu chí `height < 32 px` của Lab A.
-  2. **SAHI: Slicing Aided Hyper Inference and Fine-tuning for Small Object Detection** — Akyon et al., ICIP 2022 ([arXiv:2202.06934](https://arxiv.org/abs/2202.06934) & [obss/sahi](https://github.com/obss/sahi)): cơ sở thiết kế bộ khai thác bất đồng không cần nhãn (`SAHI-480 Disagreement Mining`).
-- **Căn cứ chốt phương pháp trên tập DEV (`N = 40`, `reports/CORRELATION.md`):**
-  - `sahi_480_score` đạt tương quan hạng Spearman **$\rho = +0.8260$** ($p = 5.34 \times 10^{-11}$) với số người nhỏ bị bỏ sót, đạt **Precision = 1.00 (4/4)** và **F1 = 0.80** (cao hơn `sahi_320_score` với $\rho = +0.7284$, F1 = 0.7273).
-  - `yolo_person_count` đạt tương quan **$\rho = +0.4833$** ($p = 0.00158$), được chọn làm **tie-breaker** tất định khi `sahi_480_score == 0`.
-
-### Dữ liệu và quyền sử dụng
-
-- **Nguồn dữ liệu & Quyền sử dụng (`data_manifest.csv`):** Nhóm trích xuất ngẫu nhiên (`seed = 16`) **200 ảnh** từ **COCO 2017 Validation (`val2017`)**. Toàn bộ 200 dòng trong `data_manifest.csv` đã được kiểm tra giấy phép từng ảnh Flickr (cùng nhãn COCO theo CC BY 4.0): **200/200 mẫu** có `rights_status = allowed`, `share_allowed = yes`, `approved_use = lab`.
-- **Cách chia tập & Kiểm tra trùng lặp (`src/split_data.py`, `data/dedup_report.json`):**
-  - **DEV (`40` ảnh):** Dùng để phân tích tương quan và hiệu chỉnh tham số SAHI.
-  - **POOL (`160` ảnh):** Đóng vai trò kho ứng viên chưa gán nhãn; ảnh và metadata nằm tại `public_pool/`, còn nhãn kiểm định nằm riêng tại `private_gt/annotations_pool.json` (được liệt kê trong `.gitignore`).
-  - **Khử trùng lặp:** Kiểm tra 2 lớp bằng SHA-256 nhị phân và perceptual hash (`pHash`) xác nhận **0 ảnh trùng lặp** giữa DEV và POOL.
-- **Quyền mô hình:** Trọng số `yolo26n-seg.pt` (`SHA-256: 361fbfab...`) dùng cho mục đích học thuật/kiểm định trong Lab A, không huấn luyện lại.
-- **Giới hạn dữ liệu:** COCO `val2017` không có mã cảnh quay/chuỗi video nên `group_id` trong `data_manifest.csv` được ghi là `unknown`.
-
-### Cài đặt và chạy lại
-
-- **Môi trường & Thư viện (`requirements.txt`):** Python 3.11+, `ultralytics>=8.4.0`, `torch>=2.5.0`, `numpy>=1.26.0`, `scipy>=1.11.0`, `pandas>=2.1.0`, `matplotlib>=3.8.0`, `Pillow>=10.0.0`, `imagehash>=4.3.1`, `pycocotools>=2.0.7`, `PyYAML>=6.0.1`, `requests>=2.31.0`.
-- **Cấu hình chuẩn (`configs/experiment.yaml`):** `seed=16`, `k=30`, `imgsz=640`, `conf_threshold=0.30`, `iou_verify=0.50`, `tile_size=480`, `overlap_ratio=0.20`, `aux_conf=0.25`.
-- **Thứ tự chạy lại pipeline (hoặc chạy nhanh bước kiểm định khi demo):**
-
-```powershell
-# 1. Cài đặt thư viện (nếu tạo môi trường mới)
-pip install -r requirements.txt
-
-# 2. Chạy kiểm định cuối cùng (kiểm tra SHA-256 lock + chấm điểm Baseline vs Proposed)
-python src/verify.py
-
-# 3. Chạy unit tests kiểm tra logic xuất CVAT XML 1.1
-python -m unittest discover -s tests -v
-```
-
-*(Chi tiết giải thích từng bước cho người mới xem tại [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) và [docs/PROTOCOL.md](docs/PROTOCOL.md).)*
-
-### Đối chứng và kết quả
-
-- **Điều kiện đối chứng công bằng:** Cả hai phương pháp cùng chọn **`K = 30` ảnh** từ **cùng 160 ảnh `POOL`** (đơn vị đánh giá: `image`). Toàn bộ giao thức và 2 danh sách Top-30 (`artifacts/baseline_locked.csv`, `artifacts/proposed_locked.csv`) đã được khóa tại commit **`783aabb`** kèm mã băm SHA-256 trong `artifacts/selection_hashes.json` trước khi mở `private_gt/annotations_pool.json` ([reports/DATA_LEAKAGE_AUDIT.md](reports/DATA_LEAKAGE_AUDIT.md)).
-
-| Chỉ số đánh giá (`K = 30`, đơn vị: ảnh) | Baseline (Random, `seed=16`) | Proposed (SAHI-480 + Tie-breaker) | Chênh lệch (Proposed − Baseline) |
-| :--- | :---: | :---: | :---: |
-| **Số ảnh được chọn** | 30 | 30 | 0 |
-| **Ảnh có lỗi bỏ sót người nhỏ (`verified=true`)** | **4 / 30** | **13 / 30** | **+9 ảnh** |
-| **Ảnh không có lỗi (`verified=false`)** | 26 / 30 | 17 / 30 | −9 ảnh |
-| **Tỷ lệ phát hiện lỗi (`yield`)** | **13.33%** | **43.33%** | **+30.00 điểm phần trăm** (gấp 3.25×) |
-| **Tổng số người nhỏ bị bỏ sót tìm thấy** | **22** | **54** | **+32 người nhỏ** (gấp 2.45×) |
-
-- **Đóng góp theo tầng của Proposed:**
-  - Tầng 1 (`sahi_score > 0`, Rank 1–11): **7 / 11 ảnh (`63.64%`)** `verified=true`, thu hồi **36 / 54** người nhỏ bị bỏ sót.
-  - Tầng 2 (`sahi_score == 0`, tie-breaker `yolo_person_count`, Rank 12–30): **6 / 19 ảnh (`31.58%`)** `verified=true`, thu hồi thêm **18** người nhỏ bị bỏ sót.
-- **Đường dẫn bằng chứng:**
-  - Bảng kết quả từng mẫu (`60` dòng): [evidence/selected.csv](evidence/selected.csv)
-  - Báo cáo thực nghiệm chi tiết: [reports/EXPERIMENT_RESULTS.md](reports/EXPERIMENT_RESULTS.md)
-  - Tóm tắt JSON & chi tiết 53 ảnh union: [reports/verification_summary.json](reports/verification_summary.json), [artifacts/pool_verification_details.json](artifacts/pool_verification_details.json)
-  - 4 ảnh minh chứng trực quan: [evidence/screenshots/](evidence/screenshots/) (`01_proposed_tp_sahi_caught.png`, `02_yolo_missed_small_person.png`, `03_proposed_fp_limitation.png`, `04_dense_crowd_or_tiebreaker.png`)
-
-### Phân tích lỗi và bước tiếp theo
-
-- **Phân tích ca sai điển hình (`evidence/screenshots/03_proposed_fp_limitation.png` — `image_id=225670`):**
-  - Ảnh `000000225670.jpg` (`640×427` px) được Proposed xếp ở **Rank 6** với `sahi_score = 0.3021` (đồng thời xuất hiện ở **Rank 21** của Baseline), nhưng kết quả xác minh là **`verified = false`** (`gt_persons = 0`, `missed_small_count = 0`).
-  - **Nguyên nhân gốc rễ:** Khi chạy SAHI-480 với ngưỡng phụ `aux_conf = 0.25` (thấp hơn ngưỡng xác minh `0.30`), bộ phát hiện trên lát cắt đã sinh ra một dự đoán dương tính giả (`sahi_persons = 1`) trên vùng chi tiết nền không chứa người thật. Vì ảnh không có nhãn `person` nào nên điểm bất đồng `0.3021` trở thành báo động giả (False Positive) ở mức ảnh.
-- **6 giới hạn đã ghi nhận của giao thức (`docs/PROTOCOL.md`):**
-  1. Cỡ mẫu kiểm định nhỏ (`40` DEV / `160` POOL, `K = 30`).
-  2. Ảnh COCO `val2017` có kích thước ~640 px nên `tile_size = 480` chỉ phóng đại nhẹ (~1.33×).
-  3. Trọng số `yolo26n-seg.pt` được tiền huấn luyện trên hệ sinh thái COCO nên phản ứng trên `val2017` có thể hơi lạc quan so với dữ liệu ngoài phân phối.
-  4. Không có `group_id` cảnh quay (`group_id = unknown`) nên chưa cô lập được các bối cảnh chụp tương tự nhau.
-  5. `yolo26n-seg.pt` là mô hình nano chia sẻ dung lượng cho nhánh segmentation nên nhạy cảm hơn với người `< 32 px`.
-  6. Đánh đổi của ngưỡng `aux_conf = 0.25` vs `0.30` gây tăng nhẹ rủi ro dương tính giả như ca `225670`.
-- **Bước tiếp theo (CVAT Upload & Human Review):**
-  - Tệp CVAT XML 1.1 ([artifacts/cvat_t048_export.xml](artifacts/cvat_t048_export.xml)) cho 53 ảnh hợp nhất đã xuất hoàn chỉnh, nhưng lần đẩy tự động lên `https://cvat.edufun.ai` trả về mã lỗi **`401` (token trong `.env.local` hết hạn)** ([artifacts/cvat_upload_status.json](artifacts/cvat_upload_status.json)).
-  - **Hành động tiếp theo:** Thành viên **Bảo** đăng nhập lại CVAT để làm mới token, upload `artifacts/cvat_t048_export.xml`, hoàn tất rà soát thủ công 53 frame đang ở trạng thái `PENDING_BAO_REVIEW` trong `artifacts/cvat_review_frames.csv`, rồi cập nhật `submission.json` từ `partial` sang `completed`.
-
-### Demo và đóng góp
-
-- **Kịch bản Demo 3 phút:** Xem chi tiết tại [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md#phần-2-kịch-bản-demo--bảo-vệ-3-phút-3-thành-viên) (phân vai 60 giây/người, có lệnh chạy trực tiếp `src/verify.py` và giải thích ca sai `image_id=225670`).
-- **Đóng góp của từng thành viên (`TEAM.md`):**
-
-| Thành viên | MSSV / GitHub | Đóng góp chính & Trạng thái |
-| :--- | :--- | :--- |
-| **Bùi Văn Thịnh** *(Trưởng nhóm)* | `2A202604040` · `@buivanthinhtxt-del` | Nghiên cứu tài liệu COCO/SAHI (`docs/RESEARCH.md`), tải & tách 200 ảnh (`src/download_coco.py`, `src/split_data.py`), kiểm tra bản quyền `data_manifest.csv` (200/200 `allowed`), phân tích tương quan DEV (`src/correlation.py`, `reports/CORRELATION.md`). |
-| **Phạm Phú Nguyễn Hưng** | `2A202604062` · `@phamphunguyenhung` | Thiết kế giao thức chống rò rỉ (`docs/PROTOCOL.md`), chạy `yolo26n-seg` & SAHI-480 (`src/detect.py`, `src/mine.py`), khóa SHA-256 Top-30 (`src/select.py`, commit `783aabb`), kiểm định `src/verify.py`, hoàn thiện `submission.json`, `reports/EXPERIMENT_RESULTS.md`, `reports/DATA_LEAKAGE_AUDIT.md`, `docs/HOW_IT_WORKS.md`, `README.md`. |
-| **Bảo** | *Cần xác minh MSSV* · `@baodu1204` | Chuẩn bị pipeline xuất CVAT XML 1.1 (`src/cvat_export.py`, `src/build_cvat_bundle.py`), tạo 4 ảnh minh chứng (`evidence/screenshots/`), phân tích ca sai `image_id=225670`. **Trạng thái hiện tại:** Đang chờ làm mới token CVAT (`401`) và hoàn tất rà soát thủ công 53 frame (`PENDING_BAO_REVIEW`); MSSV đầy đủ được giữ nguyên trạng thái *cần xác minh*. |
+</div>
 
 ---
 
-## Protocol V2 (`PedMine` — M38 Framework)
+### 01 — Executive KPI Summary
 
-> **Nhánh nghiên cứu:** `research/protocol-v2` · **Trạng thái hiện tại:** Hoàn tất hạ tầng kiểm định **DEV-only** (`N=40`), Data Quality Gate 9 bước, và benchmark GPU thực đo (`Quadro P1000`); **V2 POOL đang chờ** bộ dữ liệu độc lập mới từ trưởng nhóm **Bùi Văn Thịnh** (*cấm tuyệt đối tái sử dụng V1 POOL đã mở nhãn*).
->
-> **Tài liệu cốt lõi V2:** [docs/BEGINNER_EXPLANATION.md](docs/BEGINNER_EXPLANATION.md) *(Dễ hiểu cho 3 thành viên)* · [docs/PROTOCOL_V2.md](docs/PROTOCOL_V2.md) *(Đặc tả đầy đủ)* · [docs/EXPERIMENT_DESIGN.md](docs/EXPERIMENT_DESIGN.md) *(Thiết kế M38 & Cascade)* · [docs/METRIC_DICTIONARY.md](docs/METRIC_DICTIONARY.md) · [reports/DATASET_ACCEPTANCE_V2.md](reports/DATASET_ACCEPTANCE_V2.md) · [reports/DATA_LEAKAGE_AUDIT_V2.md](reports/DATA_LEAKAGE_AUDIT_V2.md)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4 align="center">V1 Blind PoC (<code>COCO val2017</code> · 200 ảnh)</h4>
+      <p align="center">
+        <code>40 DEV / 160 POOL</code> · Budget <code>K = 30</code><br/>
+        <b>Proposed Yield@30: <code>43.33%</code> (13/30)</b><br/>
+        vs Random Baseline: <code>13.33%</code> (4/30)<br/>
+        <b>+30.00 pp</b> (<b>3.25×</b>) · <code>54</code> vs <code>22</code> hộp FN
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4 align="center">Thịnh V2 Crowded COCO (200 ảnh chọn lọc)</h4>
+      <p align="center">
+        <code>50 DEV / 150 POOL</code> · Budget <code>K = 30</code><br/>
+        <b>Proposed Yield@30: <code>100.00%</code> (30/30)</b><br/>
+        vs Random Baseline: <code>93.33%</code> (28/30)<br/>
+        <b>+6.67 pp</b> · <code>183</code> vs <code>157</code> hộp FN (<b>+26</b>) · <b>59.56%</b> FN Recovery
+      </p>
+    </td>
+  </tr>
+</table>
 
-### 4 Thẻ KPI Cốt lõi (Observed V1 POOL PoC & V2 DEV Benchmarks)
+---
 
-| `Yield@30` *(V1 POOL PoC)* | `FN Recovery` *(V2 DEV, 18 hộp FN)* | `p50 ms` *(Quadro P1000 DEV)* | `FN/hour` *(45s/ảnh, K=30)* |
+### 02 — Research Story: Tại sao cần Data Mining cho False Negative?
+
+1. **Điểm mù của AI Pre-labeling ở kích thước `< 32 px`:** Khi chạy `yolo26n-seg.pt` toàn ảnh ở `imgsz = 640`, một người cao dưới `32 px` bị nén chỉ còn vài ô đặc trưng trên feature map, khiến độ tin cậy rơi xuống dưới ngưỡng `conf = 0.30` và biến mất hoàn toàn khỏi dự đoán.
+2. **False Negative (FN) khó bắt gấp nhiều lần False Positive (FP) trên CVAT:** Một khung dự đoán nhầm (FP) hiển thị rõ ranh giới nên người kiểm duyệt chỉ mất ~2 giây để xóa. Ngược lại, một ca bỏ sót (FN) để lại vùng nền trống trơn giữa đám đông hoặc hậu cảnh phức tạp, khiến mắt người rất dễ lướt qua khi duyệt ngẫu nhiên.
+3. **Khai thác dữ liệu chủ động thắng lấy mẫu ngẫu nhiên:** Thay vì kiểm tra mù toàn bộ kho ảnh với chi phí `~45 giây/ảnh`, **PedMine** dùng chính `yolo26n-seg.pt` chạy trên các lát cắt chồng lấn **SAHI** (hoặc độ phân giải cao) để tìm các vùng **bất đồng không cần nhãn (label-free disagreement)**, xếp hạng ưu tiên những ảnh giàu ca bỏ sót nhất đưa lên đầu hàng đợi CVAT.
+
+---
+
+### 03 — Team T048
+
+| Thành viên | MSSV | GitHub | Vai trò & Đóng góp chính |
+| :--- | :--- | :--- | :--- |
+| **Bùi Văn Thịnh** *(Trưởng nhóm)* | `2A202604040` | [@buivanthinhtxt-del](https://github.com/buivanthinhtxt-del) | Nghiên cứu COCO/SAHI ([docs/RESEARCH.md](docs/RESEARCH.md)), chuẩn bị dữ liệu V1 & Thịnh V2, kiểm tra bản quyền `data_manifest.csv` & `thinh_v2_manifest.csv`, phân tích tương quan DEV. |
+| **Phạm Phú Nguyễn Hưng** | `2A202604062` | [@phamphunguyenhung](https://github.com/phamphunguyenhung) | Thiết kế giao thức chống rò rỉ V1/V2 ([docs/PROTOCOL.md](docs/PROTOCOL.md), [docs/PROTOCOL_V2.md](docs/PROTOCOL_V2.md)), xây dựng framework M38, khóa SHA-256, kiểm định `src/verify.py` & `verify_thinh_v2.py`, kiểm toán [docs/RUBRIC_AUDIT.md](docs/RUBRIC_AUDIT.md). |
+| **Bảo** | *MSSV cần xác minh* | [@baodu1204](https://github.com/baodu1204) | Pipeline xuất CVAT XML 1.1 (`src/cvat_export.py`, `src/build_cvat_bundle.py`), tạo ảnh minh chứng, phân tích ca sai `225670`. *Đang chờ làm mới token CVAT (`401`) & hoàn tất `PENDING_BAO_REVIEW`.* |
+
+---
+
+### 04 — Problem Definition
+
+- **Định nghĩa lỗi mục tiêu (`target_failure`):** Ảnh chứa ít nhất **1 nhãn thật `person` hợp lệ** (`category_id == 1`, `iscrowd == 0`) có chiều cao khung bao trên ảnh gốc **`0 < height < 32 px`** bị mô hình mục tiêu bỏ sót.
+- **Khác biệt với chuẩn COCO `AP_small`:** COCO `AP_small` lọc theo diện tích `area < 32²` (`1024 px²`), trong khi tiêu chuẩn Day 16 Lab A dùng **chiều cao khung bao `height < 32 px`** trên ảnh gốc (phù hợp với bài toán tầm nhìn người đi bộ đứng thẳng).
+- **Mô hình mục tiêu & Quy tắc khớp 1-1:**
+  - Detector cố định: **`yolo26n-seg.pt`** (`imgsz = 640`, `conf >= 0.30`, `iou_nms = 0.70`).
+  - Matching: Khớp tham lam 1-1 (`greedy_conf`, `IoU >= 0.50`) trên **toàn bộ** `gt_person` (`iscrowd == 0`) **trước** khi lọc `height < 32 px` (nhằm ngăn hộp lớn hoặc hộp trùng cướp cặp khớp).
+- **Đơn vị đánh giá (`evaluation_unit`):** `image` — mỗi ảnh trong `K = 30` ảnh được gán `verified = true` nếu có ít nhất 1 `small_person` không được khớp 1-1.
+
+---
+
+### 05 — Dataset & Licensing Governance
+
+| Thuộc tính | Protocol V1 — Blind COCO 2017 | Thịnh V2 — Crowded COCO (`DeA_data_coco200_dongnguoi`) |
+| :--- | :--- | :--- |
+| **Quy mô & Chia tập** | `200` ảnh (`seed = 16`): `40 DEV` / `160 POOL` | `200` ảnh chọn lọc: `50 DEV` / `150 POOL` |
+| **Manifest & Bản quyền** | [data_manifest.csv](data_manifest.csv): `200/200` `rights_status=allowed`, `share_allowed=yes` | [artifacts/thinh_v2_manifest.csv](artifacts/thinh_v2_manifest.csv): `200/200` `rights_status=allowed`; **`69/200` ảnh NoDerivs (`share_allowed=review`)** (`23` DEV / `46` POOL) bị loại khỏi render công khai |
+| **Khử trùng lặp nội bộ** | `0` trùng DEV–POOL (SHA-256 + `pHash`, [data/dedup_report.json](data/dedup_report.json)) | `0` trùng nội bộ & `0` trùng DEV–POOL ([reports/DATASET_ACCEPTANCE_THINH_V2.md](reports/DATASET_ACCEPTANCE_THINH_V2.md)) |
+| **Công bố minh bạch (Honest Disclosures)** | `group_id = unknown` (COCO `val2017` thiếu mã cảnh quay); `license_ref` ghi chung cấp bộ dữ liệu | **Curation Bias:** Lọc GT `>= 5` người `< 40 px`/ảnh $\rightarrow$ `base_rate = 0.9733` (`146/150` POOL), nén trần `Lift@30` tối đa xuống `1.03×`. **Overlap:** Trùng **`24` ảnh** với V1 (`cross_version_overlap = 24` FAIL). |
+
+---
+
+### 06 — Scientific Protocol (Zero-Leakage Guarantee)
+
+```mermaid
+flowchart LR
+    A["Dataset<br/>(COCO val2017)"] --> B["Hard Split<br/>DEV vs POOL<br/>(SHA-256 & pHash Dedup)"]
+    B --> C["DEV-Only Mining<br/>(assert_dev_only)<br/>Tune & Tournament"]
+    C --> D["SHA-256 Lock & Commit<br/>V1: 783aabb | V2: b494bb7<br/>(Before Opening GT)"]
+    D --> E["Blind GT Verification<br/>1-to-1 Match IoU>=0.50<br/>conf>=0.30, 0<h<32px"]
+    E --> F["CVAT Export & Review<br/>XML 1.1 + ND-Safe<br/>Human QC"]
+```
+
+- **Chống rò rỉ tuyệt đối:** Thư mục nhãn `private_gt/` (V1) và `labels_pool_LOCKED/` (Thịnh V2) được cách ly hoàn toàn khỏi quá trình khai thác. Hai danh sách Top-30 (`Baseline` vs `Proposed`) được băm **SHA-256** và khóa cứng trong Git trước khi mở nhãn kiểm định ([reports/DATA_LEAKAGE_AUDIT.md](reports/DATA_LEAKAGE_AUDIT.md), [reports/DATA_LEAKAGE_AUDIT_V2.md](reports/DATA_LEAKAGE_AUDIT_V2.md)).
+
+---
+
+### 07 — Proposed Method (`PedMine`)
+
+1. **Suy luận đối chứng toàn ảnh (`imgsz = 640`, `conf >= 0.30`):** Tạo tập dự đoán chuẩn của mô hình mục tiêu `yolo26n-seg.pt`.
+2. **Khai thác bất đồng bằng lát cắt SAHI (Label-Free):**
+   - **V1 (`SAHI-480` + Tie-breaker):** Cắt ảnh với `tile_size = 480`, `overlap = 0.20`, `aux_conf = 0.25`; tính điểm bất đồng của các hộp SAHI không khớp với dự đoán toàn ảnh (`IoU < 0.50`). Khi `sahi_score == 0`, dùng `yolo_person_count` giảm dần làm tie-breaker tất định.
+   - **Thịnh V2 (`M04_SAHI_t224`, khóa tại `b494bb7`):** Sử dụng lát cắt mịn hơn (`tile_size = 224`, `overlap = 0.20`, `aux_conf = 0.25`) nhằm tối đa hóa **tỷ lệ thu hồi hộp nhỏ (`FN Recovery Rate`)** trên đám đông dày đặc trong giới hạn ngân sách GPU POOL `<= 45s` (`44.259s` thực đo trên `150` ảnh).
+3. **Mở rộng nghiên cứu M38 (DEV-only):** Đánh giá thêm các nhánh `M02_LowConf_Small` (hạ ngưỡng `conf = 0.05` một lượt chạy, chỉ `26.4 ms`), `M04_SAHI` (đa kích thước lát cắt `160..480`), và `M07_Cascade` (lọc thô trước khi cắt lát mịn).
+
+---
+
+### 08 — Experimental Results (Locked POOL Verification)
+
+#### A. Protocol V1 — Blind COCO 2017 (`160 POOL`, `K = 30`, Commit `783aabb`)
+
+| Chỉ số đánh giá (`K = 30`, đơn vị: ảnh) | Baseline (Random, `seed=16`) | Proposed (`SAHI-480` + Tie-breaker) | Chênh lệch (Proposed − Baseline) |
+| :--- | :---: | :---: | :---: |
+| **Ảnh có lỗi bỏ sót (`verified=true`)** | **4 / 30** | **13 / 30** | **+9 ảnh** |
+| **Ảnh không có lỗi (`verified=false`)** | 26 / 30 | 17 / 30 | −9 ảnh |
+| **Tỷ lệ phát hiện lỗi (`Yield@30`)** | **13.33%** | **43.33%** | **+30.00 pp** (**3.25×**) |
+| **Tổng số người nhỏ bị bỏ sót (`total_missed_small_persons`)** | **22** | **54** | **+32 hộp** (**2.45×**) |
+
+- **Đóng góp theo tầng (V1 Proposed):** Tầng 1 (`sahi_score > 0`, Rank 1–11) đạt **`7/11` (`63.64%`)** và thu hồi `36/54` hộp FN; Tầng 2 (`yolo_person_count` tie-breaker, Rank 12–30) đạt **`6/19` (`31.58%`)** và thu hồi thêm `18` hộp FN.
+
+#### B. Thịnh V2 — Crowded COCO (`150 POOL`, `K = 30`, Commit `b494bb7`, `base_rate = 0.9733`)
+
+| Chỉ số đánh giá (`K = 30`) | Baseline (Random, `seed=16`) | Proposed (`M04_SAHI_t224`) | Chênh lệch (Proposed − Baseline) |
+| :--- | :---: | :---: | :---: |
+| **Yield@5 / Yield@10** | 80.00% (`4/5`) / 80.00% (`8/10`) | **100.00%** (`5/5`) / **100.00%** (`10/10`) | **+20.00 pp** / **+20.00 pp** |
+| **Yield@20 / Yield@30** | 90.00% (`18/20`) / **93.33%** (`28/30`) | **100.00%** (`20/20`) / **100.00%** (`30/30`) | **+10.00 pp** / **+6.67 pp** |
+| **Lift@30** *(trần tối đa `1.03×`)* | `0.959×` | **`1.027×`** | `+0.068×` |
+| **FN Recovery Rate** | `52.87%` | **`59.56%`** | **+6.70 pp** |
+| **Tổng số người nhỏ bị bỏ sót (`missed_small_persons`)** | `157` | **`183`** | **+26 hộp** |
+| **Hiệu suất kiểm duyệt (`45s/ảnh`)** | `74.67` ảnh lỗi/giờ | **`80.00`** ảnh lỗi/giờ | **+5.33** ảnh lỗi/giờ |
+
+---
+
+### 09 — Research Extensions (`DEV-only` M38 Tournament)
+
+> **Lưu ý:** Toàn bộ bảng xếp hạng `M00–M07` và 3 biểu đồ dưới đây được đo **chỉ trên tập `DEV` (`DEV-only`)** để lựa chọn phương pháp và phân tích đánh đổi chi phí–hiệu quả, **không** dùng dữ liệu `POOL`.
+
+- **Tournament trên Thịnh V2 DEV (`50` ảnh, `298` người `< 32 px`, Baseline bỏ sót `234/298 = 78.52%`):**
+  - **`M04_SAHI_t320_o20_c25` (Top AP / Pareto Reference):** `AP Ranking = 0.999`, `Yield@30 = 1.000`, `FN Recovery = 32.5%` (`76/234`), `p50 = 163.3 ms` (giảm `67.0%` chi phí tính toán so với `t160`).
+  - **`M04_SAHI_t224_o20_c25` (Frozen for Thịnh V2 POOL @ `b494bb7`):** Tăng **`FN Recovery` lên `40.6%`** (`+8.1 pp` so với `t320`) trong khi tổng thời gian chạy trên 150 ảnh POOL là **`44.259s`** (đạt ngưỡng `<= 45s`).
+  - **`M02_LowConf_Small` (Single-Pass siêu nhẹ):** Đạt `33.3%` FN Recovery chỉ với `26.4 ms/ảnh` (giảm `93.9%` chi phí tính toán).
+
+| Pareto Frontier (Cost vs Quality) | Budget Sensitivity (`Yield@K`) | Height-Bin FN Rate (`[0,8)` đến `[64,∞)`) |
+| :---: | :---: | :---: |
+| ![Pareto](evidence/charts/mining_pareto.png) | ![Budget](evidence/charts/yield_vs_budget.png) | ![HeightBins](evidence/charts/height_bin_fn_rate.png) |
+
+---
+
+### 10 — CVAT Evidence Gallery
+
+> **Trạng thái CVAT hiện tại:** Gói V1 ([artifacts/cvat_t048_export.xml](artifacts/cvat_t048_export.xml)) và gói 1-click Thịnh V2 ([artifacts/v2_thinh_cvat_upload_bundle.zip](artifacts/v2_thinh_cvat_upload_bundle.zip)) đều đã xuất hoàn chỉnh (`53` ảnh union mỗi gói). Tuy nhiên, lần upload tự động lên `https://cvat.edufun.ai` trả về **`HTTP 401`** do token trong `.env.local` hết hạn ([artifacts/cvat_upload_status.json](artifacts/cvat_upload_status.json)), nên `53/53` frame đang ở trạng thái **`PENDING_BAO_REVIEW`** chờ Bảo làm mới token và duyệt tay.
+
+#### V1 Blind COCO Screenshots (`evidence/screenshots/` — 4/4 `share_allowed=yes`)
+
+| `image_id=7511` — Proposed TP (SAHI bắt được FN) | `image_id=282037` — YOLO bỏ sót người nhỏ | `image_id=225670` — Ca sai FP (`aux_conf=0.25`) | `image_id=95862` — Đám đông / Tie-breaker |
 | :---: | :---: | :---: | :---: |
-| **`43.33%`** (`13/30` ảnh)<br>**`+30.00 pp`** (**`3.25×`** vs Baseline `13.33%`)<br>*(V2 POOL chờ dữ liệu mới)* | **`38.9%`** (`7/18`) @ `High-Res 1280` (`0` ảnh FP)<br>**`50.0%`** (`9/18`) @ `SAHI-224` · **`55.6%`** (`10/18`) @ `SAHI-160 c=0.15`<br>*(Baseline `640` bỏ sót `18/23 = 78.26%`)* | **`24.0 ms`** (`640` 1-pass)<br>**`25.5 ms`** (`lowconf 0.05`) · **`65.1 ms`** (`1280`, $\rho=0.9148$)<br>**`50.4 ms`** (`SAHI-480`) · **`294.9 ms`** (`SAHI-224`) | **`34.67` ảnh lỗi/giờ** (`3.25×` vs `10.67` Baseline)<br>Mô phỏng `300` ảnh: **`3.75 giờ`** duyệt tay vs **`22.5 phút`** (`K=30`) |
+| ![7511](evidence/screenshots/01_proposed_tp_sahi_caught.png) | ![282037](evidence/screenshots/02_yolo_missed_small_person.png) | ![225670](evidence/screenshots/03_proposed_fp_limitation.png) | ![95862](evidence/screenshots/04_dense_crowd_or_tiebreaker.png) |
 
-### Nâng cấp Chính của Protocol V2 (`configs/protocol_v2.yaml`)
+#### Thịnh V2 Crowded COCO Screenshots (`evidence/screenshots_v2_thinh/` — Lọc chặt `share_allowed=yes`, loại bỏ 69 ảnh ND)
 
-- **Data Quality Gate 9 bước (`src/protocol/dataset_contract.py`):** Kiểm tra toàn vẹn tệp, PIL, bản quyền, trùng lặp SHA-256/`pHash`, chồng chéo DEV–POOL, chặn `100%` ảnh trùng V1 (`cross_version_overlap=0`), kiểm tra `public_pool/` sạch GT, và siết phân bố DEV (`coverage >= 0.20`, `concentration <= 0.35`).
-- **6-Bin Taxonomy & Matching Chuẩn hóa (`src/protocol/matching.py`):** Phân tầng `ultra_tiny [0,8)`, `tiny [8,16)`, `small [16,24)`, `upper_small [24,32)`, `medium [32,64)`, `large [64,∞)`; bắt buộc ghép 1-1 toàn bộ `person` **trước** khi lọc `< 32 px`, đối chiếu chéo `greedy_conf` vs `hungarian`.
-- **Đánh giá Đa chiều M38 (`src/metrics/evaluator.py`, `M00..M07`):** Đo đồng thời **Mining Quality** (`Yield@K`, `Delta Yield`, `Lift@K`, `AP Ranking`, `Spearman rho`, `FN Recovery`), **Compute Cost** (`p50/p95 ms`, `VRAM`, `tiles`), và **Annotation Efficiency** (`verified_discoveries_per_hour`, `images_per_discovery`).
+| `image_id=432898` — Proposed TP recovered FN | `image_id=421060` — YOLO missed small person | `image_id=365521` — Edge / FP analysis | `image_id=509014` — Dense crowd small persons |
+| :---: | :---: | :---: | :---: |
+| ![432898](evidence/screenshots_v2_thinh/01_proposed_tp_recovered_fn.png) | ![421060](evidence/screenshots_v2_thinh/02_yolo_missed_small_person.png) | ![365521](evidence/screenshots_v2_thinh/03_proposed_edge_or_fp_case.png) | ![509014](evidence/screenshots_v2_thinh/04_dense_crowd_small_persons.png) |
 
-### 5 Điểm Nhấn Hỏi–Đáp Bảo vệ (5 Defense Q&A Highlights)
+---
 
-1. **Nỗi đau dữ liệu FN:** Trong AI pre-labeling, lỗi vẽ nhầm (FP) chỉ mất 2 giây để xóa, nhưng lỗi bỏ sót người nhỏ `< 32 px` (FN) để lại vùng ảnh trống trơn khiến người duyệt dễ bỏ qua; `yolo26n-seg` (`imgsz=640`) bỏ sót tới **`78.26%` (`18/23`)** người nhỏ trên DEV (và **`100%`** ở bin `< 8 px`).
-2. **Dữ liệu sạch & Không leakage:** Tách cứng DEV/POOL, kiểm tra bản quyền `200/200` mẫu, khử trùng lặp SHA-256 + `pHash`, khóa SHA-256 trước khi mở GT V1 (`783aabb`), và sang V2 chạy **DEV-only** (`assert_dev_only()`), cấm dùng lại V1 POOL trong lúc chờ bộ dữ liệu mới của Thịnh vượt qua 9/9 cổng Quality Gate.
-3. **Lý do chọn `yolo26n-seg`:** Đây là mô hình mục tiêu cố định cực nhẹ (`24.0 ms/ảnh`, `122.9 MB` VRAM trên Quadro P1000) dùng cho thực tế; PedMine không thay thế mô hình đích mà dùng chính nó ở góc nhìn phóng đại/bất đồng chi phí thấp để phát hiện điểm mù `< 32 px` gửi về CVAT sửa nhãn.
-4. **Ưu điểm Protocol V2:** Bổ sung Data Quality Gate 9 bước (phát hiện V1 DEV mới đạt `15%` coverage và `39.1%` concentration), matching 6-bin không tái sử dụng hộp, thước đo đa chiều M38 (chứng minh `imgsz=1280` đạt $\rho=0.9148$ chỉ trong `65.1 ms` thay vì đốt `485 ms` cho `SAHI-160`), và thiết kế **Cascade + Exploration Quota** tránh thiên lệch điểm mù.
-5. **PoC & Mô phỏng 300 ảnh (`3.75 giờ`):** Ở định mức `45 giây/ảnh`, rà soát toàn bộ `300` ảnh tốn **`3.75 giờ`**, trong khi chọn Top-`30` (`22.5 phút`) tiết kiệm `90%` nhân lực; theo PoC V1 thực nghiệm, PedMine nâng hiệu suất tìm lỗi từ `10.67` lên **`34.67` ca/giờ** (`3.25×` — xem `2.31` ảnh trúng `1` lỗi thay vì `7.50` ảnh).
+### 11 — Limitations
 
+1. **Cỡ mẫu kiểm định nhỏ:** `40 DEV / 160 POOL` (V1) và `50 DEV / 150 POOL` (Thịnh V2) với ngân sách đánh giá `K = 30`.
+2. **Khoảng cách miền dữ liệu (COCO ≠ ADAS ODD):** Ảnh COCO `val2017` (~640 px, ảnh Flickr đa bối cảnh) khác với camera hành trình ADAS độ phân giải cao (1080p/4K).
+3. **Phơi nhiễm tiền huấn luyện (Pretrained Exposure):** `yolo26n-seg.pt` được tiền huấn luyện trên hệ sinh thái COCO nên hiệu năng có thể hơi lạc quan so với dữ liệu ngoài phân phối.
+4. **Thiếu `group_id` cảnh quay ở V1:** Toàn bộ `data_manifest.csv` V1 ghi `group_id = unknown` do COCO `val2017` không cung cấp mã chuỗi video/chuyến thu.
+5. **Thịnh V2 Curation Bias & Overlap:** Tập Thịnh V2 lọc theo GT (`>= 5` người `< 40 px`) đẩy `base_rate` POOL lên `0.9733` (làm hẹp trần `Lift@30` xuống `1.03×`), đồng thời còn **`24` ảnh trùng với V1** (`cross_version_overlap = 24` FAIL).
+6. **Chi phí tính toán của SAHI lát cắt mịn:** `SAHI-160` tốn `~506 ms/ảnh` và `SAHI-224` tốn `~309 ms/ảnh` trên Quadro P1000 so với `~24 ms/ảnh` của 1-pass `640`.
+7. **Báo động giả ở ngưỡng phụ (`image_id=225670`):** Hạ `aux_conf = 0.25` (thấp hơn `0.30`) giúp tăng độ nhạy nhưng có thể sinh dự đoán dương tính giả trên nền trống không chứa người thật.
+
+---
+
+### 12 — Reproduce (Zero Credentials)
+
+```powershell
+# 1. Cài đặt phụ thuộc
+pip install -r requirements.txt
+
+# 2. Kiểm định V1 POOL (kiểm tra SHA-256 lock + chấm điểm Baseline vs Proposed)
+python src/verify.py
+
+# 3. Kiểm định Thịnh V2 POOL (kiểm tra SHA-256 lock + xuất báo cáo & CVAT bundle)
+python src/benchmarks/verify_thinh_v2.py
+
+# 4. Chạy toàn bộ unit tests (38/38 PASS)
+python -m unittest discover -s tests -v
+```
+
+*(Bước upload CVAT tách riêng để không lộ thông tin xác thực: cấu hình `CVAT_TOKEN` trong tệp cục bộ `.env.local` ngoài Git và chạy `python src/build_cvat_bundle.py` hoặc upload thủ công `artifacts/v2_thinh_cvat_upload_bundle.zip`.)*
+
+---
+
+### 13 — Rubric Coverage ([docs/RUBRIC_AUDIT.md](docs/RUBRIC_AUDIT.md))
+
+| Rubric | Max Points | Key Evidence | Status |
+| :--- | :---: | :--- | :---: |
+| **Mandatory Gate** | Pass/Fail | `git log -p --all` (0 secrets/GT), SHA-256 locks (`783aabb`, `b494bb7`), `24` V1/V2 overlap disclosed | **PARTIAL** |
+| **RUB-01** | 20 pts | `submission.json`, `docs/RESEARCH.md`, `docs/TECHNICAL_RESEARCH_V2.md`, `docs/PROTOCOL.md` | **PASS** |
+| **RUB-02** | 20 pts | `data_manifest.csv`, `artifacts/thinh_v2_manifest.csv`, `src/protocol/dataset_contract.py` (`7/7` PASS) | **PARTIAL** |
+| **RUB-03** | 25 pts | `evidence/selected.csv`, `reports/EXPERIMENT_RESULTS.md`, `reports/THINH_V2_EXPERIMENT_RESULTS.md`, `38/38` tests | **PARTIAL** |
+| **RUB-04** | 25 pts | `evidence/screenshots/`, `evidence/screenshots_v2_thinh/` (ND-safe), CVAT XML (`HTTP 401`, `PENDING_BAO_REVIEW`) | **PENDING_HUMAN_REVIEW** |
+| **RUB-05** | 10 pts | `README.md`, `TEAM.md` (MSSV Bảo chờ xác minh), `docs/DEMO_SCRIPT.md`, `docs/DEFENSE_QA.md` | **PARTIAL** |
+| **RUB-06 (Bonus)** | +15 pts | Protocol V2 M38 framework, 6-bin matching, Quadro P1000 benchmarks, Pareto & Thinh V2 | **PARTIAL** |
+
+---
+
+### 14 — Conclusion
+
+- **Hiệu quả thực chứng trên kho mù V1:** `SAHI-480 + Tie-breaker` nâng `Yield@30` từ `13.33%` (`4/30`) lên **`43.33%` (`13/30`)** (**`+30.00 pp`**, **`3.25×`**) và tìm thấy **`54`** người nhỏ bị bỏ sót (so với `22` của Random).
+- **Khả năng thu hồi trên đám đông dày đặc (Thịnh V2):** `M04_SAHI_t224` đạt **`100.00%` (`30/30`)** `Yield@30` (so với `93.33%` của Random), nâng `FN Recovery Rate` lên **`59.56%`** (`+26` hộp FN) trong `44.259s` GPU POOL.
+- **Kỷ luật khoa học nghiêm ngặt:** Tách cứng `DEV`/`POOL`/`private_gt`, khóa SHA-256 trước khi mở nhãn, và công bố minh bạch mọi hạn chế (`base_rate=0.9733`, `24` ảnh overlap, `69` ảnh ND).
+- **Tối ưu chi phí–hiệu năng trên DEV:** Bộ benchmark M38 chỉ ra `M04_SAHI_t320` là điểm Pareto cân bằng nhất (`AP=0.999`, `163.3 ms`) còn `M02_LowConf_Small` đạt `33.3%` FN Recovery chỉ trong `26.4 ms`.
+- **Hành động cuối để chốt `completed`:** Bảo làm mới token CVAT (`401`), hoàn tất rà soát `53` frame (`PENDING_BAO_REVIEW`), và cập nhật MSSV đầy đủ trong `TEAM.md`.
+
+---
+
+### 15 — Submission & Artifact Index
+
+- **Core Submission:** [submission.json](submission.json) · [data_manifest.csv](data_manifest.csv) · [evidence/selected.csv](evidence/selected.csv)
+- **Presentation & Defense:** [docs/PRESENTATION.md](docs/PRESENTATION.md) · [docs/DEMO_SCRIPT.md](docs/DEMO_SCRIPT.md) · [docs/DEFENSE_QA.md](docs/DEFENSE_QA.md) · [docs/RUBRIC_AUDIT.md](docs/RUBRIC_AUDIT.md)
+- **Protocols & Reports:** [docs/PROTOCOL.md](docs/PROTOCOL.md) · [docs/PROTOCOL_V2.md](docs/PROTOCOL_V2.md) · [reports/EXPERIMENT_RESULTS.md](reports/EXPERIMENT_RESULTS.md) · [reports/THINH_V2_EXPERIMENT_RESULTS.md](reports/THINH_V2_EXPERIMENT_RESULTS.md)

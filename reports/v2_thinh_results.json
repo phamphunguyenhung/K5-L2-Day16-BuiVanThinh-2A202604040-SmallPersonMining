@@ -1,0 +1,959 @@
+{
+  "_meta": {
+    "status": "ACTIVE_SSOT",
+    "ttl": "30d",
+    "owner": "A08-A09",
+    "created": "2026-11-30",
+    "expires": "2026-12-30"
+  },
+  "timestamp_utc": "2026-11-30T09:42:14Z",
+  "sha256_verified": {
+    "artifacts/v2_thinh_baseline_locked.csv": "e3a86137a700869d0b2df6eb1098b76c3d17638524bf8020a7c06efa9335dad2",
+    "artifacts/v2_thinh_proposed_locked.csv": "52c8f1bcf687af6a2bef1c208f8727ec1f4e0fa2abc5ad6024d1c42bb647a104"
+  },
+  "selection_hashes_meta": {
+    "pool_count": 150,
+    "k": 30,
+    "baseline_unique_count": 30,
+    "proposed_unique_count": 30,
+    "overlap_count": 7,
+    "overlap_image_ids": [
+      125572,
+      188465,
+      239274,
+      254814,
+      266981,
+      282037,
+      432898
+    ]
+  },
+  "inputs": {
+    "pool_gt": "C:\\Users\\ppnh1\\Downloads\\DeA_data_coco200_dongnguoi\\labels_pool_LOCKED\\instances_pool.json",
+    "yolo_preds": "D:\\06-Learning\\AIA-VINGROUP\\learning\\day16\\labs\\K5-L2-Day16-Mau-Nop-Bai-A-E-v02\\A\\artifacts\\v2_thinh_pool_yolo_preds.json",
+    "aux_preds": "artifacts\\v2_thinh_pool_aux_preds.json",
+    "yolo_config_name": null,
+    "aux_config_name": null
+  },
+  "protocol": {
+    "conf_thresh": 0.3,
+    "iou_thresh": 0.5,
+    "small_height_range_px": [
+      0,
+      32.0
+    ],
+    "iscrowd": 0,
+    "matching_policy": "greedy_conf"
+  },
+  "pool_overview": {
+    "pool_images": 150,
+    "pool_fn_images": 146,
+    "base_rate": 0.973333,
+    "height_bin_breakdown": {
+      "ultra_tiny": {
+        "range_px": [
+          0.0,
+          8.0
+        ],
+        "total": 97,
+        "tp": 1,
+        "fn": 96,
+        "fn_rate": 0.989691,
+        "recall": 0.010309
+      },
+      "tiny": {
+        "range_px": [
+          8.0,
+          16.0
+        ],
+        "total": 316,
+        "tp": 27,
+        "fn": 289,
+        "fn_rate": 0.914557,
+        "recall": 0.085443
+      },
+      "small": {
+        "range_px": [
+          16.0,
+          24.0
+        ],
+        "total": 276,
+        "tp": 45,
+        "fn": 231,
+        "fn_rate": 0.836957,
+        "recall": 0.163043
+      },
+      "upper_small": {
+        "range_px": [
+          24.0,
+          32.0
+        ],
+        "total": 276,
+        "tp": 69,
+        "fn": 207,
+        "fn_rate": 0.75,
+        "recall": 0.25
+      },
+      "medium": {
+        "range_px": [
+          32.0,
+          64.0
+        ],
+        "total": 470,
+        "tp": 193,
+        "fn": 277,
+        "fn_rate": 0.589362,
+        "recall": 0.410638
+      },
+      "large": {
+        "range_px": [
+          64.0,
+          null
+        ],
+        "total": 253,
+        "tp": 220,
+        "fn": 33,
+        "fn_rate": 0.130435,
+        "recall": 0.869565
+      }
+    }
+  },
+  "curation_bias_disclosure": {
+    "curation_rule": "Thinh V2 was curated from COCO 2017 val using GT filtering (>=5 non-crowd person boxes with height < 40 px per image).",
+    "pool_images_with_ge5_lt40px": 150,
+    "lt40px_per_image_min": 5,
+    "lt40px_per_image_median": 8.0,
+    "lt40px_per_image_max": 13,
+    "pool_total_small_lt32_persons": 965,
+    "pool_images_with_small_lt32": 149,
+    "max_theoretical_lift": 1.0274
+  },
+  "union_unique_images": 53,
+  "overlap_images": 7,
+  "overlap_image_ids": [
+    125572,
+    188465,
+    239274,
+    254814,
+    266981,
+    282037,
+    432898
+  ],
+  "baseline": {
+    "name": "Baseline Top-30",
+    "selected": 30,
+    "verified_fn_images": 28,
+    "verified_no_fn_images": 2,
+    "yield_at_k": {
+      "@5": 0.8,
+      "@10": 0.8,
+      "@20": 0.9,
+      "@30": 0.933333
+    },
+    "lift_at_30": 0.958904,
+    "total_small_persons": 194,
+    "total_detected_small_persons": 37,
+    "total_missed_small_persons": 157,
+    "recovered_small_persons": 83,
+    "fn_recovery_rate": 0.528662,
+    "verified_discoveries_per_hour": 74.6667,
+    "review_sec_per_image": 45.0,
+    "height_bin_breakdown": {
+      "ultra_tiny": {
+        "range_px": [
+          0.0,
+          8.0
+        ],
+        "total": 16,
+        "tp": 1,
+        "fn": 15,
+        "fn_rate": 0.9375,
+        "recall": 0.0625
+      },
+      "tiny": {
+        "range_px": [
+          8.0,
+          16.0
+        ],
+        "total": 76,
+        "tp": 10,
+        "fn": 66,
+        "fn_rate": 0.868421,
+        "recall": 0.131579
+      },
+      "small": {
+        "range_px": [
+          16.0,
+          24.0
+        ],
+        "total": 44,
+        "tp": 10,
+        "fn": 34,
+        "fn_rate": 0.772727,
+        "recall": 0.227273
+      },
+      "upper_small": {
+        "range_px": [
+          24.0,
+          32.0
+        ],
+        "total": 58,
+        "tp": 16,
+        "fn": 42,
+        "fn_rate": 0.724138,
+        "recall": 0.275862
+      },
+      "medium": {
+        "range_px": [
+          32.0,
+          64.0
+        ],
+        "total": 93,
+        "tp": 39,
+        "fn": 54,
+        "fn_rate": 0.580645,
+        "recall": 0.419355
+      },
+      "large": {
+        "range_px": [
+          64.0,
+          null
+        ],
+        "total": 44,
+        "tp": 39,
+        "fn": 5,
+        "fn_rate": 0.113636,
+        "recall": 0.886364
+      }
+    },
+    "per_image": [
+      {
+        "rank": 1,
+        "image_id": 304812,
+        "sample_id": "000000304812",
+        "small_total": 5,
+        "small_tp": 0,
+        "fn_count": 5,
+        "has_fn": true,
+        "recovered_fn_small": 1
+      },
+      {
+        "rank": 2,
+        "image_id": 421060,
+        "sample_id": "000000421060",
+        "small_total": 10,
+        "small_tp": 0,
+        "fn_count": 10,
+        "has_fn": true,
+        "recovered_fn_small": 4
+      },
+      {
+        "rank": 3,
+        "image_id": 432898,
+        "sample_id": "000000432898",
+        "small_total": 12,
+        "small_tp": 2,
+        "fn_count": 10,
+        "has_fn": true,
+        "recovered_fn_small": 8
+      },
+      {
+        "rank": 4,
+        "image_id": 229948,
+        "sample_id": "000000229948",
+        "small_total": 4,
+        "small_tp": 1,
+        "fn_count": 3,
+        "has_fn": true,
+        "recovered_fn_small": 0
+      },
+      {
+        "rank": 5,
+        "image_id": 365521,
+        "sample_id": "000000365521",
+        "small_total": 0,
+        "small_tp": 0,
+        "fn_count": 0,
+        "has_fn": false,
+        "recovered_fn_small": 0
+      },
+      {
+        "rank": 6,
+        "image_id": 178744,
+        "sample_id": "000000178744",
+        "small_total": 9,
+        "small_tp": 0,
+        "fn_count": 9,
+        "has_fn": true,
+        "recovered_fn_small": 5
+      },
+      {
+        "rank": 7,
+        "image_id": 395180,
+        "sample_id": "000000395180",
+        "small_total": 5,
+        "small_tp": 5,
+        "fn_count": 0,
+        "has_fn": false,
+        "recovered_fn_small": 0
+      },
+      {
+        "rank": 8,
+        "image_id": 1761,
+        "sample_id": "000000001761",
+        "small_total": 5,
+        "small_tp": 0,
+        "fn_count": 5,
+        "has_fn": true,
+        "recovered_fn_small": 0
+      },
+      {
+        "rank": 9,
+        "image_id": 352491,
+        "sample_id": "000000352491",
+        "small_total": 5,
+        "small_tp": 1,
+        "fn_count": 4,
+        "has_fn": true,
+        "recovered_fn_small": 3
+      },
+      {
+        "rank": 10,
+        "image_id": 209222,
+        "sample_id": "000000209222",
+        "small_total": 5,
+        "small_tp": 0,
+        "fn_count": 5,
+        "has_fn": true,
+        "recovered_fn_small": 0
+      },
+      {
+        "rank": 11,
+        "image_id": 188465,
+        "sample_id": "000000188465",
+        "small_total": 4,
+        "small_tp": 0,
+        "fn_count": 4,
+        "has_fn": true,
+        "recovered_fn_small": 2
+      },
+      {
+        "rank": 12,
+        "image_id": 166747,
+        "sample_id": "000000166747",
+        "small_total": 5,
+        "small_tp": 0,
+        "fn_count": 5,
+        "has_fn": true,
+        "recovered_fn_small": 3
+      },
+      {
+        "rank": 13,
+        "image_id": 5037,
+        "sample_id": "000000005037",
+        "small_total": 5,
+        "small_tp": 3,
+        "fn_count": 2,
+        "has_fn": true,
+        "recovered_fn_small": 1
+      },
+      {
+        "rank": 14,
+        "image_id": 239274,
+        "sample_id": "000000239274",
+        "small_total": 5,
+        "small_tp": 1,
+        "fn_count": 4,
+        "has_fn": true,
+        "recovered_fn_small": 3
+      },
+      {
+        "rank": 15,
+        "image_id": 254814,
+        "sample_id": "000000254814",
+        "small_total": 6,
+        "small_tp": 1,
+        "fn_count": 5,
+        "has_fn": true,
+        "recovered_fn_small": 4
+      },
+      {
+        "rank": 16,
+        "image_id": 282037,
+        "sample_id": "000000282037",
+        "small_total": 8,
+        "small_tp": 0,
+        "fn_count": 8,
+        "has_fn": true,
+        "recovered_fn_small": 6
+      },
+      {
+        "rank": 17,
+        "image_id": 125572,
+        "sample_id": "000000125572",
+        "small_total": 9,
+        "small_tp": 1,
+        "fn_count": 8,
+        "has_fn": true,
+        "recovered_fn_small": 6
+      },
+      {
+        "rank": 18,
+        "image_id": 262048,
+        "sample_id": "000000262048",
+        "small_total": 4,
+        "small_tp": 2,
+        "fn_count": 2,
+        "has_fn": true,
+        "recovered_fn_small": 1
+      },
+      {
+        "rank": 19,
+        "image_id": 7281,
+        "sample_id": "000000007281",
+        "small_total": 7,
+        "small_tp": 2,
+        "fn_count": 5,
+        "has_fn": true,
+        "recovered_fn_small": 5
+      },
+      {
+        "rank": 20,
+        "image_id": 508917,
+        "sample_id": "000000508917",
+        "small_total": 2,
+        "small_tp": 0,
+        "fn_count": 2,
+        "has_fn": true,
+        "recovered_fn_small": 1
+      },
+      {
+        "rank": 21,
+        "image_id": 204329,
+        "sample_id": "000000204329",
+        "small_total": 8,
+        "small_tp": 3,
+        "fn_count": 5,
+        "has_fn": true,
+        "recovered_fn_small": 3
+      },
+      {
+        "rank": 22,
+        "image_id": 471789,
+        "sample_id": "000000471789",
+        "small_total": 8,
+        "small_tp": 4,
+        "fn_count": 4,
+        "has_fn": true,
+        "recovered_fn_small": 4
+      },
+      {
+        "rank": 23,
+        "image_id": 133819,
+        "sample_id": "000000133819",
+        "small_total": 6,
+        "small_tp": 1,
+        "fn_count": 5,
+        "has_fn": true,
+        "recovered_fn_small": 1
+      },
+      {
+        "rank": 24,
+        "image_id": 338219,
+        "sample_id": "000000338219",
+        "small_total": 9,
+        "small_tp": 1,
+        "fn_count": 8,
+        "has_fn": true,
+        "recovered_fn_small": 2
+      },
+      {
+        "rank": 25,
+        "image_id": 490936,
+        "sample_id": "000000490936",
+        "small_total": 6,
+        "small_tp": 1,
+        "fn_count": 5,
+        "has_fn": true,
+        "recovered_fn_small": 3
+      },
+      {
+        "rank": 26,
+        "image_id": 486104,
+        "sample_id": "000000486104",
+        "small_total": 5,
+        "small_tp": 0,
+        "fn_count": 5,
+        "has_fn": true,
+        "recovered_fn_small": 2
+      },
+      {
+        "rank": 27,
+        "image_id": 266981,
+        "sample_id": "000000266981",
+        "small_total": 9,
+        "small_tp": 0,
+        "fn_count": 9,
+        "has_fn": true,
+        "recovered_fn_small": 7
+      },
+      {
+        "rank": 28,
+        "image_id": 5586,
+        "sample_id": "000000005586",
+        "small_total": 9,
+        "small_tp": 0,
+        "fn_count": 9,
+        "has_fn": true,
+        "recovered_fn_small": 0
+      },
+      {
+        "rank": 29,
+        "image_id": 186873,
+        "sample_id": "000000186873",
+        "small_total": 7,
+        "small_tp": 2,
+        "fn_count": 5,
+        "has_fn": true,
+        "recovered_fn_small": 3
+      },
+      {
+        "rank": 30,
+        "image_id": 553221,
+        "sample_id": "000000553221",
+        "small_total": 12,
+        "small_tp": 6,
+        "fn_count": 6,
+        "has_fn": true,
+        "recovered_fn_small": 5
+      }
+    ]
+  },
+  "proposed": {
+    "name": "Proposed Top-30",
+    "selected": 30,
+    "verified_fn_images": 30,
+    "verified_no_fn_images": 0,
+    "yield_at_k": {
+      "@5": 1.0,
+      "@10": 1.0,
+      "@20": 1.0,
+      "@30": 1.0
+    },
+    "lift_at_30": 1.027397,
+    "total_small_persons": 207,
+    "total_detected_small_persons": 24,
+    "total_missed_small_persons": 183,
+    "recovered_small_persons": 109,
+    "fn_recovery_rate": 0.595628,
+    "verified_discoveries_per_hour": 80.0,
+    "review_sec_per_image": 45.0,
+    "height_bin_breakdown": {
+      "ultra_tiny": {
+        "range_px": [
+          0.0,
+          8.0
+        ],
+        "total": 1,
+        "tp": 0,
+        "fn": 1,
+        "fn_rate": 1.0,
+        "recall": 0.0
+      },
+      "tiny": {
+        "range_px": [
+          8.0,
+          16.0
+        ],
+        "total": 41,
+        "tp": 1,
+        "fn": 40,
+        "fn_rate": 0.97561,
+        "recall": 0.02439
+      },
+      "small": {
+        "range_px": [
+          16.0,
+          24.0
+        ],
+        "total": 79,
+        "tp": 8,
+        "fn": 71,
+        "fn_rate": 0.898734,
+        "recall": 0.101266
+      },
+      "upper_small": {
+        "range_px": [
+          24.0,
+          32.0
+        ],
+        "total": 86,
+        "tp": 15,
+        "fn": 71,
+        "fn_rate": 0.825581,
+        "recall": 0.174419
+      },
+      "medium": {
+        "range_px": [
+          32.0,
+          64.0
+        ],
+        "total": 116,
+        "tp": 44,
+        "fn": 72,
+        "fn_rate": 0.62069,
+        "recall": 0.37931
+      },
+      "large": {
+        "range_px": [
+          64.0,
+          null
+        ],
+        "total": 55,
+        "tp": 48,
+        "fn": 7,
+        "fn_rate": 0.127273,
+        "recall": 0.872727
+      }
+    },
+    "per_image": [
+      {
+        "rank": 1,
+        "image_id": 39405,
+        "sample_id": "000000039405",
+        "small_total": 9,
+        "small_tp": 0,
+        "fn_count": 9,
+        "has_fn": true,
+        "recovered_fn_small": 4
+      },
+      {
+        "rank": 2,
+        "image_id": 254814,
+        "sample_id": "000000254814",
+        "small_total": 6,
+        "small_tp": 1,
+        "fn_count": 5,
+        "has_fn": true,
+        "recovered_fn_small": 4
+      },
+      {
+        "rank": 3,
+        "image_id": 509014,
+        "sample_id": "000000509014",
+        "small_total": 4,
+        "small_tp": 1,
+        "fn_count": 3,
+        "has_fn": true,
+        "recovered_fn_small": 3
+      },
+      {
+        "rank": 4,
+        "image_id": 188465,
+        "sample_id": "000000188465",
+        "small_total": 4,
+        "small_tp": 0,
+        "fn_count": 4,
+        "has_fn": true,
+        "recovered_fn_small": 2
+      },
+      {
+        "rank": 5,
+        "image_id": 76468,
+        "sample_id": "000000076468",
+        "small_total": 4,
+        "small_tp": 0,
+        "fn_count": 4,
+        "has_fn": true,
+        "recovered_fn_small": 1
+      },
+      {
+        "rank": 6,
+        "image_id": 143572,
+        "sample_id": "000000143572",
+        "small_total": 3,
+        "small_tp": 1,
+        "fn_count": 2,
+        "has_fn": true,
+        "recovered_fn_small": 0
+      },
+      {
+        "rank": 7,
+        "image_id": 378673,
+        "sample_id": "000000378673",
+        "small_total": 6,
+        "small_tp": 0,
+        "fn_count": 6,
+        "has_fn": true,
+        "recovered_fn_small": 4
+      },
+      {
+        "rank": 8,
+        "image_id": 125572,
+        "sample_id": "000000125572",
+        "small_total": 9,
+        "small_tp": 1,
+        "fn_count": 8,
+        "has_fn": true,
+        "recovered_fn_small": 6
+      },
+      {
+        "rank": 9,
+        "image_id": 12120,
+        "sample_id": "000000012120",
+        "small_total": 8,
+        "small_tp": 0,
+        "fn_count": 8,
+        "has_fn": true,
+        "recovered_fn_small": 4
+      },
+      {
+        "rank": 10,
+        "image_id": 57597,
+        "sample_id": "000000057597",
+        "small_total": 5,
+        "small_tp": 0,
+        "fn_count": 5,
+        "has_fn": true,
+        "recovered_fn_small": 4
+      },
+      {
+        "rank": 11,
+        "image_id": 303713,
+        "sample_id": "000000303713",
+        "small_total": 4,
+        "small_tp": 0,
+        "fn_count": 4,
+        "has_fn": true,
+        "recovered_fn_small": 1
+      },
+      {
+        "rank": 12,
+        "image_id": 135890,
+        "sample_id": "000000135890",
+        "small_total": 9,
+        "small_tp": 0,
+        "fn_count": 9,
+        "has_fn": true,
+        "recovered_fn_small": 7
+      },
+      {
+        "rank": 13,
+        "image_id": 282037,
+        "sample_id": "000000282037",
+        "small_total": 8,
+        "small_tp": 0,
+        "fn_count": 8,
+        "has_fn": true,
+        "recovered_fn_small": 6
+      },
+      {
+        "rank": 14,
+        "image_id": 65798,
+        "sample_id": "000000065798",
+        "small_total": 9,
+        "small_tp": 0,
+        "fn_count": 9,
+        "has_fn": true,
+        "recovered_fn_small": 2
+      },
+      {
+        "rank": 15,
+        "image_id": 163057,
+        "sample_id": "000000163057",
+        "small_total": 3,
+        "small_tp": 0,
+        "fn_count": 3,
+        "has_fn": true,
+        "recovered_fn_small": 3
+      },
+      {
+        "rank": 16,
+        "image_id": 141671,
+        "sample_id": "000000141671",
+        "small_total": 5,
+        "small_tp": 0,
+        "fn_count": 5,
+        "has_fn": true,
+        "recovered_fn_small": 4
+      },
+      {
+        "rank": 17,
+        "image_id": 376900,
+        "sample_id": "000000376900",
+        "small_total": 3,
+        "small_tp": 0,
+        "fn_count": 3,
+        "has_fn": true,
+        "recovered_fn_small": 0
+      },
+      {
+        "rank": 18,
+        "image_id": 134322,
+        "sample_id": "000000134322",
+        "small_total": 11,
+        "small_tp": 2,
+        "fn_count": 9,
+        "has_fn": true,
+        "recovered_fn_small": 1
+      },
+      {
+        "rank": 19,
+        "image_id": 51938,
+        "sample_id": "000000051938",
+        "small_total": 9,
+        "small_tp": 1,
+        "fn_count": 8,
+        "has_fn": true,
+        "recovered_fn_small": 7
+      },
+      {
+        "rank": 20,
+        "image_id": 432898,
+        "sample_id": "000000432898",
+        "small_total": 12,
+        "small_tp": 2,
+        "fn_count": 10,
+        "has_fn": true,
+        "recovered_fn_small": 8
+      },
+      {
+        "rank": 21,
+        "image_id": 173057,
+        "sample_id": "000000173057",
+        "small_total": 7,
+        "small_tp": 2,
+        "fn_count": 5,
+        "has_fn": true,
+        "recovered_fn_small": 4
+      },
+      {
+        "rank": 22,
+        "image_id": 138639,
+        "sample_id": "000000138639",
+        "small_total": 10,
+        "small_tp": 2,
+        "fn_count": 8,
+        "has_fn": true,
+        "recovered_fn_small": 5
+      },
+      {
+        "rank": 23,
+        "image_id": 218439,
+        "sample_id": "000000218439",
+        "small_total": 5,
+        "small_tp": 0,
+        "fn_count": 5,
+        "has_fn": true,
+        "recovered_fn_small": 0
+      },
+      {
+        "rank": 24,
+        "image_id": 266981,
+        "sample_id": "000000266981",
+        "small_total": 9,
+        "small_tp": 0,
+        "fn_count": 9,
+        "has_fn": true,
+        "recovered_fn_small": 7
+      },
+      {
+        "rank": 25,
+        "image_id": 305317,
+        "sample_id": "000000305317",
+        "small_total": 11,
+        "small_tp": 2,
+        "fn_count": 9,
+        "has_fn": true,
+        "recovered_fn_small": 6
+      },
+      {
+        "rank": 26,
+        "image_id": 201418,
+        "sample_id": "000000201418",
+        "small_total": 8,
+        "small_tp": 2,
+        "fn_count": 6,
+        "has_fn": true,
+        "recovered_fn_small": 5
+      },
+      {
+        "rank": 27,
+        "image_id": 145020,
+        "sample_id": "000000145020",
+        "small_total": 5,
+        "small_tp": 0,
+        "fn_count": 5,
+        "has_fn": true,
+        "recovered_fn_small": 2
+      },
+      {
+        "rank": 28,
+        "image_id": 239274,
+        "sample_id": "000000239274",
+        "small_total": 5,
+        "small_tp": 1,
+        "fn_count": 4,
+        "has_fn": true,
+        "recovered_fn_small": 3
+      },
+      {
+        "rank": 29,
+        "image_id": 546823,
+        "sample_id": "000000546823",
+        "small_total": 4,
+        "small_tp": 0,
+        "fn_count": 4,
+        "has_fn": true,
+        "recovered_fn_small": 3
+      },
+      {
+        "rank": 30,
+        "image_id": 332351,
+        "sample_id": "000000332351",
+        "small_total": 12,
+        "small_tp": 6,
+        "fn_count": 6,
+        "has_fn": true,
+        "recovered_fn_small": 3
+      }
+    ]
+  },
+  "delta_yield_pp": {
+    "@5": 20.0,
+    "@10": 20.0,
+    "@20": 10.0,
+    "@30": 6.6667
+  },
+  "cvat_export": {
+    "xml_path": "artifacts/v2_thinh_cvat_export.xml",
+    "task_name": "T048-DAY16-A-THINH-V2-SMALL-PERSON-FN",
+    "image_count": 53,
+    "screenshots_dir": "evidence/screenshots_v2_thinh",
+    "screenshots": [
+      {
+        "file": "evidence/screenshots_v2_thinh/01_proposed_tp_recovered_fn.png",
+        "image_id": 432898,
+        "share_allowed": "yes",
+        "license_ref": "Attribution-NonCommercial-ShareAlike License (http://creativecommons.org/licenses/by-nc-sa/2.0/); flickr=http://farm4.staticflickr.com/3419/3919163103_2b358eefba_z.jpg"
+      },
+      {
+        "file": "evidence/screenshots_v2_thinh/02_yolo_missed_small_person.png",
+        "image_id": 421060,
+        "share_allowed": "yes",
+        "license_ref": "Attribution-NonCommercial-ShareAlike License (http://creativecommons.org/licenses/by-nc-sa/2.0/); flickr=http://farm5.staticflickr.com/4032/4576291926_f0b6eae164_z.jpg"
+      },
+      {
+        "file": "evidence/screenshots_v2_thinh/03_proposed_edge_or_fp_case.png",
+        "image_id": 365521,
+        "share_allowed": "yes",
+        "license_ref": "Attribution-ShareAlike License (http://creativecommons.org/licenses/by-sa/2.0/); flickr=http://farm9.staticflickr.com/8029/7920294234_223ebd5544_z.jpg"
+      },
+      {
+        "file": "evidence/screenshots_v2_thinh/04_dense_crowd_small_persons.png",
+        "image_id": 509014,
+        "share_allowed": "yes",
+        "license_ref": "Attribution-NonCommercial License (http://creativecommons.org/licenses/by-nc/2.0/); flickr=http://farm6.staticflickr.com/5174/5399604278_fb1e5741c4_z.jpg"
+      }
+    ]
+  }
+}
