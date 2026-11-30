@@ -1,0 +1,34 @@
+# @status: ACTIVE_SSOT
+# @ttl: permanent
+# @owner: A02-A03
+# @created: 2026-11-30
+# @expires: never
+
+dataset:
+  name: "COCO 2017 Validation"
+  version: "val2017"
+  annotations_path: "D:/07-Competitions-Hackathons/vinai20k/datasets/public_coco_raw/annotations/instances_val2017.json"
+  total_images: 200
+  dev_count: 40
+  pool_count: 160
+  k: 30
+  seed: 16
+
+detector:
+  name: "yolo26n-seg.pt"
+  weights_path: "D:/07-Competitions-Hackathons/vinai20k/yolo26n-seg.pt"
+  imgsz: 640
+  conf_threshold: 0.30
+  iou_verify: 0.50
+  person_class_id: 0
+
+small_person:
+  min_height_px: 0
+  max_height_px: 32  # strictly 0 < height < 32
+  exclude_iscrowd: true
+
+sahi:
+  tile_sizes: [320, 480]
+  overlap_ratio: 0.20
+  aux_conf: 0.25
+  match_iou: 0.50
