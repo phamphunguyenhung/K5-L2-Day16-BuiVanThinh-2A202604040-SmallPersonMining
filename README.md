@@ -5,7 +5,7 @@
 **AI20K Cohort 5 · Level 2 · Day 16 · Track A · Team T048**
 
 [![Status](https://img.shields.io/badge/Submission-partial_(PENDING__BAO__REVIEW)-amber)](#10--cvat-evidence-gallery)
-[![Tests](https://img.shields.io/badge/Unit_Tests-38%2F38_PASS-brightgreen)](#12--reproduce)
+[![Tests](https://img.shields.io/badge/Unit_Tests-48%2F48_PASS-brightgreen)](#12--reproduce)
 [![Detector](https://img.shields.io/badge/Target_Model-yolo26n--seg.pt_(640px)-blue)](#04--problem-definition)
 [![Protocol](https://img.shields.io/badge/Anti--Leakage-SHA--256_Locked-informational)](#06--scientific-protocol)
 
@@ -56,7 +56,7 @@
 | :--- | :--- | :--- | :--- |
 | **Bùi Văn Thịnh** *(Trưởng nhóm)* | `2A202604040` | [@buivanthinhtxt-del](https://github.com/buivanthinhtxt-del) | Nghiên cứu COCO/SAHI ([docs/RESEARCH.md](docs/RESEARCH.md)), chuẩn bị dữ liệu V1 & Thịnh V2, kiểm tra bản quyền `data_manifest.csv` & `thinh_v2_manifest.csv`, phân tích tương quan DEV. |
 | **Phạm Phú Nguyễn Hưng** | `2A202604062` | [@phamphunguyenhung](https://github.com/phamphunguyenhung) | Thiết kế giao thức chống rò rỉ V1/V2 ([docs/PROTOCOL.md](docs/PROTOCOL.md), [docs/PROTOCOL_V2.md](docs/PROTOCOL_V2.md)), xây dựng framework M38, khóa SHA-256, kiểm định `src/verify.py` & `verify_thinh_v2.py`, kiểm toán [docs/RUBRIC_AUDIT.md](docs/RUBRIC_AUDIT.md). |
-| **Bảo** | *MSSV cần xác minh* | [@baodu1204](https://github.com/baodu1204) | Pipeline xuất CVAT XML 1.1 (`src/cvat_export.py`, `src/build_cvat_bundle.py`), tạo ảnh minh chứng, phân tích ca sai `225670`. *Đang chờ làm mới token CVAT (`401`) & hoàn tất `PENDING_BAO_REVIEW`.* |
+| **Lê Duy Bảo** | `2A202603257` | [@baodu1204](https://github.com/baodu1204) | Pipeline xuất CVAT XML 1.1 (`src/cvat_export.py`, `src/build_cvat_bundle.py`), tạo ảnh minh chứng, phân tích ca sai `225670`. *Đã import 6 task lên CVAT local (`localhost:8080`); đang chờ hoàn tất duyệt tay `PENDING_BAO_REVIEW` & đồng bộ server online.* |
 
 ---
 
@@ -141,6 +141,31 @@ flowchart LR
   - **`M04_SAHI_t320_o20_c25` (Top AP / Pareto Reference):** `AP Ranking = 0.999`, `Yield@30 = 1.000`, `FN Recovery = 32.5%` (`76/234`), `p50 = 163.3 ms` (giảm `67.0%` chi phí tính toán so với `t160`).
   - **`M04_SAHI_t224_o20_c25` (Frozen for Thịnh V2 POOL @ `b494bb7`):** Tăng **`FN Recovery` lên `40.6%`** (`+8.1 pp` so với `t320`) trong khi tổng thời gian chạy trên 150 ảnh POOL là **`44.259s`** (đạt ngưỡng `<= 45s`).
   - **`M02_LowConf_Small` (Single-Pass siêu nhẹ):** Đạt `33.3%` FN Recovery chỉ với `26.4 ms/ảnh` (giảm `93.9%` chi phí tính toán).
+- **V3 Prototype Benchmarks (`DEV-only` — [reports/V3_PROTOTYPE_BENCHMARKS.md](reports/V3_PROTOTYPE_BENCHMARKS.md)):**
+  - **`R02` ROI-Gated + Horizon-Band `SAHI-224` (`<= 3` tiles/ảnh):** Giảm `73.2–79.1%` số tile, tăng tốc **`3.22×–4.31×`** (`p50 = 68.4 ms` V1 DEV / `96.1 ms` Thịnh V2 DEV), nâng `Recovery Precision` lên **`46.2%–48.6%`** và `AP Ranking` lên **`0.7309` (V1) / `0.9934` (Thịnh V2)**.
+  - **`R03` `IoA >= 0.50` Containment Filter:** Giảm `33–36%` ứng viên rác và tăng `Recovery Precision` thêm **`+7.64` đến `+12.50 pp`** (`48/48` unit tests PASS).
+
+#### Bảng Benchmark đầy đủ 17 cấu hình (`M00–M07` trên Thịnh V2 DEV, xem chi tiết tại [reports/THINH_V2_DEV_TOURNAMENT.md](reports/THINH_V2_DEV_TOURNAMENT.md))
+
+| Method | Family | Y@5 | Y@10 | Y@20 | Y@30 | AP Rank | FN Rec | Rec Prec | p50 (ms) | Total (s) | Compute Red. |
+| :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| `M04_SAHI_t320_o20_c25` | Fixed-SAHI | 1.000 | 1.000 | 1.000 | 1.000 | **0.999** | 32.5% | 45.5% | 163.3 | 7.77 | 67.0% |
+| `M03_MultiRes_960` | Multi-Res | 1.000 | 1.000 | 1.000 | 1.000 | 0.998 | 16.7% | **63.9%** | 42.8 | 2.46 | 89.6% |
+| `M03_MultiRes_1280` | Multi-Res | 1.000 | 1.000 | 1.000 | 1.000 | 0.998 | 26.5% | 58.5% | 70.6 | 3.66 | 84.5% |
+| `M04_SAHI_t480_o20_c25` | Fixed-SAHI | 1.000 | 1.000 | 1.000 | 1.000 | 0.997 | 14.5% | 52.3% | 53.6 | 3.08 | 86.9% |
+| `M00_Random` | Baseline | 1.000 | 1.000 | 1.000 | 1.000 | 0.996 | 0.0% | 0.0% | 0.0 | 0.00 | 100.0% |
+| `M02_LowConf_Small` | Single-Pass | 1.000 | 1.000 | 1.000 | 1.000 | 0.996 | 33.3% | 21.4% | 26.4 | 1.44 | 93.9% |
+| `M02_LowConf_S04` | Single-Pass | 1.000 | 1.000 | 1.000 | 1.000 | 0.994 | 33.3% | 21.4% | 26.4 | 1.44 | 93.9% |
+| `M04_SAHI_t160_o20_c25` | Fixed-SAHI | 1.000 | 1.000 | 1.000 | 1.000 | 0.991 | 40.6% | 26.7% | 506.3 | 23.53 | 0.0% |
+| `M05_Adaptive_SAHI` | Adaptive-SAHI | 1.000 | 1.000 | 1.000 | 0.967 | 0.990 | **41.0%** | 35.7% | 314.6 | 15.53 | 34.0% |
+| `M07_Cascade_B100` | Cascade | 1.000 | 1.000 | 1.000 | 0.967 | 0.990 | **41.0%** | 35.7% | 343.2 | 16.94 | 28.0% |
+| `M07_Cascade_B50` | Cascade | 1.000 | 1.000 | 1.000 | 0.967 | 0.987 | 33.3% | 29.2% | 114.0 | 9.14 | 61.2% |
+| `M07_Cascade_B75` | Cascade | 1.000 | 1.000 | 1.000 | 0.967 | 0.986 | 35.9% | 31.8% | 339.0 | 13.26 | 43.7% |
+| `M07_Cascade_B25` | Cascade | 1.000 | 1.000 | 1.000 | 0.967 | 0.985 | 34.2% | 26.3% | 26.8 | 5.22 | 77.8% |
+| `M06_Hybrid_3Signal` | Hybrid | 1.000 | 1.000 | 1.000 | 0.967 | 0.984 | **41.0%** | 35.7% | 380.5 | 19.49 | 17.2% |
+| **`M04_SAHI_t224_o20_c25`** *(Frozen POOL)* | Fixed-SAHI | 1.000 | 1.000 | 0.950 | 0.967 | 0.982 | **40.6%** | 34.2% | 309.4 | 14.09 | 40.1% |
+| `M06_Hybrid_Fusion` | Hybrid | 1.000 | 1.000 | 0.950 | 0.967 | 0.972 | **41.0%** | 35.7% | 337.5 | 17.05 | 27.6% |
+| `M01_PersonDensity` | Single-Pass | 1.000 | 0.900 | 0.950 | 0.967 | 0.958 | 0.0% | 0.0% | 22.6 | 1.53 | 93.5% |
 
 | Pareto Frontier (Cost vs Quality) | Budget Sensitivity (`Yield@K`) | Height-Bin FN Rate (`[0,8)` đến `[64,∞)`) |
 | :---: | :---: | :---: |
@@ -203,7 +228,7 @@ python src/verify.py
 # 3. Kiểm định Thịnh V2 POOL (kiểm tra SHA-256 lock + xuất báo cáo & CVAT bundle)
 python src/benchmarks/verify_thinh_v2.py
 
-# 4. Chạy toàn bộ unit tests (44/44 PASS)
+# 4. Chạy toàn bộ unit tests (48/48 PASS)
 python -m unittest discover -s tests -v
 ```
 
@@ -218,7 +243,7 @@ python -m unittest discover -s tests -v
 | **Mandatory Gate** | Pass/Fail | `git log -p --all` (0 secrets/GT), SHA-256 locks (`783aabb`, `b494bb7`), `24` V1/V2 overlap disclosed | **PARTIAL** |
 | **RUB-01** | 20 pts | `submission.json`, `docs/RESEARCH.md`, `docs/TECHNICAL_RESEARCH_V2.md`, `docs/PROTOCOL.md` | **PASS** |
 | **RUB-02** | 20 pts | `data_manifest.csv`, `artifacts/thinh_v2_manifest.csv`, `src/protocol/dataset_contract.py` (`7/7` PASS) | **PARTIAL** |
-| **RUB-03** | 25 pts | `evidence/selected.csv`, `reports/EXPERIMENT_RESULTS.md`, `reports/THINH_V2_EXPERIMENT_RESULTS.md`, `38/38` tests | **PARTIAL** |
+| **RUB-03** | 25 pts | `evidence/selected.csv`, `reports/EXPERIMENT_RESULTS.md`, `reports/THINH_V2_EXPERIMENT_RESULTS.md`, `48/48` tests | **PARTIAL** |
 | **RUB-04** | 25 pts | `evidence/screenshots/`, `evidence/screenshots_v2_thinh/` (ND-safe), CVAT XML (`HTTP 401`, `PENDING_BAO_REVIEW`) | **PENDING_HUMAN_REVIEW** |
 | **RUB-05** | 10 pts | `README.md`, `TEAM.md` (MSSV Bảo chờ xác minh), `docs/DEMO_SCRIPT.md`, `docs/DEFENSE_QA.md` | **PARTIAL** |
 | **RUB-06 (Bonus)** | +15 pts | Protocol V2 M38 framework, 6-bin matching, Quadro P1000 benchmarks, Pareto & Thinh V2 | **PARTIAL** |
@@ -239,4 +264,4 @@ python -m unittest discover -s tests -v
 
 - **Core Submission:** [submission.json](submission.json) · [data_manifest.csv](data_manifest.csv) · [evidence/selected.csv](evidence/selected.csv)
 - **Presentation & Defense:** [docs/PRESENTATION.md](docs/PRESENTATION.md) · [docs/DEMO_SCRIPT.md](docs/DEMO_SCRIPT.md) · [docs/DEFENSE_QA.md](docs/DEFENSE_QA.md) · [docs/RUBRIC_AUDIT.md](docs/RUBRIC_AUDIT.md)
-- **Protocols & Reports:** [docs/PROTOCOL.md](docs/PROTOCOL.md) · [docs/PROTOCOL_V2.md](docs/PROTOCOL_V2.md) · [docs/CVAT_REVIEW_GUIDE.md](docs/CVAT_REVIEW_GUIDE.md) · [docs/FUTURE_IMPROVEMENTS.md](docs/FUTURE_IMPROVEMENTS.md) · [reports/EXPERIMENT_RESULTS.md](reports/EXPERIMENT_RESULTS.md) · [reports/THINH_V2_EXPERIMENT_RESULTS.md](reports/THINH_V2_EXPERIMENT_RESULTS.md) · [reports/CVAT_IMPORT_VERIFICATION.md](reports/CVAT_IMPORT_VERIFICATION.md)
+- **Protocols & Reports:** [docs/PROTOCOL.md](docs/PROTOCOL.md) · [docs/PROTOCOL_V2.md](docs/PROTOCOL_V2.md) · [docs/CVAT_REVIEW_GUIDE.md](docs/CVAT_REVIEW_GUIDE.md) · [docs/FUTURE_IMPROVEMENTS.md](docs/FUTURE_IMPROVEMENTS.md) · [reports/EXPERIMENT_RESULTS.md](reports/EXPERIMENT_RESULTS.md) · [reports/THINH_V2_EXPERIMENT_RESULTS.md](reports/THINH_V2_EXPERIMENT_RESULTS.md) · [reports/CVAT_IMPORT_VERIFICATION.md](reports/CVAT_IMPORT_VERIFICATION.md) · [reports/V3_PROTOTYPE_BENCHMARKS.md](reports/V3_PROTOTYPE_BENCHMARKS.md)
