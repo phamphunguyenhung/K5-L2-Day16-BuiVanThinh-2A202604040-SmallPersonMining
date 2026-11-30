@@ -164,6 +164,17 @@ flowchart LR
 | :---: | :---: | :---: | :---: |
 | ![432898](evidence/screenshots_v2_thinh/01_proposed_tp_recovered_fn.png) | ![421060](evidence/screenshots_v2_thinh/02_yolo_missed_small_person.png) | ![365521](evidence/screenshots_v2_thinh/03_proposed_edge_or_fp_case.png) | ![509014](evidence/screenshots_v2_thinh/04_dense_crowd_small_persons.png) |
 
+#### CVAT 6-Task Refactor & So sánh 3 cột (`evidence/cvat_demo/` — 100% `share_allowed=yes`)
+
+Để loại bỏ tình trạng `1.998` boxes chồng 4 lớp trên Task 72 gốc, toàn bộ 53 ảnh union (Thịnh V2) được tách thành **6 task chuyên biệt** trong Project CVAT Local (`T048-00-MASTER-EVIDENCE` giữ nguyên `1.998` shapes; `01-YOLO-BASELINE`: `263`; `02-SAHI-DETECTION`: `489` sau lọc `IoA >= 0.50`; `03-FALSE-NEGATIVE-REVIEW`: `292`; `04-FINAL-QC-DEMO`: `788`; `05-DEMO-SHORTLIST`: `181` trên 10 frames — môi trường demo cục bộ `localhost:8080`, xem [docs/CVAT_REVIEW_GUIDE.md](docs/CVAT_REVIEW_GUIDE.md) & [reports/CVAT_IMPORT_VERIFICATION.md](reports/CVAT_IMPORT_VERIFICATION.md)).
+
+- **Bất biến kiểm toán GT (53 ảnh union):** `Total Small-Person FN (292) = RECOVERED (119, 40.75%) + UNRECOVERED (173, 59.25%)` — mỗi đối tượng GT xuất hiện **đúng 1 lần**.
+- **SAHI Tile-Fragment Suppression (`IoA >= 0.50`):** Loại `187` mảnh trùng nội bộ + `288` box trùng `YOLO_PERSON` từ `964` box SAHI thô → còn **`489`** box SAHI sạch (`293` `AUXILIARY_FALSE_POSITIVE` gồm `242` `CROWD_AMBIGUOUS` + `51` `UNMATCHED_FP`).
+
+| `image_id=266981` — SAHI cứu `7/9` người nhỏ | `image_id=5586` — Giới hạn ảnh `320×240` (`0/9`) | `image_id=39405` — Lỗi cắt mảnh SAHI (`IoA` fix) | `image_id=421060` — Cả YOLO & SAHI sót nhiều |
+| :---: | :---: | :---: | :---: |
+| ![266981_3col](evidence/cvat_demo/01_266981_sahi_recovered_clear.png) | ![5586_3col](evidence/cvat_demo/03_5586_crowded_scene.png) | ![39405_3col](evidence/cvat_demo/07_39405_auxiliary_fp.png) | ![421060_3col](evidence/cvat_demo/10_421060_both_missed.png) |
+
 ---
 
 ### 11 — Limitations
@@ -175,6 +186,8 @@ flowchart LR
 5. **Thịnh V2 Curation Bias & Overlap:** Tập Thịnh V2 lọc theo GT (`>= 5` người `< 40 px`) đẩy `base_rate` POOL lên `0.9733` (làm hẹp trần `Lift@30` xuống `1.03×`), đồng thời còn **`24` ảnh trùng với V1** (`cross_version_overlap = 24` FAIL).
 6. **Chi phí tính toán của SAHI lát cắt mịn:** `SAHI-160` tốn `~506 ms/ảnh` và `SAHI-224` tốn `~309 ms/ảnh` trên Quadro P1000 so với `~24 ms/ảnh` của 1-pass `640`.
 7. **Báo động giả ở ngưỡng phụ (`image_id=225670`):** Hạ `aux_conf = 0.25` (thấp hơn `0.30`) giúp tăng độ nhạy nhưng có thể sinh dự đoán dương tính giả trên nền trống không chứa người thật.
+8. **Lỗi cắt mảnh rìa tile SAHI (`image_id=39405`):** Khi chưa có bộ lọc `IoA >= 0.50`, các phần cơ thể người lớn bị cắt qua rìa tile (`24×27 px`) có `IoU < 0.50` với box gốc nên bị tính nhầm thành người nhỏ bất đồng (đã khắc phục trong `src/mine.py` & `src/cvat_refactor.py`).
+9. **Ngưỡng phân giải vật lý (`image_id=5586`, `320×240 px`):** Với ảnh gốc độ phân giải quá thấp và người `< 15 px` bị nhòe trên khán đài, cả `yolo26n-seg.pt` lẫn `SAHI-224` đều bỏ sót `9/9`.
 
 ---
 
@@ -190,7 +203,7 @@ python src/verify.py
 # 3. Kiểm định Thịnh V2 POOL (kiểm tra SHA-256 lock + xuất báo cáo & CVAT bundle)
 python src/benchmarks/verify_thinh_v2.py
 
-# 4. Chạy toàn bộ unit tests (38/38 PASS)
+# 4. Chạy toàn bộ unit tests (44/44 PASS)
 python -m unittest discover -s tests -v
 ```
 
