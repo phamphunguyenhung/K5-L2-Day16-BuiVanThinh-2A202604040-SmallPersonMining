@@ -22,6 +22,7 @@ __pycache__/
 data/
 private_gt/
 public_pool/images/
+artifacts/qc_renders/
 *.pt
 *.onnx
 *.zip

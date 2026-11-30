@@ -1,0 +1,33 @@
+{
+  "_meta": {
+    "status": "ACTIVE_SSOT",
+    "ttl": "14d",
+    "owner": "A07",
+    "created": "2026-11-30",
+    "expires": "2026-12-14"
+  },
+  "protocol_commit": "783aabb",
+  "sha256_verified": {
+    "artifacts/baseline_locked.csv": "4f784a217c70a78d0428f65717b99955845e440d16f0426c6d92fa18746b948c",
+    "artifacts/proposed_locked.csv": "43f10b9663608863a3e186ea9a17c76ab7e8e5fcdf669c937d5ea4a5d65e5a16"
+  },
+  "union_unique_images": 53,
+  "overlap_images": 7,
+  "baseline": {
+    "selected": 30,
+    "verified_true": 4,
+    "verified_false": 26,
+    "yield": 0.133333,
+    "yield_pct": 13.33,
+    "total_missed_small_persons": 22
+  },
+  "proposed": {
+    "selected": 30,
+    "verified_true": 13,
+    "verified_false": 17,
+    "yield": 0.433333,
+    "yield_pct": 43.33,
+    "total_missed_small_persons": 54
+  },
+  "improvement_pp": 30.0
+}

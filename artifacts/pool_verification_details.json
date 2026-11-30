@@ -1,0 +1,1473 @@
+{
+  "_meta": {
+    "status": "ACTIVE_SSOT",
+    "ttl": "14d",
+    "owner": "A07",
+    "created": "2026-11-30",
+    "expires": "2026-12-14"
+  },
+  "conf_thresh": 0.3,
+  "iou_thresh": 0.5,
+  "small_height_max_px": 32.0,
+  "union_count": 53,
+  "images": [
+    {
+      "image_id": 5001,
+      "sample_id": "000000005001",
+      "file_name": "000000005001.jpg",
+      "width": 640,
+      "height": 480,
+      "in_baseline": false,
+      "in_proposed": true,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 13,
+      "yolo_persons": 15,
+      "sahi_persons": 19,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 5193,
+      "sample_id": "000000005193",
+      "file_name": "000000005193.jpg",
+      "width": 640,
+      "height": 425,
+      "in_baseline": true,
+      "in_proposed": true,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 6,
+      "yolo_persons": 6,
+      "sahi_persons": 6,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 7511,
+      "sample_id": "000000007511",
+      "file_name": "000000007511.jpg",
+      "width": 640,
+      "height": 480,
+      "in_baseline": true,
+      "in_proposed": true,
+      "verified": true,
+      "missed_small_count": 10,
+      "gt_persons": 13,
+      "yolo_persons": 4,
+      "sahi_persons": 8,
+      "missed_small_persons": [
+        {
+          "annotation_id": 508196,
+          "bbox_xywh": [
+            385.74,
+            274.12,
+            5.95,
+            7.97
+          ],
+          "height_px": 7.97,
+          "matched_iou": 0.001503
+        },
+        {
+          "annotation_id": 561648,
+          "bbox_xywh": [
+            614.16,
+            297.67,
+            15.94,
+            11.44
+          ],
+          "height_px": 11.44,
+          "matched_iou": 0.0
+        },
+        {
+          "annotation_id": 565324,
+          "bbox_xywh": [
+            523.46,
+            276.22,
+            8.34,
+            21.23
+          ],
+          "height_px": 21.23,
+          "matched_iou": 0.0
+        },
+        {
+          "annotation_id": 1271214,
+          "bbox_xywh": [
+            605.67,
+            296.63,
+            9.95,
+            12.01
+          ],
+          "height_px": 12.01,
+          "matched_iou": 0.0
+        },
+        {
+          "annotation_id": 1276770,
+          "bbox_xywh": [
+            623.14,
+            280.75,
+            6.4,
+            15.18
+          ],
+          "height_px": 15.18,
+          "matched_iou": 0.0
+        },
+        {
+          "annotation_id": 1281372,
+          "bbox_xywh": [
+            610.59,
+            277.12,
+            6.18,
+            8.89
+          ],
+          "height_px": 8.89,
+          "matched_iou": 0.0
+        },
+        {
+          "annotation_id": 1301313,
+          "bbox_xywh": [
+            602.26,
+            276.75,
+            8.2,
+            12.71
+          ],
+          "height_px": 12.71,
+          "matched_iou": 0.0
+        },
+        {
+          "annotation_id": 1712988,
+          "bbox_xywh": [
+            511.12,
+            286.87,
+            8.92,
+            12.7
+          ],
+          "height_px": 12.7,
+          "matched_iou": 0.0
+        },
+        {
+          "annotation_id": 2149061,
+          "bbox_xywh": [
+            592.74,
+            272.63,
+            5.0,
+            15.46
+          ],
+          "height_px": 15.46,
+          "matched_iou": 0.0
+        },
+        {
+          "annotation_id": 2164257,
+          "bbox_xywh": [
+            596.38,
+            293.13,
+            10.49,
+            14.91
+          ],
+          "height_px": 14.91,
+          "matched_iou": 0.0
+        }
+      ]
+    },
+    {
+      "image_id": 10995,
+      "sample_id": "000000010995",
+      "file_name": "000000010995.jpg",
+      "width": 640,
+      "height": 480,
+      "in_baseline": true,
+      "in_proposed": false,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 0,
+      "yolo_persons": 0,
+      "sahi_persons": 0,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 11699,
+      "sample_id": "000000011699",
+      "file_name": "000000011699.jpg",
+      "width": 480,
+      "height": 640,
+      "in_baseline": false,
+      "in_proposed": true,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 3,
+      "yolo_persons": 3,
+      "sahi_persons": 3,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 18150,
+      "sample_id": "000000018150",
+      "file_name": "000000018150.jpg",
+      "width": 640,
+      "height": 480,
+      "in_baseline": true,
+      "in_proposed": false,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 2,
+      "yolo_persons": 2,
+      "sahi_persons": 4,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 18380,
+      "sample_id": "000000018380",
+      "file_name": "000000018380.jpg",
+      "width": 640,
+      "height": 426,
+      "in_baseline": false,
+      "in_proposed": true,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 13,
+      "yolo_persons": 12,
+      "sahi_persons": 18,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 95862,
+      "sample_id": "000000095862",
+      "file_name": "000000095862.jpg",
+      "width": 500,
+      "height": 375,
+      "in_baseline": false,
+      "in_proposed": true,
+      "verified": true,
+      "missed_small_count": 3,
+      "gt_persons": 13,
+      "yolo_persons": 12,
+      "sahi_persons": 13,
+      "missed_small_persons": [
+        {
+          "annotation_id": 1705411,
+          "bbox_xywh": [
+            429.19,
+            79.91,
+            7.15,
+            8.86
+          ],
+          "height_px": 8.86,
+          "matched_iou": 0.0
+        },
+        {
+          "annotation_id": 1760718,
+          "bbox_xywh": [
+            312.24,
+            343.29,
+            50.62,
+            31.71
+          ],
+          "height_px": 31.71,
+          "matched_iou": 0.167917
+        },
+        {
+          "annotation_id": 1763478,
+          "bbox_xywh": [
+            335.1,
+            295.11,
+            20.46,
+            16.97
+          ],
+          "height_px": 16.97,
+          "matched_iou": 0.036464
+        }
+      ]
+    },
+    {
+      "image_id": 122962,
+      "sample_id": "000000122962",
+      "file_name": "000000122962.jpg",
+      "width": 640,
+      "height": 424,
+      "in_baseline": false,
+      "in_proposed": true,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 13,
+      "yolo_persons": 17,
+      "sahi_persons": 26,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 135902,
+      "sample_id": "000000135902",
+      "file_name": "000000135902.jpg",
+      "width": 640,
+      "height": 425,
+      "in_baseline": true,
+      "in_proposed": false,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 1,
+      "yolo_persons": 0,
+      "sahi_persons": 1,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 136633,
+      "sample_id": "000000136633",
+      "file_name": "000000136633.jpg",
+      "width": 427,
+      "height": 640,
+      "in_baseline": false,
+      "in_proposed": true,
+      "verified": true,
+      "missed_small_count": 4,
+      "gt_persons": 12,
+      "yolo_persons": 4,
+      "sahi_persons": 10,
+      "missed_small_persons": [
+        {
+          "annotation_id": 1758666,
+          "bbox_xywh": [
+            68.04,
+            257.1,
+            14.16,
+            24.69
+          ],
+          "height_px": 24.69,
+          "matched_iou": 0.021204
+        },
+        {
+          "annotation_id": 1762150,
+          "bbox_xywh": [
+            77.9,
+            257.04,
+            12.75,
+            24.55
+          ],
+          "height_px": 24.55,
+          "matched_iou": 0.014289
+        },
+        {
+          "annotation_id": 1762169,
+          "bbox_xywh": [
+            102.49,
+            264.09,
+            8.13,
+            19.5
+          ],
+          "height_px": 19.5,
+          "matched_iou": 0.022804
+        },
+        {
+          "annotation_id": 2155564,
+          "bbox_xywh": [
+            170.38,
+            253.86,
+            9.46,
+            28.88
+          ],
+          "height_px": 28.88,
+          "matched_iou": 0.0
+        }
+      ]
+    },
+    {
+      "image_id": 148957,
+      "sample_id": "000000148957",
+      "file_name": "000000148957.jpg",
+      "width": 640,
+      "height": 480,
+      "in_baseline": true,
+      "in_proposed": false,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 0,
+      "yolo_persons": 0,
+      "sahi_persons": 0,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 157767,
+      "sample_id": "000000157767",
+      "file_name": "000000157767.jpg",
+      "width": 640,
+      "height": 427,
+      "in_baseline": false,
+      "in_proposed": true,
+      "verified": true,
+      "missed_small_count": 2,
+      "gt_persons": 13,
+      "yolo_persons": 11,
+      "sahi_persons": 14,
+      "missed_small_persons": [
+        {
+          "annotation_id": 1273358,
+          "bbox_xywh": [
+            476.55,
+            195.43,
+            11.81,
+            13.82
+          ],
+          "height_px": 13.82,
+          "matched_iou": 0.032389
+        },
+        {
+          "annotation_id": 1273987,
+          "bbox_xywh": [
+            478.91,
+            190.74,
+            21.25,
+            29.49
+          ],
+          "height_px": 29.49,
+          "matched_iou": 0.046201
+        }
+      ]
+    },
+    {
+      "image_id": 207306,
+      "sample_id": "000000207306",
+      "file_name": "000000207306.jpg",
+      "width": 375,
+      "height": 500,
+      "in_baseline": false,
+      "in_proposed": true,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 1,
+      "yolo_persons": 2,
+      "sahi_persons": 3,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 209222,
+      "sample_id": "000000209222",
+      "file_name": "000000209222.jpg",
+      "width": 640,
+      "height": 427,
+      "in_baseline": false,
+      "in_proposed": true,
+      "verified": true,
+      "missed_small_count": 5,
+      "gt_persons": 13,
+      "yolo_persons": 3,
+      "sahi_persons": 9,
+      "missed_small_persons": [
+        {
+          "annotation_id": 1703195,
+          "bbox_xywh": [
+            222.65,
+            119.33,
+            8.24,
+            13.69
+          ],
+          "height_px": 13.69,
+          "matched_iou": 0.0
+        },
+        {
+          "annotation_id": 1754190,
+          "bbox_xywh": [
+            272.08,
+            113.09,
+            9.74,
+            19.2
+          ],
+          "height_px": 19.2,
+          "matched_iou": 0.0
+        },
+        {
+          "annotation_id": 1764052,
+          "bbox_xywh": [
+            321.59,
+            124.18,
+            20.63,
+            23.43
+          ],
+          "height_px": 23.43,
+          "matched_iou": 0.0
+        },
+        {
+          "annotation_id": 1764351,
+          "bbox_xywh": [
+            458.73,
+            119.25,
+            9.25,
+            12.33
+          ],
+          "height_px": 12.33,
+          "matched_iou": 0.0
+        },
+        {
+          "annotation_id": 2017506,
+          "bbox_xywh": [
+            452.95,
+            119.42,
+            8.11,
+            13.82
+          ],
+          "height_px": 13.82,
+          "matched_iou": 0.0
+        }
+      ]
+    },
+    {
+      "image_id": 211042,
+      "sample_id": "000000211042",
+      "file_name": "000000211042.jpg",
+      "width": 458,
+      "height": 640,
+      "in_baseline": true,
+      "in_proposed": false,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 0,
+      "yolo_persons": 0,
+      "sahi_persons": 0,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 212072,
+      "sample_id": "000000212072",
+      "file_name": "000000212072.jpg",
+      "width": 500,
+      "height": 375,
+      "in_baseline": true,
+      "in_proposed": false,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 0,
+      "yolo_persons": 0,
+      "sahi_persons": 0,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 213422,
+      "sample_id": "000000213422",
+      "file_name": "000000213422.jpg",
+      "width": 640,
+      "height": 428,
+      "in_baseline": true,
+      "in_proposed": false,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 0,
+      "yolo_persons": 0,
+      "sahi_persons": 0,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 218997,
+      "sample_id": "000000218997",
+      "file_name": "000000218997.jpg",
+      "width": 640,
+      "height": 622,
+      "in_baseline": true,
+      "in_proposed": true,
+      "verified": true,
+      "missed_small_count": 4,
+      "gt_persons": 12,
+      "yolo_persons": 7,
+      "sahi_persons": 7,
+      "missed_small_persons": [
+        {
+          "annotation_id": 1269832,
+          "bbox_xywh": [
+            115.14,
+            63.35,
+            37.29,
+            25.01
+          ],
+          "height_px": 25.01,
+          "matched_iou": 0.028198
+        },
+        {
+          "annotation_id": 2022338,
+          "bbox_xywh": [
+            566.86,
+            86.83,
+            6.77,
+            14.33
+          ],
+          "height_px": 14.33,
+          "matched_iou": 0.0
+        },
+        {
+          "annotation_id": 2027013,
+          "bbox_xywh": [
+            529.45,
+            87.82,
+            6.95,
+            12.29
+          ],
+          "height_px": 12.29,
+          "matched_iou": 0.0
+        },
+        {
+          "annotation_id": 2029490,
+          "bbox_xywh": [
+            487.92,
+            75.78,
+            14.38,
+            18.56
+          ],
+          "height_px": 18.56,
+          "matched_iou": 0.0
+        }
+      ]
+    },
+    {
+      "image_id": 224222,
+      "sample_id": "000000224222",
+      "file_name": "000000224222.jpg",
+      "width": 640,
+      "height": 426,
+      "in_baseline": false,
+      "in_proposed": true,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 3,
+      "yolo_persons": 3,
+      "sahi_persons": 4,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 225670,
+      "sample_id": "000000225670",
+      "file_name": "000000225670.jpg",
+      "width": 640,
+      "height": 427,
+      "in_baseline": true,
+      "in_proposed": true,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 0,
+      "yolo_persons": 1,
+      "sahi_persons": 1,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 227482,
+      "sample_id": "000000227482",
+      "file_name": "000000227482.jpg",
+      "width": 640,
+      "height": 480,
+      "in_baseline": true,
+      "in_proposed": false,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 1,
+      "yolo_persons": 1,
+      "sahi_persons": 1,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 243148,
+      "sample_id": "000000243148",
+      "file_name": "000000243148.jpg",
+      "width": 640,
+      "height": 360,
+      "in_baseline": true,
+      "in_proposed": false,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 2,
+      "yolo_persons": 2,
+      "sahi_persons": 3,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 268729,
+      "sample_id": "000000268729",
+      "file_name": "000000268729.jpg",
+      "width": 640,
+      "height": 480,
+      "in_baseline": true,
+      "in_proposed": false,
+      "verified": true,
+      "missed_small_count": 5,
+      "gt_persons": 5,
+      "yolo_persons": 0,
+      "sahi_persons": 0,
+      "missed_small_persons": [
+        {
+          "annotation_id": 1214895,
+          "bbox_xywh": [
+            12.61,
+            228.03,
+            13.15,
+            11.72
+          ],
+          "height_px": 11.72,
+          "matched_iou": 0.0
+        },
+        {
+          "annotation_id": 1293595,
+          "bbox_xywh": [
+            355.37,
+            199.34,
+            6.96,
+            12.43
+          ],
+          "height_px": 12.43,
+          "matched_iou": 0.0
+        },
+        {
+          "annotation_id": 2008997,
+          "bbox_xywh": [
+            0.99,
+            225.17,
+            8.6,
+            16.76
+          ],
+          "height_px": 16.76,
+          "matched_iou": 0.0
+        },
+        {
+          "annotation_id": 2021382,
+          "bbox_xywh": [
+            376.4,
+            205.69,
+            4.89,
+            6.45
+          ],
+          "height_px": 6.45,
+          "matched_iou": 0.0
+        },
+        {
+          "annotation_id": 2029106,
+          "bbox_xywh": [
+            382.01,
+            205.9,
+            7.01,
+            6.59
+          ],
+          "height_px": 6.59,
+          "matched_iou": 0.0
+        }
+      ]
+    },
+    {
+      "image_id": 270244,
+      "sample_id": "000000270244",
+      "file_name": "000000270244.jpg",
+      "width": 640,
+      "height": 428,
+      "in_baseline": true,
+      "in_proposed": false,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 0,
+      "yolo_persons": 0,
+      "sahi_persons": 0,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 280891,
+      "sample_id": "000000280891",
+      "file_name": "000000280891.jpg",
+      "width": 427,
+      "height": 640,
+      "in_baseline": true,
+      "in_proposed": true,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 4,
+      "yolo_persons": 3,
+      "sahi_persons": 2,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 282037,
+      "sample_id": "000000282037",
+      "file_name": "000000282037.jpg",
+      "width": 640,
+      "height": 449,
+      "in_baseline": false,
+      "in_proposed": true,
+      "verified": true,
+      "missed_small_count": 8,
+      "gt_persons": 13,
+      "yolo_persons": 5,
+      "sahi_persons": 8,
+      "missed_small_persons": [
+        {
+          "annotation_id": 1686070,
+          "bbox_xywh": [
+            523.23,
+            120.75,
+            10.66,
+            12.11
+          ],
+          "height_px": 12.11,
+          "matched_iou": 0.0
+        },
+        {
+          "annotation_id": 1691352,
+          "bbox_xywh": [
+            486.71,
+            124.27,
+            10.04,
+            8.76
+          ],
+          "height_px": 8.76,
+          "matched_iou": 0.0
+        },
+        {
+          "annotation_id": 1694113,
+          "bbox_xywh": [
+            501.2,
+            122.74,
+            6.84,
+            10.54
+          ],
+          "height_px": 10.54,
+          "matched_iou": 0.0
+        },
+        {
+          "annotation_id": 1696519,
+          "bbox_xywh": [
+            519.81,
+            82.16,
+            7.18,
+            18.58
+          ],
+          "height_px": 18.58,
+          "matched_iou": 0.0
+        },
+        {
+          "annotation_id": 1697423,
+          "bbox_xywh": [
+            599.42,
+            52.45,
+            5.2,
+            9.57
+          ],
+          "height_px": 9.57,
+          "matched_iou": 0.0
+        },
+        {
+          "annotation_id": 1698181,
+          "bbox_xywh": [
+            89.27,
+            134.78,
+            10.72,
+            25.5
+          ],
+          "height_px": 25.5,
+          "matched_iou": 0.0
+        },
+        {
+          "annotation_id": 1719519,
+          "bbox_xywh": [
+            74.33,
+            131.14,
+            10.53,
+            29.27
+          ],
+          "height_px": 29.27,
+          "matched_iou": 0.0
+        },
+        {
+          "annotation_id": 2014732,
+          "bbox_xywh": [
+            82.07,
+            133.93,
+            9.51,
+            26.3
+          ],
+          "height_px": 26.3,
+          "matched_iou": 0.0
+        }
+      ]
+    },
+    {
+      "image_id": 292225,
+      "sample_id": "000000292225",
+      "file_name": "000000292225.jpg",
+      "width": 320,
+      "height": 240,
+      "in_baseline": false,
+      "in_proposed": true,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 2,
+      "yolo_persons": 3,
+      "sahi_persons": 2,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 292908,
+      "sample_id": "000000292908",
+      "file_name": "000000292908.jpg",
+      "width": 384,
+      "height": 640,
+      "in_baseline": true,
+      "in_proposed": false,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 1,
+      "yolo_persons": 1,
+      "sahi_persons": 1,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 317433,
+      "sample_id": "000000317433",
+      "file_name": "000000317433.jpg",
+      "width": 640,
+      "height": 427,
+      "in_baseline": true,
+      "in_proposed": false,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 1,
+      "yolo_persons": 1,
+      "sahi_persons": 1,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 345466,
+      "sample_id": "000000345466",
+      "file_name": "000000345466.jpg",
+      "width": 500,
+      "height": 375,
+      "in_baseline": false,
+      "in_proposed": true,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 6,
+      "yolo_persons": 5,
+      "sahi_persons": 6,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 369812,
+      "sample_id": "000000369812",
+      "file_name": "000000369812.jpg",
+      "width": 640,
+      "height": 637,
+      "in_baseline": false,
+      "in_proposed": true,
+      "verified": true,
+      "missed_small_count": 5,
+      "gt_persons": 7,
+      "yolo_persons": 2,
+      "sahi_persons": 3,
+      "missed_small_persons": [
+        {
+          "annotation_id": 255492,
+          "bbox_xywh": [
+            144.97,
+            513.06,
+            7.9,
+            26.49
+          ],
+          "height_px": 26.49,
+          "matched_iou": 0.0
+        },
+        {
+          "annotation_id": 259187,
+          "bbox_xywh": [
+            183.69,
+            515.55,
+            7.84,
+            18.16
+          ],
+          "height_px": 18.16,
+          "matched_iou": 0.0
+        },
+        {
+          "annotation_id": 1217579,
+          "bbox_xywh": [
+            166.49,
+            516.94,
+            8.27,
+            25.49
+          ],
+          "height_px": 25.49,
+          "matched_iou": 0.0
+        },
+        {
+          "annotation_id": 1222629,
+          "bbox_xywh": [
+            388.44,
+            517.91,
+            5.96,
+            9.36
+          ],
+          "height_px": 9.36,
+          "matched_iou": 0.0
+        },
+        {
+          "annotation_id": 1740974,
+          "bbox_xywh": [
+            157.91,
+            518.04,
+            5.46,
+            23.51
+          ],
+          "height_px": 23.51,
+          "matched_iou": 0.44996
+        }
+      ]
+    },
+    {
+      "image_id": 377588,
+      "sample_id": "000000377588",
+      "file_name": "000000377588.jpg",
+      "width": 640,
+      "height": 427,
+      "in_baseline": true,
+      "in_proposed": true,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 6,
+      "yolo_persons": 6,
+      "sahi_persons": 7,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 379533,
+      "sample_id": "000000379533",
+      "file_name": "000000379533.jpg",
+      "width": 476,
+      "height": 640,
+      "in_baseline": true,
+      "in_proposed": false,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 0,
+      "yolo_persons": 0,
+      "sahi_persons": 0,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 381971,
+      "sample_id": "000000381971",
+      "file_name": "000000381971.jpg",
+      "width": 640,
+      "height": 427,
+      "in_baseline": false,
+      "in_proposed": true,
+      "verified": true,
+      "missed_small_count": 1,
+      "gt_persons": 7,
+      "yolo_persons": 6,
+      "sahi_persons": 5,
+      "missed_small_persons": [
+        {
+          "annotation_id": 260698,
+          "bbox_xywh": [
+            310.93,
+            268.45,
+            25.82,
+            24.18
+          ],
+          "height_px": 24.18,
+          "matched_iou": 0.0
+        }
+      ]
+    },
+    {
+      "image_id": 404805,
+      "sample_id": "000000404805",
+      "file_name": "000000404805.jpg",
+      "width": 640,
+      "height": 427,
+      "in_baseline": true,
+      "in_proposed": false,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 1,
+      "yolo_persons": 1,
+      "sahi_persons": 1,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 410510,
+      "sample_id": "000000410510",
+      "file_name": "000000410510.jpg",
+      "width": 640,
+      "height": 445,
+      "in_baseline": true,
+      "in_proposed": false,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 1,
+      "yolo_persons": 1,
+      "sahi_persons": 3,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 424551,
+      "sample_id": "000000424551",
+      "file_name": "000000424551.jpg",
+      "width": 640,
+      "height": 480,
+      "in_baseline": true,
+      "in_proposed": false,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 2,
+      "yolo_persons": 2,
+      "sahi_persons": 2,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 433243,
+      "sample_id": "000000433243",
+      "file_name": "000000433243.jpg",
+      "width": 640,
+      "height": 424,
+      "in_baseline": true,
+      "in_proposed": false,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 0,
+      "yolo_persons": 0,
+      "sahi_persons": 0,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 438955,
+      "sample_id": "000000438955",
+      "file_name": "000000438955.jpg",
+      "width": 640,
+      "height": 303,
+      "in_baseline": true,
+      "in_proposed": true,
+      "verified": true,
+      "missed_small_count": 3,
+      "gt_persons": 13,
+      "yolo_persons": 8,
+      "sahi_persons": 9,
+      "missed_small_persons": [
+        {
+          "annotation_id": 1304759,
+          "bbox_xywh": [
+            358.83,
+            96.69,
+            19.07,
+            17.7
+          ],
+          "height_px": 17.7,
+          "matched_iou": 0.016723
+        },
+        {
+          "annotation_id": 1317916,
+          "bbox_xywh": [
+            205.84,
+            116.34,
+            19.07,
+            18.89
+          ],
+          "height_px": 18.89,
+          "matched_iou": 0.056052
+        },
+        {
+          "annotation_id": 2022648,
+          "bbox_xywh": [
+            171.9,
+            140.82,
+            10.55,
+            15.72
+          ],
+          "height_px": 15.72,
+          "matched_iou": 0.0
+        }
+      ]
+    },
+    {
+      "image_id": 447187,
+      "sample_id": "000000447187",
+      "file_name": "000000447187.jpg",
+      "width": 640,
+      "height": 480,
+      "in_baseline": false,
+      "in_proposed": true,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 4,
+      "yolo_persons": 4,
+      "sahi_persons": 6,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 451879,
+      "sample_id": "000000451879",
+      "file_name": "000000451879.jpg",
+      "width": 500,
+      "height": 438,
+      "in_baseline": false,
+      "in_proposed": true,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 4,
+      "yolo_persons": 5,
+      "sahi_persons": 4,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 458325,
+      "sample_id": "000000458325",
+      "file_name": "000000458325.jpg",
+      "width": 640,
+      "height": 427,
+      "in_baseline": false,
+      "in_proposed": true,
+      "verified": true,
+      "missed_small_count": 4,
+      "gt_persons": 12,
+      "yolo_persons": 5,
+      "sahi_persons": 6,
+      "missed_small_persons": [
+        {
+          "annotation_id": 542415,
+          "bbox_xywh": [
+            481.1,
+            183.21,
+            9.65,
+            8.79
+          ],
+          "height_px": 8.79,
+          "matched_iou": 0.0
+        },
+        {
+          "annotation_id": 550186,
+          "bbox_xywh": [
+            414.61,
+            184.3,
+            11.58,
+            13.12
+          ],
+          "height_px": 13.12,
+          "matched_iou": 0.0
+        },
+        {
+          "annotation_id": 1999950,
+          "bbox_xywh": [
+            434.61,
+            177.66,
+            10.67,
+            12.23
+          ],
+          "height_px": 12.23,
+          "matched_iou": 0.0
+        },
+        {
+          "annotation_id": 2205636,
+          "bbox_xywh": [
+            220.76,
+            180.89,
+            9.08,
+            24.22
+          ],
+          "height_px": 24.22,
+          "matched_iou": 0.163057
+        }
+      ]
+    },
+    {
+      "image_id": 465180,
+      "sample_id": "000000465180",
+      "file_name": "000000465180.jpg",
+      "width": 640,
+      "height": 426,
+      "in_baseline": false,
+      "in_proposed": true,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 6,
+      "yolo_persons": 5,
+      "sahi_persons": 8,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 469192,
+      "sample_id": "000000469192",
+      "file_name": "000000469192.jpg",
+      "width": 640,
+      "height": 480,
+      "in_baseline": false,
+      "in_proposed": true,
+      "verified": true,
+      "missed_small_count": 2,
+      "gt_persons": 2,
+      "yolo_persons": 0,
+      "sahi_persons": 1,
+      "missed_small_persons": [
+        {
+          "annotation_id": 1215344,
+          "bbox_xywh": [
+            97.01,
+            283.81,
+            6.22,
+            16.81
+          ],
+          "height_px": 16.81,
+          "matched_iou": 0.0
+        },
+        {
+          "annotation_id": 2009983,
+          "bbox_xywh": [
+            70.46,
+            289.18,
+            6.38,
+            9.92
+          ],
+          "height_px": 9.92,
+          "matched_iou": 0.0
+        }
+      ]
+    },
+    {
+      "image_id": 475387,
+      "sample_id": "000000475387",
+      "file_name": "000000475387.jpg",
+      "width": 640,
+      "height": 431,
+      "in_baseline": false,
+      "in_proposed": true,
+      "verified": true,
+      "missed_small_count": 3,
+      "gt_persons": 11,
+      "yolo_persons": 4,
+      "sahi_persons": 5,
+      "missed_small_persons": [
+        {
+          "annotation_id": 1688644,
+          "bbox_xywh": [
+            624.95,
+            208.86,
+            9.13,
+            19.49
+          ],
+          "height_px": 19.49,
+          "matched_iou": 0.049657
+        },
+        {
+          "annotation_id": 1709281,
+          "bbox_xywh": [
+            403.24,
+            116.15,
+            10.77,
+            21.14
+          ],
+          "height_px": 21.14,
+          "matched_iou": 0.0
+        },
+        {
+          "annotation_id": 1746438,
+          "bbox_xywh": [
+            305.81,
+            106.26,
+            12.54,
+            22.35
+          ],
+          "height_px": 22.35,
+          "matched_iou": 0.0
+        }
+      ]
+    },
+    {
+      "image_id": 475678,
+      "sample_id": "000000475678",
+      "file_name": "000000475678.jpg",
+      "width": 640,
+      "height": 480,
+      "in_baseline": true,
+      "in_proposed": false,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 0,
+      "yolo_persons": 0,
+      "sahi_persons": 0,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 485480,
+      "sample_id": "000000485480",
+      "file_name": "000000485480.jpg",
+      "width": 640,
+      "height": 281,
+      "in_baseline": true,
+      "in_proposed": false,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 3,
+      "yolo_persons": 3,
+      "sahi_persons": 4,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 504589,
+      "sample_id": "000000504589",
+      "file_name": "000000504589.jpg",
+      "width": 427,
+      "height": 640,
+      "in_baseline": true,
+      "in_proposed": false,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 2,
+      "yolo_persons": 2,
+      "sahi_persons": 4,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 507223,
+      "sample_id": "000000507223",
+      "file_name": "000000507223.jpg",
+      "width": 480,
+      "height": 640,
+      "in_baseline": false,
+      "in_proposed": true,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 7,
+      "yolo_persons": 5,
+      "sahi_persons": 5,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 514376,
+      "sample_id": "000000514376",
+      "file_name": "000000514376.jpg",
+      "width": 640,
+      "height": 480,
+      "in_baseline": true,
+      "in_proposed": false,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 0,
+      "yolo_persons": 0,
+      "sahi_persons": 0,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 551820,
+      "sample_id": "000000551820",
+      "file_name": "000000551820.jpg",
+      "width": 640,
+      "height": 425,
+      "in_baseline": false,
+      "in_proposed": true,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 13,
+      "yolo_persons": 10,
+      "sahi_persons": 17,
+      "missed_small_persons": []
+    },
+    {
+      "image_id": 578792,
+      "sample_id": "000000578792",
+      "file_name": "000000578792.jpg",
+      "width": 640,
+      "height": 427,
+      "in_baseline": true,
+      "in_proposed": false,
+      "verified": false,
+      "missed_small_count": 0,
+      "gt_persons": 1,
+      "yolo_persons": 1,
+      "sahi_persons": 1,
+      "missed_small_persons": []
+    }
+  ]
+}

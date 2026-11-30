@@ -1,22 +1,22 @@
 {
   "schema": "day16-codex-v1",
-  "group_id": "",
+  "group_id": "T048",
   "track": "A",
-  "status": "draft",
+  "status": "partial",
   "protocol": {
-    "pool": "",
+    "pool": "coco-2017-val-pool-160",
     "evaluation_unit": "image",
     "baseline": {
-      "name": "",
-      "seed": null
+      "name": "Lấy mẫu ngẫu nhiên không hoàn lại (seed=16)",
+      "seed": 16
     },
     "proposed": {
-      "name": "",
+      "name": "YOLO26n-seg + SAHI-480 Disagreement Mining (tie-breaker yolo_person_count)",
       "seed": null
     },
-    "split_rule": "",
-    "verification_rule": "",
-    "k": null,
-    "target_failure": ""
+    "split_rule": "200 ảnh COCO 2017 val (seed=16): tách 40 DEV để phân tích tương quan/chốt protocol và 160 POOL (public_pool tách biệt hoàn toàn khỏi private_gt); kiểm tra trùng lặp SHA-256 & pHash (0 trùng lặp); group_id=unknown do COCO val2017 không có scene ID đầy đủ.",
+    "verification_rule": "Khóa protocol và 2 danh sách Top-30 (commit 783aabb + SHA-256) trước khi mở private_gt. Matching 1-1 trên person hợp lệ (iscrowd=0) với conf >= 0.30 và IoU >= 0.50; xác minh small person (0 < height < 32 px) bị bỏ sót.",
+    "k": 30,
+    "target_failure": "Ảnh chứa ít nhất một người nhỏ (class person, iscrowd=0, 0 < height < 32 px trên ảnh gốc) bị yolo26n-seg.pt (imgsz=640, conf>=0.30, IoU>=0.50) bỏ sót."
   }
 }
