@@ -239,4 +239,4 @@ python -m unittest discover -s tests -v
 
 - **Core Submission:** [submission.json](submission.json) · [data_manifest.csv](data_manifest.csv) · [evidence/selected.csv](evidence/selected.csv)
 - **Presentation & Defense:** [docs/PRESENTATION.md](docs/PRESENTATION.md) · [docs/DEMO_SCRIPT.md](docs/DEMO_SCRIPT.md) · [docs/DEFENSE_QA.md](docs/DEFENSE_QA.md) · [docs/RUBRIC_AUDIT.md](docs/RUBRIC_AUDIT.md)
-- **Protocols & Reports:** [docs/PROTOCOL.md](docs/PROTOCOL.md) · [docs/PROTOCOL_V2.md](docs/PROTOCOL_V2.md) · [reports/EXPERIMENT_RESULTS.md](reports/EXPERIMENT_RESULTS.md) · [reports/THINH_V2_EXPERIMENT_RESULTS.md](reports/THINH_V2_EXPERIMENT_RESULTS.md)
+- **Protocols & Reports:** [docs/PROTOCOL.md](docs/PROTOCOL.md) · [docs/PROTOCOL_V2.md](docs/PROTOCOL_V2.md) · [docs/CVAT_REVIEW_GUIDE.md](docs/CVAT_REVIEW_GUIDE.md) · [docs/FUTURE_IMPROVEMENTS.md](docs/FUTURE_IMPROVEMENTS.md) · [reports/EXPERIMENT_RESULTS.md](reports/EXPERIMENT_RESULTS.md) · [reports/THINH_V2_EXPERIMENT_RESULTS.md](reports/THINH_V2_EXPERIMENT_RESULTS.md) · [reports/CVAT_IMPORT_VERIFICATION.md](reports/CVAT_IMPORT_VERIFICATION.md)
