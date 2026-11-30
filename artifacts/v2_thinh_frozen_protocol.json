@@ -1,0 +1,64 @@
+{
+  "_meta": {
+    "status": "ACTIVE_SSOT",
+    "ttl": "permanent",
+    "owner": "A07",
+    "created": "2026-11-30",
+    "expires": "never"
+  },
+  "frozen_at_utc": "2026-11-30T09:41:16Z",
+  "team_id": "T048",
+  "lab": "Day 16 Lab A \u2014 Thinh V2",
+  "dataset": {
+    "name": "DeA_data_coco200_dongnguoi",
+    "pool_count": 150,
+    "k": 30,
+    "seed": 16
+  },
+  "small_person_definition": {
+    "category_id": 1,
+    "category_name": "person",
+    "iscrowd": 0,
+    "height_px_gt": 0,
+    "height_px_lt": 32.0
+  },
+  "detector": {
+    "weights": "yolo26n-seg.pt",
+    "weights_sha256": "361fbfabab285c3237700b6bb91d7ecfa602cd945fffda8dbe1242829b71e73f",
+    "imgsz": 640,
+    "conf_threshold": 0.3,
+    "iou_nms": 0.7,
+    "match_iou": 0.5
+  },
+  "baseline": {
+    "method": "random_without_replacement",
+    "k": 30,
+    "seed": 16,
+    "input_order": "sorted image_id ascending"
+  },
+  "proposed": {
+    "method": "M04_SAHI_t224",
+    "sort_key": "(-score, -yolo_person_count, image_id)",
+    "k": 30,
+    "timing": {
+      "num_images": 150,
+      "p50_ms": 314.365,
+      "p95_ms": 403.577,
+      "mean_ms": 294.754,
+      "min_ms": 105.544,
+      "max_ms": 473.502,
+      "total_s": 44.259,
+      "throughput_img_s": 3.389,
+      "peak_vram_mb": 99.77,
+      "forward_passes": 1635,
+      "total_tiles": 1635,
+      "mean_tiles_per_image": 10.9
+    }
+  },
+  "anti_leakage": {
+    "pool_labels_accessed": false,
+    "inputs_read": [
+      "C:\\Users\\ppnh1\\Downloads\\DeA_data_coco200_dongnguoi\\images\\pool"
+    ]
+  }
+}
