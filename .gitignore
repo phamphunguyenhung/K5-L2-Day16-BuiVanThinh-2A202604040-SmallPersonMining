@@ -1,0 +1,33 @@
+# @status: ACTIVE_SSOT
+# @ttl: permanent
+# @owner: phamphunguyenhung
+# @created: 2026-11-30
+# @expires: never
+
+# Python & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.venv_gpu/
+*.egg-info/
+
+# Credentials & local env
+.env
+.env.local
+*.pem
+*.key
+
+# Raw dataset & private ground truth (chống data leakage & không commit dữ liệu gốc)
+data/
+private_gt/
+public_pool/images/
+*.pt
+*.onnx
+*.zip
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
