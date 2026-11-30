@@ -1,0 +1,1384 @@
+{
+  "_meta": {
+    "status": "ACTIVE_SSOT",
+    "ttl": "14d",
+    "owner": "R02+R04",
+    "created": "2026-11-30",
+    "expires": "2026-12-14"
+  },
+  "metadata": {
+    "method": "R02_ROI_Horizon_t224",
+    "dataset": "V1_DEV_40",
+    "weights_path": "D:\\07-Competitions-Hackathons\\vinai20k\\yolo26n-seg.pt",
+    "weights_sha256": "361fbfabab285c3237700b6bb91d7ecfa602cd945fffda8dbe1242829b71e73f",
+    "device": "cuda:0",
+    "tile_size": 224,
+    "max_tiles_per_image": 3,
+    "aux_conf": 0.25,
+    "tile_imgsz": 640,
+    "nms_iou": 0.5,
+    "ioa_suppress_thresh": 0.5,
+    "total_raw_nms_dets": 92,
+    "total_post_ioa_dets": 22,
+    "num_images": 40,
+    "p50_ms": 68.37,
+    "p95_ms": 126.659,
+    "mean_ms": 81.142,
+    "min_ms": 29.365,
+    "max_ms": 240.621,
+    "total_time_s": 3.247,
+    "throughput_img_s": 12.32,
+    "peak_vram_mb": 84.64,
+    "forward_passes": 88,
+    "total_tiles": 88,
+    "mean_tiles_per_image": 2.2
+  },
+  "metrics": {
+    "dataset": "V1_DEV_40",
+    "num_images": 40,
+    "p50_ms": 68.37,
+    "p95_ms": 126.659,
+    "total_s": 3.247,
+    "total_tiles": 88,
+    "tiles_per_img": 2.2,
+    "peak_vram_mb": 84.64,
+    "baseline_small_tp": 5,
+    "baseline_small_fn": 18,
+    "recovered_fn_small": 6,
+    "recovery_fp": 7,
+    "fn_recovery_rate": 0.3333,
+    "recovery_precision": 0.4615,
+    "recovery_f1": 0.3871,
+    "yield_at_10": 0.4,
+    "ap_ranking": 0.7309
+  },
+  "images": [
+    {
+      "image_id": 285,
+      "file_name": "000000000285.jpg",
+      "width": 586,
+      "height": 640,
+      "latency_ms": 95.503,
+      "num_tiles": 2,
+      "selected_tiles_xyxy": [
+        [
+          81,
+          208,
+          305,
+          432
+        ],
+        [
+          281,
+          208,
+          505,
+          432
+        ]
+      ],
+      "sahi_detections": []
+    },
+    {
+      "image_id": 17029,
+      "file_name": "000000017029.jpg",
+      "width": 640,
+      "height": 640,
+      "latency_ms": 52.096,
+      "num_tiles": 2,
+      "selected_tiles_xyxy": [
+        [
+          99,
+          208,
+          323,
+          432
+        ],
+        [
+          317,
+          208,
+          541,
+          432
+        ]
+      ],
+      "sahi_detections": []
+    },
+    {
+      "image_id": 38678,
+      "file_name": "000000038678.jpg",
+      "width": 480,
+      "height": 640,
+      "latency_ms": 126.604,
+      "num_tiles": 2,
+      "selected_tiles_xyxy": [
+        [
+          46,
+          208,
+          270,
+          432
+        ],
+        [
+          210,
+          208,
+          434,
+          432
+        ]
+      ],
+      "sahi_detections": []
+    },
+    {
+      "image_id": 44590,
+      "file_name": "000000044590.jpg",
+      "width": 640,
+      "height": 246,
+      "latency_ms": 122.702,
+      "num_tiles": 3,
+      "selected_tiles_xyxy": [
+        [
+          416,
+          0,
+          640,
+          224
+        ],
+        [
+          204,
+          11,
+          428,
+          235
+        ],
+        [
+          80,
+          0,
+          304,
+          224
+        ]
+      ],
+      "sahi_detections": [
+        {
+          "bbox_xywh": [
+            304.628,
+            108.362,
+            22.546,
+            25.169
+          ],
+          "bbox_xyxy": [
+            304.628,
+            108.362,
+            327.174,
+            133.531
+          ],
+          "confidence": 0.681662,
+          "height_px": 25.169
+        },
+        {
+          "bbox_xywh": [
+            540.614,
+            96.066,
+            29.235,
+            48.802
+          ],
+          "bbox_xyxy": [
+            540.614,
+            96.066,
+            569.849,
+            144.868
+          ],
+          "confidence": 0.606627,
+          "height_px": 48.802
+        }
+      ]
+    },
+    {
+      "image_id": 54654,
+      "file_name": "000000054654.jpg",
+      "width": 407,
+      "height": 640,
+      "latency_ms": 104.635,
+      "num_tiles": 2,
+      "selected_tiles_xyxy": [
+        [
+          22,
+          208,
+          246,
+          432
+        ],
+        [
+          161,
+          208,
+          385,
+          432
+        ]
+      ],
+      "sahi_detections": []
+    },
+    {
+      "image_id": 61108,
+      "file_name": "000000061108.jpg",
+      "width": 640,
+      "height": 480,
+      "latency_ms": 78.348,
+      "num_tiles": 2,
+      "selected_tiles_xyxy": [
+        [
+          99,
+          128,
+          323,
+          352
+        ],
+        [
+          317,
+          128,
+          541,
+          352
+        ]
+      ],
+      "sahi_detections": []
+    },
+    {
+      "image_id": 74646,
+      "file_name": "000000074646.jpg",
+      "width": 480,
+      "height": 640,
+      "latency_ms": 120.115,
+      "num_tiles": 3,
+      "selected_tiles_xyxy": [
+        [
+          91,
+          371,
+          315,
+          595
+        ],
+        [
+          256,
+          365,
+          480,
+          589
+        ],
+        [
+          128,
+          208,
+          352,
+          432
+        ]
+      ],
+      "sahi_detections": [
+        {
+          "bbox_xywh": [
+            216.527,
+            474.15,
+            12.018,
+            26.205
+          ],
+          "bbox_xyxy": [
+            216.527,
+            474.15,
+            228.545,
+            500.354
+          ],
+          "confidence": 0.509786,
+          "height_px": 26.205
+        },
+        {
+          "bbox_xywh": [
+            302.367,
+            471.253,
+            4.822,
+            12.615
+          ],
+          "bbox_xyxy": [
+            302.367,
+            471.253,
+            307.189,
+            483.868
+          ],
+          "confidence": 0.336896,
+          "height_px": 12.615
+        },
+        {
+          "bbox_xywh": [
+            391.993,
+            456.965,
+            8.875,
+            24.203
+          ],
+          "bbox_xyxy": [
+            391.993,
+            456.965,
+            400.868,
+            481.168
+          ],
+          "confidence": 0.308168,
+          "height_px": 24.203
+        },
+        {
+          "bbox_xywh": [
+            266.74,
+            477.08,
+            4.62,
+            9.989
+          ],
+          "bbox_xyxy": [
+            266.74,
+            477.08,
+            271.36,
+            487.069
+          ],
+          "confidence": 0.271349,
+          "height_px": 9.989
+        }
+      ]
+    },
+    {
+      "image_id": 89045,
+      "file_name": "000000089045.jpg",
+      "width": 640,
+      "height": 425,
+      "latency_ms": 59.509,
+      "num_tiles": 2,
+      "selected_tiles_xyxy": [
+        [
+          99,
+          100,
+          323,
+          324
+        ],
+        [
+          317,
+          100,
+          541,
+          324
+        ]
+      ],
+      "sahi_detections": []
+    },
+    {
+      "image_id": 97230,
+      "file_name": "000000097230.jpg",
+      "width": 640,
+      "height": 480,
+      "latency_ms": 62.446,
+      "num_tiles": 2,
+      "selected_tiles_xyxy": [
+        [
+          99,
+          128,
+          323,
+          352
+        ],
+        [
+          317,
+          128,
+          541,
+          352
+        ]
+      ],
+      "sahi_detections": []
+    },
+    {
+      "image_id": 99810,
+      "file_name": "000000099810.jpg",
+      "width": 500,
+      "height": 332,
+      "latency_ms": 55.546,
+      "num_tiles": 2,
+      "selected_tiles_xyxy": [
+        [
+          53,
+          54,
+          277,
+          278
+        ],
+        [
+          223,
+          54,
+          447,
+          278
+        ]
+      ],
+      "sahi_detections": []
+    },
+    {
+      "image_id": 104119,
+      "file_name": "000000104119.jpg",
+      "width": 640,
+      "height": 480,
+      "latency_ms": 54.952,
+      "num_tiles": 2,
+      "selected_tiles_xyxy": [
+        [
+          99,
+          128,
+          323,
+          352
+        ],
+        [
+          317,
+          128,
+          541,
+          352
+        ]
+      ],
+      "sahi_detections": []
+    },
+    {
+      "image_id": 110042,
+      "file_name": "000000110042.jpg",
+      "width": 425,
+      "height": 640,
+      "latency_ms": 85.786,
+      "num_tiles": 3,
+      "selected_tiles_xyxy": [
+        [
+          0,
+          51,
+          224,
+          275
+        ],
+        [
+          0,
+          240,
+          224,
+          464
+        ],
+        [
+          100,
+          208,
+          324,
+          432
+        ]
+      ],
+      "sahi_detections": [
+        {
+          "bbox_xywh": [
+            24.615,
+            122.495,
+            24.38,
+            54.627
+          ],
+          "bbox_xyxy": [
+            24.615,
+            122.495,
+            48.994,
+            177.122
+          ],
+          "confidence": 0.402941,
+          "height_px": 54.627
+        },
+        {
+          "bbox_xywh": [
+            0.118,
+            240.0,
+            32.312,
+            216.722
+          ],
+          "bbox_xyxy": [
+            0.118,
+            240.0,
+            32.43,
+            456.722
+          ],
+          "confidence": 0.34348,
+          "height_px": 216.722
+        }
+      ]
+    },
+    {
+      "image_id": 112626,
+      "file_name": "000000112626.jpg",
+      "width": 423,
+      "height": 640,
+      "latency_ms": 57.36,
+      "num_tiles": 2,
+      "selected_tiles_xyxy": [
+        [
+          28,
+          208,
+          252,
+          432
+        ],
+        [
+          171,
+          208,
+          395,
+          432
+        ]
+      ],
+      "sahi_detections": []
+    },
+    {
+      "image_id": 120853,
+      "file_name": "000000120853.jpg",
+      "width": 640,
+      "height": 428,
+      "latency_ms": 59.92,
+      "num_tiles": 2,
+      "selected_tiles_xyxy": [
+        [
+          99,
+          102,
+          323,
+          326
+        ],
+        [
+          317,
+          102,
+          541,
+          326
+        ]
+      ],
+      "sahi_detections": []
+    },
+    {
+      "image_id": 142238,
+      "file_name": "000000142238.jpg",
+      "width": 640,
+      "height": 427,
+      "latency_ms": 108.127,
+      "num_tiles": 3,
+      "selected_tiles_xyxy": [
+        [
+          0,
+          147,
+          224,
+          371
+        ],
+        [
+          188,
+          103,
+          412,
+          327
+        ],
+        [
+          80,
+          80,
+          304,
+          304
+        ]
+      ],
+      "sahi_detections": [
+        {
+          "bbox_xywh": [
+            0.037,
+            241.797,
+            8.517,
+            44.463
+          ],
+          "bbox_xyxy": [
+            0.037,
+            241.797,
+            8.555,
+            286.26
+          ],
+          "confidence": 0.656141,
+          "height_px": 44.463
+        },
+        {
+          "bbox_xywh": [
+            265.12,
+            117.031,
+            57.234,
+            165.194
+          ],
+          "bbox_xyxy": [
+            265.12,
+            117.031,
+            322.355,
+            282.226
+          ],
+          "confidence": 0.570531,
+          "height_px": 165.194
+        }
+      ]
+    },
+    {
+      "image_id": 148620,
+      "file_name": "000000148620.jpg",
+      "width": 500,
+      "height": 375,
+      "latency_ms": 240.621,
+      "num_tiles": 3,
+      "selected_tiles_xyxy": [
+        [
+          240,
+          3,
+          464,
+          227
+        ],
+        [
+          53,
+          76,
+          277,
+          300
+        ],
+        [
+          276,
+          94,
+          500,
+          318
+        ]
+      ],
+      "sahi_detections": []
+    },
+    {
+      "image_id": 196009,
+      "file_name": "000000196009.jpg",
+      "width": 640,
+      "height": 480,
+      "latency_ms": 106.037,
+      "num_tiles": 2,
+      "selected_tiles_xyxy": [
+        [
+          99,
+          128,
+          323,
+          352
+        ],
+        [
+          317,
+          128,
+          541,
+          352
+        ]
+      ],
+      "sahi_detections": []
+    },
+    {
+      "image_id": 210230,
+      "file_name": "000000210230.jpg",
+      "width": 640,
+      "height": 457,
+      "latency_ms": 127.693,
+      "num_tiles": 3,
+      "selected_tiles_xyxy": [
+        [
+          0,
+          168,
+          224,
+          392
+        ],
+        [
+          99,
+          116,
+          323,
+          340
+        ],
+        [
+          317,
+          116,
+          541,
+          340
+        ]
+      ],
+      "sahi_detections": []
+    },
+    {
+      "image_id": 243626,
+      "file_name": "000000243626.jpg",
+      "width": 385,
+      "height": 289,
+      "latency_ms": 64.83,
+      "num_tiles": 2,
+      "selected_tiles_xyxy": [
+        [
+          15,
+          32,
+          239,
+          256
+        ],
+        [
+          146,
+          32,
+          370,
+          256
+        ]
+      ],
+      "sahi_detections": []
+    },
+    {
+      "image_id": 252716,
+      "file_name": "000000252716.jpg",
+      "width": 426,
+      "height": 640,
+      "latency_ms": 59.708,
+      "num_tiles": 2,
+      "selected_tiles_xyxy": [
+        [
+          202,
+          151,
+          426,
+          375
+        ],
+        [
+          29,
+          208,
+          253,
+          432
+        ]
+      ],
+      "sahi_detections": [
+        {
+          "bbox_xywh": [
+            206.427,
+            249.977,
+            6.678,
+            14.136
+          ],
+          "bbox_xyxy": [
+            206.427,
+            249.977,
+            213.105,
+            264.114
+          ],
+          "confidence": 0.488071,
+          "height_px": 14.136
+        },
+        {
+          "bbox_xywh": [
+            33.728,
+            253.504,
+            5.936,
+            9.502
+          ],
+          "bbox_xyxy": [
+            33.728,
+            253.504,
+            39.664,
+            263.005
+          ],
+          "confidence": 0.340382,
+          "height_px": 9.502
+        }
+      ]
+    },
+    {
+      "image_id": 287347,
+      "file_name": "000000287347.jpg",
+      "width": 478,
+      "height": 640,
+      "latency_ms": 103.693,
+      "num_tiles": 2,
+      "selected_tiles_xyxy": [
+        [
+          46,
+          208,
+          270,
+          432
+        ],
+        [
+          208,
+          208,
+          432,
+          432
+        ]
+      ],
+      "sahi_detections": []
+    },
+    {
+      "image_id": 289516,
+      "file_name": "000000289516.jpg",
+      "width": 304,
+      "height": 640,
+      "latency_ms": 39.585,
+      "num_tiles": 1,
+      "selected_tiles_xyxy": [
+        [
+          0,
+          208,
+          224,
+          432
+        ]
+      ],
+      "sahi_detections": []
+    },
+    {
+      "image_id": 302760,
+      "file_name": "000000302760.jpg",
+      "width": 500,
+      "height": 375,
+      "latency_ms": 68.531,
+      "num_tiles": 2,
+      "selected_tiles_xyxy": [
+        [
+          53,
+          76,
+          277,
+          300
+        ],
+        [
+          223,
+          76,
+          447,
+          300
+        ]
+      ],
+      "sahi_detections": []
+    },
+    {
+      "image_id": 344100,
+      "file_name": "000000344100.jpg",
+      "width": 640,
+      "height": 427,
+      "latency_ms": 90.153,
+      "num_tiles": 3,
+      "selected_tiles_xyxy": [
+        [
+          37,
+          0,
+          261,
+          224
+        ],
+        [
+          99,
+          102,
+          323,
+          326
+        ],
+        [
+          317,
+          102,
+          541,
+          326
+        ]
+      ],
+      "sahi_detections": []
+    },
+    {
+      "image_id": 372577,
+      "file_name": "000000372577.jpg",
+      "width": 480,
+      "height": 640,
+      "latency_ms": 76.018,
+      "num_tiles": 2,
+      "selected_tiles_xyxy": [
+        [
+          46,
+          208,
+          270,
+          432
+        ],
+        [
+          210,
+          208,
+          434,
+          432
+        ]
+      ],
+      "sahi_detections": []
+    },
+    {
+      "image_id": 374545,
+      "file_name": "000000374545.jpg",
+      "width": 549,
+      "height": 640,
+      "latency_ms": 100.356,
+      "num_tiles": 3,
+      "selected_tiles_xyxy": [
+        [
+          74,
+          416,
+          298,
+          640
+        ],
+        [
+          325,
+          416,
+          549,
+          640
+        ],
+        [
+          162,
+          208,
+          386,
+          432
+        ]
+      ],
+      "sahi_detections": [
+        {
+          "bbox_xywh": [
+            248.017,
+            567.817,
+            15.563,
+            24.58
+          ],
+          "bbox_xyxy": [
+            248.017,
+            567.817,
+            263.58,
+            592.396
+          ],
+          "confidence": 0.561875,
+          "height_px": 24.58
+        },
+        {
+          "bbox_xywh": [
+            174.75,
+            521.295,
+            13.687,
+            35.696
+          ],
+          "bbox_xyxy": [
+            174.75,
+            521.295,
+            188.436,
+            556.991
+          ],
+          "confidence": 0.50377,
+          "height_px": 35.696
+        },
+        {
+          "bbox_xywh": [
+            287.842,
+            544.692,
+            10.064,
+            15.453
+          ],
+          "bbox_xyxy": [
+            287.842,
+            544.692,
+            297.907,
+            560.145
+          ],
+          "confidence": 0.483272,
+          "height_px": 15.453
+        },
+        {
+          "bbox_xywh": [
+            169.115,
+            526.358,
+            5.982,
+            17.326
+          ],
+          "bbox_xyxy": [
+            169.115,
+            526.358,
+            175.097,
+            543.684
+          ],
+          "confidence": 0.480412,
+          "height_px": 17.326
+        },
+        {
+          "bbox_xywh": [
+            287.598,
+            418.084,
+            24.366,
+            13.916
+          ],
+          "bbox_xyxy": [
+            287.598,
+            418.084,
+            311.964,
+            432.0
+          ],
+          "confidence": 0.393775,
+          "height_px": 13.916
+        },
+        {
+          "bbox_xywh": [
+            142.575,
+            531.757,
+            11.136,
+            12.391
+          ],
+          "bbox_xyxy": [
+            142.575,
+            531.757,
+            153.712,
+            544.148
+          ],
+          "confidence": 0.302707,
+          "height_px": 12.391
+        },
+        {
+          "bbox_xywh": [
+            165.929,
+            527.886,
+            4.46,
+            16.524
+          ],
+          "bbox_xyxy": [
+            165.929,
+            527.886,
+            170.389,
+            544.41
+          ],
+          "confidence": 0.287962,
+          "height_px": 16.524
+        }
+      ]
+    },
+    {
+      "image_id": 385190,
+      "file_name": "000000385190.jpg",
+      "width": 500,
+      "height": 375,
+      "latency_ms": 117.13,
+      "num_tiles": 3,
+      "selected_tiles_xyxy": [
+        [
+          161,
+          65,
+          385,
+          289
+        ],
+        [
+          0,
+          119,
+          224,
+          343
+        ],
+        [
+          276,
+          76,
+          500,
+          300
+        ]
+      ],
+      "sahi_detections": [
+        {
+          "bbox_xywh": [
+            50.458,
+            120.125,
+            88.476,
+            112.889
+          ],
+          "bbox_xyxy": [
+            50.458,
+            120.125,
+            138.934,
+            233.014
+          ],
+          "confidence": 0.347071,
+          "height_px": 112.889
+        },
+        {
+          "bbox_xywh": [
+            0.028,
+            214.144,
+            8.216,
+            43.023
+          ],
+          "bbox_xyxy": [
+            0.028,
+            214.144,
+            8.244,
+            257.167
+          ],
+          "confidence": 0.33774,
+          "height_px": 43.023
+        },
+        {
+          "bbox_xywh": [
+            248.838,
+            162.03,
+            25.172,
+            36.295
+          ],
+          "bbox_xyxy": [
+            248.838,
+            162.03,
+            274.01,
+            198.324
+          ],
+          "confidence": 0.31302,
+          "height_px": 36.295
+        }
+      ]
+    },
+    {
+      "image_id": 395701,
+      "file_name": "000000395701.jpg",
+      "width": 640,
+      "height": 480,
+      "latency_ms": 68.209,
+      "num_tiles": 2,
+      "selected_tiles_xyxy": [
+        [
+          99,
+          128,
+          323,
+          352
+        ],
+        [
+          317,
+          128,
+          541,
+          352
+        ]
+      ],
+      "sahi_detections": []
+    },
+    {
+      "image_id": 402096,
+      "file_name": "000000402096.jpg",
+      "width": 480,
+      "height": 640,
+      "latency_ms": 84.348,
+      "num_tiles": 2,
+      "selected_tiles_xyxy": [
+        [
+          46,
+          208,
+          270,
+          432
+        ],
+        [
+          210,
+          208,
+          434,
+          432
+        ]
+      ],
+      "sahi_detections": []
+    },
+    {
+      "image_id": 411754,
+      "file_name": "000000411754.jpg",
+      "width": 320,
+      "height": 240,
+      "latency_ms": 29.365,
+      "num_tiles": 1,
+      "selected_tiles_xyxy": [
+        [
+          0,
+          8,
+          224,
+          232
+        ]
+      ],
+      "sahi_detections": []
+    },
+    {
+      "image_id": 419098,
+      "file_name": "000000419098.jpg",
+      "width": 640,
+      "height": 554,
+      "latency_ms": 55.621,
+      "num_tiles": 2,
+      "selected_tiles_xyxy": [
+        [
+          99,
+          165,
+          323,
+          389
+        ],
+        [
+          317,
+          165,
+          541,
+          389
+        ]
+      ],
+      "sahi_detections": []
+    },
+    {
+      "image_id": 430961,
+      "file_name": "000000430961.jpg",
+      "width": 450,
+      "height": 319,
+      "latency_ms": 70.877,
+      "num_tiles": 2,
+      "selected_tiles_xyxy": [
+        [
+          226,
+          0,
+          450,
+          224
+        ],
+        [
+          36,
+          48,
+          260,
+          272
+        ]
+      ],
+      "sahi_detections": []
+    },
+    {
+      "image_id": 431727,
+      "file_name": "000000431727.jpg",
+      "width": 640,
+      "height": 427,
+      "latency_ms": 58.782,
+      "num_tiles": 2,
+      "selected_tiles_xyxy": [
+        [
+          99,
+          102,
+          323,
+          326
+        ],
+        [
+          317,
+          102,
+          541,
+          326
+        ]
+      ],
+      "sahi_detections": []
+    },
+    {
+      "image_id": 442463,
+      "file_name": "000000442463.jpg",
+      "width": 480,
+      "height": 640,
+      "latency_ms": 58.158,
+      "num_tiles": 2,
+      "selected_tiles_xyxy": [
+        [
+          46,
+          208,
+          270,
+          432
+        ],
+        [
+          210,
+          208,
+          434,
+          432
+        ]
+      ],
+      "sahi_detections": []
+    },
+    {
+      "image_id": 454067,
+      "file_name": "000000454067.jpg",
+      "width": 500,
+      "height": 406,
+      "latency_ms": 57.363,
+      "num_tiles": 2,
+      "selected_tiles_xyxy": [
+        [
+          53,
+          91,
+          277,
+          315
+        ],
+        [
+          223,
+          91,
+          447,
+          315
+        ]
+      ],
+      "sahi_detections": []
+    },
+    {
+      "image_id": 456496,
+      "file_name": "000000456496.jpg",
+      "width": 640,
+      "height": 426,
+      "latency_ms": 52.665,
+      "num_tiles": 2,
+      "selected_tiles_xyxy": [
+        [
+          99,
+          101,
+          323,
+          325
+        ],
+        [
+          317,
+          101,
+          541,
+          325
+        ]
+      ],
+      "sahi_detections": []
+    },
+    {
+      "image_id": 473118,
+      "file_name": "000000473118.jpg",
+      "width": 346,
+      "height": 500,
+      "latency_ms": 68.118,
+      "num_tiles": 2,
+      "selected_tiles_xyxy": [
+        [
+          2,
+          138,
+          226,
+          362
+        ],
+        [
+          120,
+          138,
+          344,
+          362
+        ]
+      ],
+      "sahi_detections": []
+    },
+    {
+      "image_id": 482978,
+      "file_name": "000000482978.jpg",
+      "width": 640,
+      "height": 360,
+      "latency_ms": 94.125,
+      "num_tiles": 3,
+      "selected_tiles_xyxy": [
+        [
+          179,
+          124,
+          403,
+          348
+        ],
+        [
+          99,
+          68,
+          323,
+          292
+        ],
+        [
+          317,
+          68,
+          541,
+          292
+        ]
+      ],
+      "sahi_detections": []
+    },
+    {
+      "image_id": 512194,
+      "file_name": "000000512194.jpg",
+      "width": 640,
+      "height": 476,
+      "latency_ms": 55.18,
+      "num_tiles": 2,
+      "selected_tiles_xyxy": [
+        [
+          99,
+          126,
+          323,
+          350
+        ],
+        [
+          317,
+          126,
+          541,
+          350
+        ]
+      ],
+      "sahi_detections": []
+    },
+    {
+      "image_id": 577959,
+      "file_name": "000000577959.jpg",
+      "width": 640,
+      "height": 427,
+      "latency_ms": 54.846,
+      "num_tiles": 2,
+      "selected_tiles_xyxy": [
+        [
+          99,
+          102,
+          323,
+          326
+        ],
+        [
+          317,
+          102,
+          541,
+          326
+        ]
+      ],
+      "sahi_detections": []
+    }
+  ]
+}

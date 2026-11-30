@@ -1,0 +1,148 @@
+{
+  "_meta": {
+    "status": "ACTIVE_SSOT",
+    "ttl": "14d",
+    "owner": "R03-R05",
+    "created": "2026-11-30",
+    "expires": "2026-12-14"
+  },
+  "anti_leakage": "DEV_ONLY (V1 DEV 40 + Thinh V2 DEV 50; zero POOL access)",
+  "datasets": {
+    "v1_dev": {
+      "dataset": "V1_DEV_40",
+      "num_images": 40,
+      "small_person_tp": 5,
+      "small_person_fn": 18,
+      "ablations": [
+        {
+          "variant": "Raw SAHI-224",
+          "candidate_count": 24,
+          "recovered_fn_small": 9,
+          "recovery_fp": 15,
+          "fn_recovery_rate": 0.5,
+          "recovery_precision": 0.375,
+          "recovery_f1": 0.42857142857142855,
+          "ap_ranking": 0.690873015873016,
+          "spearman_rho": 0.6986534016607201,
+          "yield_at_5": 0.8,
+          "yield_at_10": 0.5,
+          "yield_at_20": 0.25,
+          "yield_at_30": 0.2
+        },
+        {
+          "variant": "+IoA>=0.50",
+          "candidate_count": 16,
+          "recovered_fn_small": 8,
+          "recovery_fp": 8,
+          "fn_recovery_rate": 0.4444444444444444,
+          "recovery_precision": 0.5,
+          "recovery_f1": 0.47058823529411764,
+          "ap_ranking": 0.7308641975308642,
+          "spearman_rho": 0.7402656205748774,
+          "yield_at_5": 0.8,
+          "yield_at_10": 0.4,
+          "yield_at_20": 0.2,
+          "yield_at_30": 0.2
+        },
+        {
+          "variant": "+WBF+IoA+Sliver",
+          "candidate_count": 16,
+          "recovered_fn_small": 8,
+          "recovery_fp": 8,
+          "fn_recovery_rate": 0.4444444444444444,
+          "recovery_precision": 0.5,
+          "recovery_f1": 0.47058823529411764,
+          "ap_ranking": 0.7308641975308642,
+          "spearman_rho": 0.7402656205748774,
+          "yield_at_5": 0.8,
+          "yield_at_10": 0.4,
+          "yield_at_20": 0.2,
+          "yield_at_30": 0.2
+        },
+        {
+          "variant": "+Crowd Damping",
+          "candidate_count": 16,
+          "recovered_fn_small": 8,
+          "recovery_fp": 8,
+          "fn_recovery_rate": 0.4444444444444444,
+          "recovery_precision": 0.5,
+          "recovery_f1": 0.47058823529411764,
+          "ap_ranking": 0.7308641975308642,
+          "spearman_rho": 0.7397398637420827,
+          "yield_at_5": 0.8,
+          "yield_at_10": 0.4,
+          "yield_at_20": 0.2,
+          "yield_at_30": 0.2
+        }
+      ]
+    },
+    "thinh_v2_dev": {
+      "dataset": "Thinh_V2_DEV_50",
+      "num_images": 50,
+      "small_person_tp": 64,
+      "small_person_fn": 234,
+      "ablations": [
+        {
+          "variant": "Raw SAHI-224",
+          "candidate_count": 278,
+          "recovered_fn_small": 95,
+          "recovery_fp": 183,
+          "fn_recovery_rate": 0.405982905982906,
+          "recovery_precision": 0.34172661870503596,
+          "recovery_f1": 0.37109374999999994,
+          "ap_ranking": 0.9816027412002905,
+          "spearman_rho": 0.4142201814789947,
+          "yield_at_5": 1.0,
+          "yield_at_10": 1.0,
+          "yield_at_20": 0.95,
+          "yield_at_30": 0.9666666666666667
+        },
+        {
+          "variant": "+IoA>=0.50",
+          "candidate_count": 177,
+          "recovered_fn_small": 74,
+          "recovery_fp": 103,
+          "fn_recovery_rate": 0.3162393162393162,
+          "recovery_precision": 0.4180790960451977,
+          "recovery_f1": 0.36009732360097324,
+          "ap_ranking": 0.9983159572991157,
+          "spearman_rho": 0.4970655836694096,
+          "yield_at_5": 1.0,
+          "yield_at_10": 1.0,
+          "yield_at_20": 1.0,
+          "yield_at_30": 1.0
+        },
+        {
+          "variant": "+WBF+IoA+Sliver",
+          "candidate_count": 181,
+          "recovered_fn_small": 74,
+          "recovery_fp": 107,
+          "fn_recovery_rate": 0.3162393162393162,
+          "recovery_precision": 0.4088397790055249,
+          "recovery_f1": 0.35662650602409635,
+          "ap_ranking": 0.9983159572991157,
+          "spearman_rho": 0.45517931501173753,
+          "yield_at_5": 1.0,
+          "yield_at_10": 1.0,
+          "yield_at_20": 1.0,
+          "yield_at_30": 1.0
+        },
+        {
+          "variant": "+Crowd Damping",
+          "candidate_count": 181,
+          "recovered_fn_small": 74,
+          "recovery_fp": 107,
+          "fn_recovery_rate": 0.3162393162393162,
+          "recovery_precision": 0.4088397790055249,
+          "recovery_f1": 0.35662650602409635,
+          "ap_ranking": 0.9983159572991157,
+          "spearman_rho": 0.3723260662469082,
+          "yield_at_5": 1.0,
+          "yield_at_10": 1.0,
+          "yield_at_20": 1.0,
+          "yield_at_30": 1.0
+        }
+      ]
+    }
+  }
+}
