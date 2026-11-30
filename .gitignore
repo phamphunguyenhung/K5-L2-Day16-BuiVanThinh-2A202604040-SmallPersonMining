@@ -23,6 +23,7 @@ data/
 private_gt/
 public_pool/images/
 artifacts/qc_renders/
+outputs/
 *.pt
 *.onnx
 *.zip
