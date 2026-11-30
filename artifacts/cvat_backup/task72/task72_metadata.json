@@ -1,0 +1,98 @@
+{
+  "task": {
+    "url": "http://localhost:8080/api/tasks/72",
+    "id": 72,
+    "name": "T048-DAY16-A-SMALL-PERSON-FN-THINH-V2",
+    "project_id": null,
+    "project_name": null,
+    "owner": {
+      "url": "http://localhost:8080/api/users/1",
+      "id": 1,
+      "username": "hungpham",
+      "first_name": "",
+      "last_name": ""
+    },
+    "assignee": null,
+    "bug_tracker": "",
+    "created_date": "2026-11-30T09:55:09.384395Z",
+    "updated_date": "2026-11-30T09:57:39.233016Z",
+    "overlap": 0,
+    "segment_size": 53,
+    "status": "annotation",
+    "data_chunk_size": 72,
+    "data_original_chunk_type": "imageset",
+    "data_compressed_chunk_type": "imageset",
+    "data_cloud_storage_id": null,
+    "guide_id": null,
+    "size": 53,
+    "image_quality": 95,
+    "data": 72,
+    "dimension": "2d",
+    "mode": "annotation",
+    "media_type": "image",
+    "subset": "",
+    "organization_id": null,
+    "organization": null,
+    "target_storage": null,
+    "source_storage": null,
+    "jobs": {
+      "count": 1,
+      "completed": 0,
+      "validation": 0,
+      "url": "http://localhost:8080/api/jobs?task_id=72"
+    },
+    "labels": {
+      "url": "http://localhost:8080/api/labels?task_id=72"
+    },
+    "assignee_updated_date": null,
+    "validation_mode": null,
+    "consensus_enabled": false
+  },
+  "jobs": {
+    "count": 1,
+    "next": null,
+    "previous": null,
+    "results": [
+      {
+        "url": "http://localhost:8080/api/jobs/108",
+        "id": 108,
+        "task_id": 72,
+        "task_name": "T048-DAY16-A-SMALL-PERSON-FN-THINH-V2",
+        "project_id": null,
+        "project_name": null,
+        "assignee": null,
+        "guide_id": null,
+        "dimension": "2d",
+        "mode": "annotation",
+        "media_type": "image",
+        "bug_tracker": null,
+        "status": "annotation",
+        "stage": "annotation",
+        "state": "new",
+        "frame_count": 53,
+        "start_frame": 0,
+        "stop_frame": 52,
+        "data_chunk_size": 72,
+        "data_compressed_chunk_type": "imageset",
+        "data_original_chunk_type": "imageset",
+        "created_date": "2026-11-30T09:55:10.053547Z",
+        "updated_date": "2026-11-30T09:57:39.226281Z",
+        "issues": {
+          "url": "http://localhost:8080/api/issues?job_id=108",
+          "count": 0
+        },
+        "labels": {
+          "url": "http://localhost:8080/api/labels?job_id=108"
+        },
+        "type": "annotation",
+        "organization": null,
+        "target_storage": null,
+        "source_storage": null,
+        "assignee_updated_date": null,
+        "parent_job_id": null,
+        "replicas_count": 0,
+        "consensus_replicas": 0
+      }
+    ]
+  }
+}

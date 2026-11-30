@@ -90,17 +90,43 @@ def compute_iou(box_a: list[float], box_b: list[float]) -> float:
     return inter / union if union > 0.0 else 0.0
 
 
+def compute_ioa(small_box: list[float], big_box: list[float]) -> float:
+    """Compute Intersection over Auxiliary-Box Area (IoA) for two [x1, y1, x2, y2] boxes."""
+    ax1, ay1, ax2, ay2 = small_box
+    bx1, by1, bx2, by2 = big_box
+    ix1 = max(ax1, bx1)
+    iy1 = max(ay1, by1)
+    ix2 = min(ax2, bx2)
+    iy2 = min(ay2, by2)
+    inter = max(0.0, ix2 - ix1) * max(0.0, iy2 - iy1)
+    if inter <= 0.0:
+        return 0.0
+    area_small = max(0.0, ax2 - ax1) * max(0.0, ay2 - ay1)
+    return inter / area_small if area_small > 0.0 else 0.0
+
+
 def match_disagreements(
     sahi_small_preds: list[dict[str, Any]],
     yolo_preds: list[dict[str, Any]],
     match_iou: float,
+    containment_ioa: float = 0.50,
 ) -> list[dict[str, Any]]:
-    """Return SAHI small-person preds unmatched by any full-image YOLO person pred."""
+    """Return SAHI small-person preds unmatched by any full-image YOLO person pred.
+
+    Suppresses tile-boundary fragments contained inside already-detected YOLO boxes
+    when IoA >= containment_ioa, while preserving 1-to-1 IoU matching for distinct boxes.
+    """
     sorted_sahi = sorted(sahi_small_preds, key=lambda d: d["confidence"], reverse=True)
     matched_yolo: set[int] = set()
     unmatched: list[dict[str, Any]] = []
 
     for pred in sorted_sahi:
+        # Suppress SAHI tile-chopped fragments contained inside any full-image YOLO person
+        if any(
+            compute_ioa(pred["bbox_xyxy"], y_pred["bbox_xyxy"]) >= containment_ioa
+            for y_pred in yolo_preds
+        ):
+            continue
         best_iou = 0.0
         best_idx = -1
         for idx, y_pred in enumerate(yolo_preds):

@@ -1,0 +1,387 @@
+{
+  "chapters": null,
+  "chunks_updated_date": "2026-11-30T09:55:10.044096Z",
+  "chunk_size": 72,
+  "size": 53,
+  "image_quality": 95,
+  "start_frame": 0,
+  "stop_frame": 52,
+  "frame_filter": "",
+  "frames": [
+    {
+      "width": 427,
+      "height": 640,
+      "name": "000000001761.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 640,
+      "height": 425,
+      "name": "000000005037.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 320,
+      "height": 240,
+      "name": "000000005586.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 640,
+      "height": 361,
+      "name": "000000007281.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 640,
+      "height": 428,
+      "name": "000000012120.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 640,
+      "height": 480,
+      "name": "000000039405.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 640,
+      "height": 480,
+      "name": "000000051938.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 640,
+      "height": 426,
+      "name": "000000057597.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 640,
+      "height": 480,
+      "name": "000000065798.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 640,
+      "height": 480,
+      "name": "000000076468.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 640,
+      "height": 427,
+      "name": "000000125572.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 640,
+      "height": 425,
+      "name": "000000133819.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 640,
+      "height": 480,
+      "name": "000000134322.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 428,
+      "height": 640,
+      "name": "000000135890.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 640,
+      "height": 480,
+      "name": "000000138639.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 640,
+      "height": 335,
+      "name": "000000141671.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 640,
+      "height": 424,
+      "name": "000000143572.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 640,
+      "height": 361,
+      "name": "000000145020.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 640,
+      "height": 480,
+      "name": "000000163057.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 375,
+      "height": 500,
+      "name": "000000166747.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 480,
+      "height": 640,
+      "name": "000000173057.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 640,
+      "height": 428,
+      "name": "000000178744.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 612,
+      "height": 612,
+      "name": "000000186873.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 640,
+      "height": 454,
+      "name": "000000188465.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 500,
+      "height": 375,
+      "name": "000000201418.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 425,
+      "height": 640,
+      "name": "000000204329.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 640,
+      "height": 427,
+      "name": "000000209222.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 480,
+      "height": 640,
+      "name": "000000218439.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 640,
+      "height": 428,
+      "name": "000000229948.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 581,
+      "height": 640,
+      "name": "000000239274.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 640,
+      "height": 480,
+      "name": "000000254814.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 612,
+      "height": 612,
+      "name": "000000262048.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 426,
+      "height": 640,
+      "name": "000000266981.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 640,
+      "height": 449,
+      "name": "000000282037.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 427,
+      "height": 640,
+      "name": "000000303713.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 428,
+      "height": 640,
+      "name": "000000304812.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 334,
+      "height": 500,
+      "name": "000000305317.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 640,
+      "height": 426,
+      "name": "000000332351.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 640,
+      "height": 566,
+      "name": "000000338219.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 640,
+      "height": 480,
+      "name": "000000352491.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 428,
+      "height": 640,
+      "name": "000000365521.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 480,
+      "height": 640,
+      "name": "000000376900.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 640,
+      "height": 426,
+      "name": "000000378673.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 640,
+      "height": 481,
+      "name": "000000395180.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 640,
+      "height": 418,
+      "name": "000000421060.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 500,
+      "height": 500,
+      "name": "000000432898.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 640,
+      "height": 480,
+      "name": "000000471789.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 500,
+      "height": 375,
+      "name": "000000486104.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 480,
+      "height": 640,
+      "name": "000000490936.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 640,
+      "height": 370,
+      "name": "000000508917.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 640,
+      "height": 281,
+      "name": "000000509014.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 640,
+      "height": 480,
+      "name": "000000546823.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 640,
+      "height": 427,
+      "name": "000000553221.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    }
+  ],
+  "deleted_frames": [],
+  "included_frames": null,
+  "storage": "local",
+  "cloud_storage_id": null
+}

@@ -1,0 +1,22 @@
+{
+  "_meta": {
+    "status": "PERMANENT",
+    "ttl": "permanent",
+    "owner": "A01",
+    "created": "2026-11-30",
+    "expires": "never"
+  },
+  "task_id": 72,
+  "backup_files_sha256": {
+    "task72_pre_restore_annotations.json": "7f6b922e9dfb971849a3cf1239abccd9b07e0d5bdcaaf6b57b70b591810a1517",
+    "task72_metadata.json": "ab74c3b88da4e7c80331722cc3cb403ac5b9ec7f3311fc8b399b32ab7dede843",
+    "task72_frame_mapping.json": "15e932137864f452e942bed61df132a8277e9772131f79e488001afb3f2ec891",
+    "task72_original_master.xml": "3e2244d60968f5e6e98cdaec8246679b38c56aedfc600872f4f1f1cbd186a841"
+  },
+  "shape_counts": {
+    "pre_restore_json": 1753,
+    "original_master_xml": 1998,
+    "delta_removed_by_clean_task72": 245,
+    "note": "clean_task72.py removed 245 overlapping boxes from original 1,998 shapes leaving 1,753 shapes."
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "_meta": {
+    "status": "ACTIVE_SSOT",
+    "ttl": "14d",
+    "owner": "A03",
+    "created": "2026-11-30",
+    "expires": "2026-12-14"
+  },
+  "project_id": 8,
+  "project_name": "T048 — PedMine — Small Person Mining",
+  "project_url": "http://localhost:8080/projects/8",
+  "tasks": [
+    {
+      "task_id": 72,
+      "name": "T048-00-MASTER-EVIDENCE",
+      "project_id": 8,
+      "task_url": "http://localhost:8080/tasks/72",
+      "job_ids": [
+        108
+      ],
+      "job_urls": [
+        "http://localhost:8080/tasks/72/jobs/108"
+      ],
+      "frame_count": 53,
+      "shape_count": 1998,
+      "expected_shape_count": 1998,
+      "verified": true,
+      "xml_path": null
+    },
+    {
+      "task_id": 73,
+      "name": "T048-01-YOLO-BASELINE",
+      "project_id": 8,
+      "task_url": "http://localhost:8080/tasks/73",
+      "job_ids": [
+        109
+      ],
+      "job_urls": [
+        "http://localhost:8080/tasks/73/jobs/109"
+      ],
+      "frame_count": 53,
+      "shape_count": 263,
+      "expected_shape_count": 263,
+      "verified": true,
+      "xml_path": "artifacts/cvat_refactored/task_b_yolo_baseline.xml"
+    },
+    {
+      "task_id": 74,
+      "name": "T048-02-SAHI-DETECTION",
+      "project_id": 8,
+      "task_url": "http://localhost:8080/tasks/74",
+      "job_ids": [
+        110
+      ],
+      "job_urls": [
+        "http://localhost:8080/tasks/74/jobs/110"
+      ],
+      "frame_count": 53,
+      "shape_count": 489,
+      "expected_shape_count": 489,
+      "verified": true,
+      "xml_path": "artifacts/cvat_refactored/task_c_sahi_detection.xml"
+    },
+    {
+      "task_id": 75,
+      "name": "T048-03-FALSE-NEGATIVE-REVIEW",
+      "project_id": 8,
+      "task_url": "http://localhost:8080/tasks/75",
+      "job_ids": [
+        111
+      ],
+      "job_urls": [
+        "http://localhost:8080/tasks/75/jobs/111"
+      ],
+      "frame_count": 53,
+      "shape_count": 292,
+      "expected_shape_count": 292,
+      "verified": true,
+      "xml_path": "artifacts/cvat_refactored/task_d_fn_review.xml"
+    },
+    {
+      "task_id": 76,
+      "name": "T048-04-FINAL-QC-DEMO",
+      "project_id": 8,
+      "task_url": "http://localhost:8080/tasks/76",
+      "job_ids": [
+        112
+      ],
+      "job_urls": [
+        "http://localhost:8080/tasks/76/jobs/112"
+      ],
+      "frame_count": 53,
+      "shape_count": 788,
+      "expected_shape_count": 788,
+      "verified": true,
+      "xml_path": "artifacts/cvat_refactored/task_e_final_qc_demo.xml"
+    },
+    {
+      "task_id": 77,
+      "name": "T048-05-DEMO-SHORTLIST",
+      "project_id": 8,
+      "task_url": "http://localhost:8080/tasks/77",
+      "job_ids": [
+        113
+      ],
+      "job_urls": [
+        "http://localhost:8080/tasks/77/jobs/113"
+      ],
+      "frame_count": 10,
+      "shape_count": 181,
+      "expected_shape_count": 181,
+      "verified": true,
+      "xml_path": "artifacts/cvat_refactored/task_f_demo_shortlist.xml"
+    }
+  ]
+}

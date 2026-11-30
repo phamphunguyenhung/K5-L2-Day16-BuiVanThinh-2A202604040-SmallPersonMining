@@ -1,0 +1,1190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <name>T048-DAY16-B-YOLO-BASELINE</name>
+      <size>53</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <labels>
+        <label>
+          <name>YOLO_PERSON</name>
+          <color>#3b82f6</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>confidence</name>
+              <mutable>False</mutable>
+              <input_type>text</input_type>
+              <default_value>0.0</default_value>
+              <values/>
+            </attribute>
+            <attribute>
+              <name>height_px</name>
+              <mutable>False</mutable>
+              <input_type>text</input_type>
+              <default_value>0.0</default_value>
+              <values/>
+            </attribute>
+          </attributes>
+        </label>
+      </labels>
+    </task>
+  </meta>
+  <image id="1761" name="000000001761.jpg" width="427" height="640"/>
+  <image id="5037" name="000000005037.jpg" width="640" height="425">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="620.94" ytl="214.18" xbr="639.78" ybr="358.19" z_order="0">
+      <attribute name="confidence">0.6865</attribute>
+      <attribute name="height_px">144.01</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="30.68" ytl="220.78" xbr="42.94" ybr="246.91" z_order="0">
+      <attribute name="confidence">0.388</attribute>
+      <attribute name="height_px">26.13</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="20.33" ytl="220.93" xbr="31.75" ybr="246.38" z_order="0">
+      <attribute name="confidence">0.3879</attribute>
+      <attribute name="height_px">25.45</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="6.34" ytl="215.59" xbr="21.45" ybr="244.99" z_order="0">
+      <attribute name="confidence">0.3821</attribute>
+      <attribute name="height_px">29.4</attribute>
+    </box>
+  </image>
+  <image id="5586" name="000000005586.jpg" width="320" height="240">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="142.38" ytl="67.85" xbr="176.14" ybr="158.11" z_order="0">
+      <attribute name="confidence">0.8182</attribute>
+      <attribute name="height_px">90.26</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="132.51" ytl="170.16" xbr="200.03" ybr="225.18" z_order="0">
+      <attribute name="confidence">0.7837</attribute>
+      <attribute name="height_px">55.02</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="272.06" ytl="70.36" xbr="295.06" ybr="111.98" z_order="0">
+      <attribute name="confidence">0.6236</attribute>
+      <attribute name="height_px">41.62</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="291.81" ytl="61.43" xbr="302.63" ybr="104.54" z_order="0">
+      <attribute name="confidence">0.564</attribute>
+      <attribute name="height_px">43.1</attribute>
+    </box>
+  </image>
+  <image id="7281" name="000000007281.jpg" width="640" height="361">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="390.48" ytl="132.34" xbr="463.44" ybr="295.80" z_order="0">
+      <attribute name="confidence">0.7601</attribute>
+      <attribute name="height_px">163.45</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="1.29" ytl="227.91" xbr="31.61" ybr="269.62" z_order="0">
+      <attribute name="confidence">0.7358</attribute>
+      <attribute name="height_px">41.7</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="458.99" ytl="120.30" xbr="547.94" ybr="284.74" z_order="0">
+      <attribute name="confidence">0.6468</attribute>
+      <attribute name="height_px">164.44</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="552.64" ytl="192.56" xbr="566.03" ybr="222.69" z_order="0">
+      <attribute name="confidence">0.6389</attribute>
+      <attribute name="height_px">30.13</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="254.96" ytl="199.77" xbr="261.62" ybr="206.77" z_order="0">
+      <attribute name="confidence">0.6093</attribute>
+      <attribute name="height_px">7.0</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="574.69" ytl="201.20" xbr="583.27" ybr="214.86" z_order="0">
+      <attribute name="confidence">0.5254</attribute>
+      <attribute name="height_px">13.66</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="594.71" ytl="203.18" xbr="603.86" ybr="215.15" z_order="0">
+      <attribute name="confidence">0.4564</attribute>
+      <attribute name="height_px">11.97</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="595.27" ytl="203.06" xbr="607.49" ybr="214.86" z_order="0">
+      <attribute name="confidence">0.4553</attribute>
+      <attribute name="height_px">11.79</attribute>
+    </box>
+  </image>
+  <image id="12120" name="000000012120.jpg" width="640" height="428">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="483.14" ytl="207.96" xbr="545.33" ybr="324.06" z_order="0">
+      <attribute name="confidence">0.8598</attribute>
+      <attribute name="height_px">116.1</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="6.61" ytl="234.86" xbr="59.59" ybr="308.47" z_order="0">
+      <attribute name="confidence">0.83</attribute>
+      <attribute name="height_px">73.61</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="87.85" ytl="111.85" xbr="120.03" ybr="178.38" z_order="0">
+      <attribute name="confidence">0.7944</attribute>
+      <attribute name="height_px">66.54</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="179.87" ytl="83.50" xbr="198.95" ybr="135.17" z_order="0">
+      <attribute name="confidence">0.6046</attribute>
+      <attribute name="height_px">51.67</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="455.84" ytl="114.31" xbr="477.79" ybr="162.33" z_order="0">
+      <attribute name="confidence">0.4628</attribute>
+      <attribute name="height_px">48.02</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="94.17" ytl="217.53" xbr="125.40" ybr="291.37" z_order="0">
+      <attribute name="confidence">0.4355</attribute>
+      <attribute name="height_px">73.83</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="400.90" ytl="68.25" xbr="415.72" ybr="102.83" z_order="0">
+      <attribute name="confidence">0.3896</attribute>
+      <attribute name="height_px">34.57</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="414.41" ytl="74.97" xbr="439.55" ybr="100.30" z_order="0">
+      <attribute name="confidence">0.3362</attribute>
+      <attribute name="height_px">25.33</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="567.64" ytl="120.46" xbr="593.16" ybr="147.79" z_order="0">
+      <attribute name="confidence">0.3137</attribute>
+      <attribute name="height_px">27.33</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="447.91" ytl="113.24" xbr="478.48" ybr="163.35" z_order="0">
+      <attribute name="confidence">0.3088</attribute>
+      <attribute name="height_px">50.11</attribute>
+    </box>
+  </image>
+  <image id="39405" name="000000039405.jpg" width="640" height="480">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="205.78" ytl="196.94" xbr="240.73" ybr="283.51" z_order="0">
+      <attribute name="confidence">0.7984</attribute>
+      <attribute name="height_px">86.57</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="70.17" ytl="218.65" xbr="113.39" ybr="315.06" z_order="0">
+      <attribute name="confidence">0.4679</attribute>
+      <attribute name="height_px">96.41</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="452.59" ytl="156.01" xbr="479.58" ybr="203.99" z_order="0">
+      <attribute name="confidence">0.4132</attribute>
+      <attribute name="height_px">47.98</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="452.65" ytl="156.62" xbr="495.68" ybr="208.26" z_order="0">
+      <attribute name="confidence">0.3841</attribute>
+      <attribute name="height_px">51.63</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="19.27" ytl="320.11" xbr="46.09" ybr="375.63" z_order="0">
+      <attribute name="confidence">0.3309</attribute>
+      <attribute name="height_px">55.52</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="118.66" ytl="313.29" xbr="147.97" ybr="381.20" z_order="0">
+      <attribute name="confidence">0.309</attribute>
+      <attribute name="height_px">67.92</attribute>
+    </box>
+  </image>
+  <image id="51938" name="000000051938.jpg" width="640" height="480">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="268.98" ytl="161.42" xbr="328.29" ybr="277.87" z_order="0">
+      <attribute name="confidence">0.7348</attribute>
+      <attribute name="height_px">116.45</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="360.73" ytl="223.32" xbr="379.42" ybr="258.69" z_order="0">
+      <attribute name="confidence">0.718</attribute>
+      <attribute name="height_px">35.38</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="404.25" ytl="219.75" xbr="419.24" ybr="250.47" z_order="0">
+      <attribute name="confidence">0.4792</attribute>
+      <attribute name="height_px">30.71</attribute>
+    </box>
+  </image>
+  <image id="57597" name="000000057597.jpg" width="640" height="426">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="314.71" ytl="155.38" xbr="444.31" ybr="315.45" z_order="0">
+      <attribute name="confidence">0.8916</attribute>
+      <attribute name="height_px">160.07</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="521.25" ytl="131.31" xbr="621.17" ybr="278.44" z_order="0">
+      <attribute name="confidence">0.8831</attribute>
+      <attribute name="height_px">147.13</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="412.21" ytl="167.26" xbr="520.07" ybr="331.70" z_order="0">
+      <attribute name="confidence">0.8679</attribute>
+      <attribute name="height_px">164.44</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="519.70" ytl="141.43" xbr="557.36" ybr="248.48" z_order="0">
+      <attribute name="confidence">0.4813</attribute>
+      <attribute name="height_px">107.06</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="93.33" ytl="88.78" xbr="109.08" ybr="122.91" z_order="0">
+      <attribute name="confidence">0.4759</attribute>
+      <attribute name="height_px">34.12</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="23.11" ytl="85.09" xbr="35.98" ybr="110.58" z_order="0">
+      <attribute name="confidence">0.3311</attribute>
+      <attribute name="height_px">25.5</attribute>
+    </box>
+  </image>
+  <image id="65798" name="000000065798.jpg" width="640" height="480">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="477.32" ytl="270.73" xbr="526.64" ybr="383.29" z_order="0">
+      <attribute name="confidence">0.8645</attribute>
+      <attribute name="height_px">112.56</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="276.20" ytl="245.54" xbr="318.88" ybr="315.20" z_order="0">
+      <attribute name="confidence">0.823</attribute>
+      <attribute name="height_px">69.66</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="193.81" ytl="248.53" xbr="219.91" ybr="317.13" z_order="0">
+      <attribute name="confidence">0.7101</attribute>
+      <attribute name="height_px">68.61</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="216.30" ytl="274.70" xbr="241.70" ybr="316.35" z_order="0">
+      <attribute name="confidence">0.3297</attribute>
+      <attribute name="height_px">41.65</attribute>
+    </box>
+  </image>
+  <image id="76468" name="000000076468.jpg" width="640" height="480">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="287.50" ytl="155.11" xbr="361.81" ybr="325.09" z_order="0">
+      <attribute name="confidence">0.8314</attribute>
+      <attribute name="height_px">169.98</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="210.65" ytl="158.42" xbr="294.11" ybr="325.84" z_order="0">
+      <attribute name="confidence">0.8219</attribute>
+      <attribute name="height_px">167.42</attribute>
+    </box>
+  </image>
+  <image id="125572" name="000000125572.jpg" width="640" height="427">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="392.26" ytl="316.64" xbr="436.61" ybr="405.10" z_order="0">
+      <attribute name="confidence">0.7328</attribute>
+      <attribute name="height_px">88.46</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="233.78" ytl="337.98" xbr="242.74" ybr="361.36" z_order="0">
+      <attribute name="confidence">0.5786</attribute>
+      <attribute name="height_px">23.38</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="20.87" ytl="337.15" xbr="34.77" ybr="372.06" z_order="0">
+      <attribute name="confidence">0.5733</attribute>
+      <attribute name="height_px">34.91</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="130.43" ytl="332.14" xbr="143.87" ybr="368.31" z_order="0">
+      <attribute name="confidence">0.5361</attribute>
+      <attribute name="height_px">36.17</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="247.48" ytl="336.62" xbr="258.41" ybr="361.46" z_order="0">
+      <attribute name="confidence">0.4499</attribute>
+      <attribute name="height_px">24.84</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="85.68" ytl="334.08" xbr="102.26" ybr="369.88" z_order="0">
+      <attribute name="confidence">0.426</attribute>
+      <attribute name="height_px">35.8</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="280.41" ytl="338.90" xbr="291.51" ybr="362.71" z_order="0">
+      <attribute name="confidence">0.3698</attribute>
+      <attribute name="height_px">23.82</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="301.57" ytl="337.64" xbr="311.90" ybr="362.52" z_order="0">
+      <attribute name="confidence">0.3549</attribute>
+      <attribute name="height_px">24.87</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="264.78" ytl="336.80" xbr="273.79" ybr="360.87" z_order="0">
+      <attribute name="confidence">0.3127</attribute>
+      <attribute name="height_px">24.06</attribute>
+    </box>
+  </image>
+  <image id="133819" name="000000133819.jpg" width="640" height="425">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="99.48" ytl="209.50" xbr="120.52" ybr="277.55" z_order="0">
+      <attribute name="confidence">0.6891</attribute>
+      <attribute name="height_px">68.05</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="45.20" ytl="208.49" xbr="63.12" ybr="243.50" z_order="0">
+      <attribute name="confidence">0.5594</attribute>
+      <attribute name="height_px">35.02</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="0.03" ytl="211.33" xbr="16.43" ybr="250.56" z_order="0">
+      <attribute name="confidence">0.5535</attribute>
+      <attribute name="height_px">39.23</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="59.36" ytl="206.50" xbr="91.38" ybr="282.98" z_order="0">
+      <attribute name="confidence">0.5204</attribute>
+      <attribute name="height_px">76.48</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="26.34" ytl="210.05" xbr="55.34" ybr="250.77" z_order="0">
+      <attribute name="confidence">0.4956</attribute>
+      <attribute name="height_px">40.72</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="92.87" ytl="210.84" xbr="102.84" ybr="239.00" z_order="0">
+      <attribute name="confidence">0.3391</attribute>
+      <attribute name="height_px">28.15</attribute>
+    </box>
+  </image>
+  <image id="134322" name="000000134322.jpg" width="640" height="480">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="25.04" ytl="367.91" xbr="43.05" ybr="409.08" z_order="0">
+      <attribute name="confidence">0.6292</attribute>
+      <attribute name="height_px">41.17</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="6.27" ytl="365.96" xbr="18.83" ybr="408.00" z_order="0">
+      <attribute name="confidence">0.613</attribute>
+      <attribute name="height_px">42.04</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="44.41" ytl="460.02" xbr="70.36" ybr="479.83" z_order="0">
+      <attribute name="confidence">0.4153</attribute>
+      <attribute name="height_px">19.81</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="210.42" ytl="374.34" xbr="224.78" ybr="404.62" z_order="0">
+      <attribute name="confidence">0.3481</attribute>
+      <attribute name="height_px">30.28</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="208.22" ytl="374.48" xbr="218.54" ybr="404.95" z_order="0">
+      <attribute name="confidence">0.3399</attribute>
+      <attribute name="height_px">30.47</attribute>
+    </box>
+  </image>
+  <image id="135890" name="000000135890.jpg" width="428" height="640">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="272.98" ytl="547.77" xbr="284.68" ybr="575.33" z_order="0">
+      <attribute name="confidence">0.4576</attribute>
+      <attribute name="height_px">27.56</attribute>
+    </box>
+  </image>
+  <image id="138639" name="000000138639.jpg" width="640" height="480">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="570.03" ytl="325.92" xbr="638.68" ybr="479.85" z_order="0">
+      <attribute name="confidence">0.893</attribute>
+      <attribute name="height_px">153.93</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="397.94" ytl="322.17" xbr="447.12" ybr="462.09" z_order="0">
+      <attribute name="confidence">0.8018</attribute>
+      <attribute name="height_px">139.92</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="135.45" ytl="317.81" xbr="188.91" ybr="403.05" z_order="0">
+      <attribute name="confidence">0.5949</attribute>
+      <attribute name="height_px">85.24</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="197.88" ytl="315.40" xbr="207.39" ybr="336.89" z_order="0">
+      <attribute name="confidence">0.4066</attribute>
+      <attribute name="height_px">21.49</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="104.12" ytl="314.15" xbr="121.97" ybr="343.53" z_order="0">
+      <attribute name="confidence">0.3807</attribute>
+      <attribute name="height_px">29.37</attribute>
+    </box>
+  </image>
+  <image id="141671" name="000000141671.jpg" width="640" height="335">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="93.81" ytl="282.33" xbr="195.59" ybr="335.00" z_order="0">
+      <attribute name="confidence">0.4813</attribute>
+      <attribute name="height_px">52.67</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="178.74" ytl="242.50" xbr="264.02" ybr="294.18" z_order="0">
+      <attribute name="confidence">0.4503</attribute>
+      <attribute name="height_px">51.68</attribute>
+    </box>
+  </image>
+  <image id="143572" name="000000143572.jpg" width="640" height="424">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="223.57" ytl="170.03" xbr="393.47" ybr="421.62" z_order="0">
+      <attribute name="confidence">0.8721</attribute>
+      <attribute name="height_px">251.59</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="550.15" ytl="257.90" xbr="590.74" ybr="376.80" z_order="0">
+      <attribute name="confidence">0.7756</attribute>
+      <attribute name="height_px">118.91</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="153.71" ytl="271.77" xbr="202.92" ybr="312.58" z_order="0">
+      <attribute name="confidence">0.6835</attribute>
+      <attribute name="height_px">40.8</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="482.96" ytl="220.76" xbr="513.79" ybr="244.08" z_order="0">
+      <attribute name="confidence">0.4915</attribute>
+      <attribute name="height_px">23.32</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="71.37" ytl="234.68" xbr="103.92" ybr="280.76" z_order="0">
+      <attribute name="confidence">0.4613</attribute>
+      <attribute name="height_px">46.08</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="45.27" ytl="253.66" xbr="78.46" ybr="292.58" z_order="0">
+      <attribute name="confidence">0.4521</attribute>
+      <attribute name="height_px">38.92</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="0.04" ytl="267.30" xbr="61.34" ybr="420.33" z_order="0">
+      <attribute name="confidence">0.3652</attribute>
+      <attribute name="height_px">153.03</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="380.58" ytl="212.46" xbr="419.13" ybr="242.92" z_order="0">
+      <attribute name="confidence">0.3073</attribute>
+      <attribute name="height_px">30.46</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="97.74" ytl="185.19" xbr="133.17" ybr="246.24" z_order="0">
+      <attribute name="confidence">0.3059</attribute>
+      <attribute name="height_px">61.06</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="21.56" ytl="258.87" xbr="53.15" ybr="309.95" z_order="0">
+      <attribute name="confidence">0.3008</attribute>
+      <attribute name="height_px">51.08</attribute>
+    </box>
+  </image>
+  <image id="145020" name="000000145020.jpg" width="640" height="361">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="260.26" ytl="191.10" xbr="280.82" ybr="233.02" z_order="0">
+      <attribute name="confidence">0.3613</attribute>
+      <attribute name="height_px">41.92</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="0.20" ytl="191.87" xbr="26.97" ybr="288.30" z_order="0">
+      <attribute name="confidence">0.3448</attribute>
+      <attribute name="height_px">96.44</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="203.15" ytl="201.20" xbr="238.52" ybr="273.29" z_order="0">
+      <attribute name="confidence">0.3444</attribute>
+      <attribute name="height_px">72.08</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="1.35" ytl="248.78" xbr="41.70" ybr="302.01" z_order="0">
+      <attribute name="confidence">0.3133</attribute>
+      <attribute name="height_px">53.22</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="46.26" ytl="240.90" xbr="89.03" ybr="298.29" z_order="0">
+      <attribute name="confidence">0.3098</attribute>
+      <attribute name="height_px">57.39</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="1.31" ytl="189.91" xbr="26.62" ybr="248.36" z_order="0">
+      <attribute name="confidence">0.308</attribute>
+      <attribute name="height_px">58.46</attribute>
+    </box>
+  </image>
+  <image id="163057" name="000000163057.jpg" width="640" height="480">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="36.72" ytl="245.53" xbr="90.32" ybr="379.05" z_order="0">
+      <attribute name="confidence">0.7087</attribute>
+      <attribute name="height_px">133.52</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="243.14" ytl="264.74" xbr="259.17" ybr="307.81" z_order="0">
+      <attribute name="confidence">0.5838</attribute>
+      <attribute name="height_px">43.07</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="314.95" ytl="265.69" xbr="334.34" ybr="322.51" z_order="0">
+      <attribute name="confidence">0.5227</attribute>
+      <attribute name="height_px">56.82</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="446.42" ytl="260.36" xbr="469.46" ybr="322.17" z_order="0">
+      <attribute name="confidence">0.4848</attribute>
+      <attribute name="height_px">61.81</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="429.78" ytl="265.39" xbr="444.95" ybr="313.64" z_order="0">
+      <attribute name="confidence">0.4824</attribute>
+      <attribute name="height_px">48.25</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="226.67" ytl="263.78" xbr="240.49" ybr="305.81" z_order="0">
+      <attribute name="confidence">0.3768</attribute>
+      <attribute name="height_px">42.03</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="332.36" ytl="265.81" xbr="346.82" ybr="302.81" z_order="0">
+      <attribute name="confidence">0.3323</attribute>
+      <attribute name="height_px">37.0</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="134.84" ytl="267.78" xbr="148.16" ybr="304.46" z_order="0">
+      <attribute name="confidence">0.3265</attribute>
+      <attribute name="height_px">36.68</attribute>
+    </box>
+  </image>
+  <image id="166747" name="000000166747.jpg" width="375" height="500">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="69.43" ytl="237.17" xbr="129.00" ybr="391.70" z_order="0">
+      <attribute name="confidence">0.8452</attribute>
+      <attribute name="height_px">154.53</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="107.37" ytl="236.34" xbr="134.56" ybr="330.83" z_order="0">
+      <attribute name="confidence">0.5528</attribute>
+      <attribute name="height_px">94.48</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="173.77" ytl="195.17" xbr="206.24" ybr="244.92" z_order="0">
+      <attribute name="confidence">0.5319</attribute>
+      <attribute name="height_px">49.76</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="107.83" ytl="236.25" xbr="135.12" ybr="292.63" z_order="0">
+      <attribute name="confidence">0.3846</attribute>
+      <attribute name="height_px">56.38</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="195.58" ytl="109.92" xbr="220.29" ybr="141.16" z_order="0">
+      <attribute name="confidence">0.3306</attribute>
+      <attribute name="height_px">31.24</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="134.13" ytl="242.18" xbr="151.04" ybr="297.96" z_order="0">
+      <attribute name="confidence">0.3059</attribute>
+      <attribute name="height_px">55.78</attribute>
+    </box>
+  </image>
+  <image id="173057" name="000000173057.jpg" width="480" height="640">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="323.68" ytl="580.80" xbr="348.92" ybr="639.56" z_order="0">
+      <attribute name="confidence">0.6592</attribute>
+      <attribute name="height_px">58.77</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="7.44" ytl="540.40" xbr="38.81" ybr="613.61" z_order="0">
+      <attribute name="confidence">0.6286</attribute>
+      <attribute name="height_px">73.21</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="172.48" ytl="521.68" xbr="203.41" ybr="583.88" z_order="0">
+      <attribute name="confidence">0.558</attribute>
+      <attribute name="height_px">62.2</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="329.02" ytl="577.87" xbr="360.24" ybr="639.13" z_order="0">
+      <attribute name="confidence">0.5415</attribute>
+      <attribute name="height_px">61.26</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="251.78" ytl="511.32" xbr="279.19" ybr="543.01" z_order="0">
+      <attribute name="confidence">0.5088</attribute>
+      <attribute name="height_px">31.68</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="93.83" ytl="541.23" xbr="130.26" ybr="608.31" z_order="0">
+      <attribute name="confidence">0.505</attribute>
+      <attribute name="height_px">67.08</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="153.72" ytl="526.77" xbr="185.69" ybr="588.26" z_order="0">
+      <attribute name="confidence">0.4039</attribute>
+      <attribute name="height_px">61.49</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="70.47" ytl="478.04" xbr="83.85" ybr="500.30" z_order="0">
+      <attribute name="confidence">0.3303</attribute>
+      <attribute name="height_px">22.25</attribute>
+    </box>
+  </image>
+  <image id="178744" name="000000178744.jpg" width="640" height="428"/>
+  <image id="186873" name="000000186873.jpg" width="612" height="612">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="265.00" ytl="205.72" xbr="287.53" ybr="234.55" z_order="0">
+      <attribute name="confidence">0.588</attribute>
+      <attribute name="height_px">28.83</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="337.08" ytl="199.35" xbr="366.35" ybr="239.92" z_order="0">
+      <attribute name="confidence">0.5217</attribute>
+      <attribute name="height_px">40.56</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="286.39" ytl="208.83" xbr="310.88" ybr="236.06" z_order="0">
+      <attribute name="confidence">0.4633</attribute>
+      <attribute name="height_px">27.22</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="228.29" ytl="207.40" xbr="263.81" ybr="235.94" z_order="0">
+      <attribute name="confidence">0.4382</attribute>
+      <attribute name="height_px">28.54</attribute>
+    </box>
+  </image>
+  <image id="188465" name="000000188465.jpg" width="640" height="454">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="231.51" ytl="248.12" xbr="326.50" ybr="369.39" z_order="0">
+      <attribute name="confidence">0.902</attribute>
+      <attribute name="height_px">121.27</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="390.86" ytl="182.22" xbr="443.05" ybr="263.89" z_order="0">
+      <attribute name="confidence">0.7183</attribute>
+      <attribute name="height_px">81.67</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="353.97" ytl="212.26" xbr="407.60" ybr="266.12" z_order="0">
+      <attribute name="confidence">0.595</attribute>
+      <attribute name="height_px">53.85</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="319.51" ytl="179.64" xbr="381.38" ybr="269.75" z_order="0">
+      <attribute name="confidence">0.3995</attribute>
+      <attribute name="height_px">90.11</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="318.69" ytl="180.43" xbr="407.91" ybr="269.94" z_order="0">
+      <attribute name="confidence">0.3488</attribute>
+      <attribute name="height_px">89.51</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="176.27" ytl="104.55" xbr="212.41" ybr="178.35" z_order="0">
+      <attribute name="confidence">0.3231</attribute>
+      <attribute name="height_px">73.8</attribute>
+    </box>
+  </image>
+  <image id="201418" name="000000201418.jpg" width="500" height="375">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="41.95" ytl="134.61" xbr="113.47" ybr="375.00" z_order="0">
+      <attribute name="confidence">0.8816</attribute>
+      <attribute name="height_px">240.39</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="135.85" ytl="142.48" xbr="163.87" ybr="214.14" z_order="0">
+      <attribute name="confidence">0.6888</attribute>
+      <attribute name="height_px">71.66</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="476.78" ytl="139.63" xbr="493.70" ybr="174.61" z_order="0">
+      <attribute name="confidence">0.4309</attribute>
+      <attribute name="height_px">34.98</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="492.60" ytl="150.79" xbr="499.76" ybr="175.62" z_order="0">
+      <attribute name="confidence">0.3232</attribute>
+      <attribute name="height_px">24.83</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="413.08" ytl="136.25" xbr="427.53" ybr="165.42" z_order="0">
+      <attribute name="confidence">0.3193</attribute>
+      <attribute name="height_px">29.18</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="385.20" ytl="143.30" xbr="399.79" ybr="164.53" z_order="0">
+      <attribute name="confidence">0.3127</attribute>
+      <attribute name="height_px">21.22</attribute>
+    </box>
+  </image>
+  <image id="204329" name="000000204329.jpg" width="425" height="640">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="241.54" ytl="244.97" xbr="250.74" ybr="269.73" z_order="0">
+      <attribute name="confidence">0.5537</attribute>
+      <attribute name="height_px">24.76</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="172.22" ytl="271.54" xbr="203.40" ybr="290.92" z_order="0">
+      <attribute name="confidence">0.524</attribute>
+      <attribute name="height_px">19.39</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="231.97" ytl="278.37" xbr="245.48" ybr="291.66" z_order="0">
+      <attribute name="confidence">0.5216</attribute>
+      <attribute name="height_px">13.29</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="348.51" ytl="238.48" xbr="356.22" ybr="246.05" z_order="0">
+      <attribute name="confidence">0.3629</attribute>
+      <attribute name="height_px">7.57</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="173.14" ytl="271.39" xbr="189.38" ybr="291.03" z_order="0">
+      <attribute name="confidence">0.3034</attribute>
+      <attribute name="height_px">19.64</attribute>
+    </box>
+  </image>
+  <image id="209222" name="000000209222.jpg" width="640" height="427">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="407.61" ytl="194.65" xbr="583.20" ybr="373.58" z_order="0">
+      <attribute name="confidence">0.8796</attribute>
+      <attribute name="height_px">178.94</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="110.39" ytl="105.41" xbr="153.75" ybr="193.63" z_order="0">
+      <attribute name="confidence">0.692</attribute>
+      <attribute name="height_px">88.23</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="484.53" ytl="126.03" xbr="513.59" ybr="173.56" z_order="0">
+      <attribute name="confidence">0.4644</attribute>
+      <attribute name="height_px">47.54</attribute>
+    </box>
+  </image>
+  <image id="218439" name="000000218439.jpg" width="480" height="640">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="0.00" ytl="194.50" xbr="458.57" ybr="638.61" z_order="0">
+      <attribute name="confidence">0.8628</attribute>
+      <attribute name="height_px">444.11</attribute>
+    </box>
+  </image>
+  <image id="229948" name="000000229948.jpg" width="640" height="428">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="199.65" ytl="114.33" xbr="288.06" ybr="262.13" z_order="0">
+      <attribute name="confidence">0.6413</attribute>
+      <attribute name="height_px">147.79</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="83.44" ytl="176.86" xbr="120.42" ybr="207.48" z_order="0">
+      <attribute name="confidence">0.62</attribute>
+      <attribute name="height_px">30.62</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="0.10" ytl="175.78" xbr="15.99" ybr="229.96" z_order="0">
+      <attribute name="confidence">0.5052</attribute>
+      <attribute name="height_px">54.18</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="620.31" ytl="159.14" xbr="639.87" ybr="247.13" z_order="0">
+      <attribute name="confidence">0.4873</attribute>
+      <attribute name="height_px">87.99</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="290.09" ytl="173.72" xbr="328.81" ybr="272.99" z_order="0">
+      <attribute name="confidence">0.3249</attribute>
+      <attribute name="height_px">99.27</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="49.02" ytl="182.22" xbr="79.78" ybr="209.69" z_order="0">
+      <attribute name="confidence">0.3198</attribute>
+      <attribute name="height_px">27.47</attribute>
+    </box>
+  </image>
+  <image id="239274" name="000000239274.jpg" width="581" height="640">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="282.54" ytl="382.63" xbr="298.54" ybr="424.77" z_order="0">
+      <attribute name="confidence">0.5792</attribute>
+      <attribute name="height_px">42.15</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="556.35" ytl="430.91" xbr="580.64" ybr="485.56" z_order="0">
+      <attribute name="confidence">0.4699</attribute>
+      <attribute name="height_px">54.66</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="267.44" ytl="384.27" xbr="282.94" ybr="414.88" z_order="0">
+      <attribute name="confidence">0.3656</attribute>
+      <attribute name="height_px">30.61</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="379.49" ytl="306.94" xbr="387.12" ybr="315.37" z_order="0">
+      <attribute name="confidence">0.3417</attribute>
+      <attribute name="height_px">8.43</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="509.47" ytl="459.05" xbr="548.23" ybr="496.17" z_order="0">
+      <attribute name="confidence">0.3268</attribute>
+      <attribute name="height_px">37.12</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="316.44" ytl="389.30" xbr="338.28" ybr="426.95" z_order="0">
+      <attribute name="confidence">0.311</attribute>
+      <attribute name="height_px">37.65</attribute>
+    </box>
+  </image>
+  <image id="254814" name="000000254814.jpg" width="640" height="480">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="552.07" ytl="283.95" xbr="574.01" ybr="346.98" z_order="0">
+      <attribute name="confidence">0.5355</attribute>
+      <attribute name="height_px">63.03</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="538.40" ytl="316.34" xbr="565.56" ybr="372.06" z_order="0">
+      <attribute name="confidence">0.366</attribute>
+      <attribute name="height_px">55.72</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="520.92" ytl="289.18" xbr="546.51" ybr="330.59" z_order="0">
+      <attribute name="confidence">0.3349</attribute>
+      <attribute name="height_px">41.41</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="488.77" ytl="78.22" xbr="500.14" ybr="100.63" z_order="0">
+      <attribute name="confidence">0.3124</attribute>
+      <attribute name="height_px">22.42</attribute>
+    </box>
+  </image>
+  <image id="262048" name="000000262048.jpg" width="612" height="612">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="546.09" ytl="303.09" xbr="583.49" ybr="369.65" z_order="0">
+      <attribute name="confidence">0.7781</attribute>
+      <attribute name="height_px">66.56</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="120.17" ytl="310.13" xbr="151.57" ybr="382.90" z_order="0">
+      <attribute name="confidence">0.6438</attribute>
+      <attribute name="height_px">72.77</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="539.15" ytl="259.01" xbr="552.89" ybr="301.03" z_order="0">
+      <attribute name="confidence">0.6053</attribute>
+      <attribute name="height_px">42.02</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="49.42" ytl="184.64" xbr="114.25" ybr="394.47" z_order="0">
+      <attribute name="confidence">0.5945</attribute>
+      <attribute name="height_px">209.83</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="518.20" ytl="261.33" xbr="526.75" ybr="277.28" z_order="0">
+      <attribute name="confidence">0.5216</attribute>
+      <attribute name="height_px">15.95</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="567.97" ytl="263.41" xbr="583.95" ybr="278.87" z_order="0">
+      <attribute name="confidence">0.4094</attribute>
+      <attribute name="height_px">15.46</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="32.95" ytl="383.79" xbr="401.05" ybr="565.07" z_order="0">
+      <attribute name="confidence">0.3484</attribute>
+      <attribute name="height_px">181.28</attribute>
+    </box>
+  </image>
+  <image id="266981" name="000000266981.jpg" width="426" height="640">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="339.20" ytl="377.93" xbr="411.38" ybr="586.92" z_order="0">
+      <attribute name="confidence">0.8637</attribute>
+      <attribute name="height_px">208.99</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="189.25" ytl="408.97" xbr="284.23" ybr="562.89" z_order="0">
+      <attribute name="confidence">0.8228</attribute>
+      <attribute name="height_px">153.92</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="167.96" ytl="409.46" xbr="201.91" ybr="506.35" z_order="0">
+      <attribute name="confidence">0.5621</attribute>
+      <attribute name="height_px">96.89</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="53.03" ytl="402.02" xbr="66.62" ybr="436.89" z_order="0">
+      <attribute name="confidence">0.5056</attribute>
+      <attribute name="height_px">34.88</attribute>
+    </box>
+  </image>
+  <image id="282037" name="000000282037.jpg" width="640" height="449">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="126.47" ytl="94.93" xbr="195.74" ybr="216.37" z_order="0">
+      <attribute name="confidence">0.8507</attribute>
+      <attribute name="height_px">121.44</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="380.68" ytl="192.20" xbr="640.00" ybr="445.04" z_order="0">
+      <attribute name="confidence">0.8064</attribute>
+      <attribute name="height_px">252.84</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="412.44" ytl="131.51" xbr="438.51" ybr="175.55" z_order="0">
+      <attribute name="confidence">0.7952</attribute>
+      <attribute name="height_px">44.04</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="600.17" ytl="126.24" xbr="618.36" ybr="180.90" z_order="0">
+      <attribute name="confidence">0.7188</attribute>
+      <attribute name="height_px">54.66</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="462.27" ytl="136.04" xbr="479.11" ybr="175.43" z_order="0">
+      <attribute name="confidence">0.6942</attribute>
+      <attribute name="height_px">39.38</attribute>
+    </box>
+  </image>
+  <image id="303713" name="000000303713.jpg" width="427" height="640">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="96.69" ytl="334.04" xbr="263.09" ybr="639.39" z_order="0">
+      <attribute name="confidence">0.8908</attribute>
+      <attribute name="height_px">305.36</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="57.88" ytl="429.19" xbr="118.53" ybr="538.89" z_order="0">
+      <attribute name="confidence">0.5783</attribute>
+      <attribute name="height_px">109.7</attribute>
+    </box>
+  </image>
+  <image id="304812" name="000000304812.jpg" width="428" height="640"/>
+  <image id="305317" name="000000305317.jpg" width="334" height="500">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="92.68" ytl="410.66" xbr="100.81" ybr="435.67" z_order="0">
+      <attribute name="confidence">0.562</attribute>
+      <attribute name="height_px">25.01</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="170.01" ytl="408.75" xbr="183.27" ybr="434.08" z_order="0">
+      <attribute name="confidence">0.5133</attribute>
+      <attribute name="height_px">25.33</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="15.17" ytl="401.59" xbr="29.82" ybr="435.54" z_order="0">
+      <attribute name="confidence">0.4869</attribute>
+      <attribute name="height_px">33.95</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="186.38" ytl="403.73" xbr="197.59" ybr="434.83" z_order="0">
+      <attribute name="confidence">0.316</attribute>
+      <attribute name="height_px">31.1</attribute>
+    </box>
+  </image>
+  <image id="332351" name="000000332351.jpg" width="640" height="426">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="497.44" ytl="179.95" xbr="512.54" ybr="201.82" z_order="0">
+      <attribute name="confidence">0.6065</attribute>
+      <attribute name="height_px">21.86</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="372.02" ytl="165.20" xbr="397.87" ybr="206.81" z_order="0">
+      <attribute name="confidence">0.5827</attribute>
+      <attribute name="height_px">41.62</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="23.12" ytl="190.31" xbr="41.61" ybr="212.16" z_order="0">
+      <attribute name="confidence">0.5658</attribute>
+      <attribute name="height_px">21.85</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="95.08" ytl="164.56" xbr="110.36" ybr="186.64" z_order="0">
+      <attribute name="confidence">0.4841</attribute>
+      <attribute name="height_px">22.09</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="458.09" ytl="162.50" xbr="465.48" ybr="174.83" z_order="0">
+      <attribute name="confidence">0.4684</attribute>
+      <attribute name="height_px">12.33</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="138.79" ytl="166.21" xbr="162.59" ybr="193.68" z_order="0">
+      <attribute name="confidence">0.4587</attribute>
+      <attribute name="height_px">27.48</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="171.84" ytl="167.45" xbr="191.93" ybr="190.79" z_order="0">
+      <attribute name="confidence">0.4325</attribute>
+      <attribute name="height_px">23.34</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="415.59" ytl="179.69" xbr="439.08" ybr="193.86" z_order="0">
+      <attribute name="confidence">0.403</attribute>
+      <attribute name="height_px">14.18</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="548.82" ytl="188.78" xbr="570.55" ybr="200.46" z_order="0">
+      <attribute name="confidence">0.3804</attribute>
+      <attribute name="height_px">11.68</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="256.76" ytl="170.14" xbr="280.09" ybr="196.38" z_order="0">
+      <attribute name="confidence">0.3445</attribute>
+      <attribute name="height_px">26.24</attribute>
+    </box>
+  </image>
+  <image id="338219" name="000000338219.jpg" width="640" height="566">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="102.22" ytl="138.68" xbr="116.80" ybr="166.70" z_order="0">
+      <attribute name="confidence">0.4437</attribute>
+      <attribute name="height_px">28.02</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="156.05" ytl="8.66" xbr="259.78" ybr="169.00" z_order="0">
+      <attribute name="confidence">0.432</attribute>
+      <attribute name="height_px">160.34</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="162.28" ytl="8.32" xbr="260.66" ybr="118.63" z_order="0">
+      <attribute name="confidence">0.3381</attribute>
+      <attribute name="height_px">110.31</attribute>
+    </box>
+  </image>
+  <image id="352491" name="000000352491.jpg" width="640" height="480">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="367.90" ytl="259.48" xbr="380.49" ybr="271.08" z_order="0">
+      <attribute name="confidence">0.3583</attribute>
+      <attribute name="height_px">11.6</attribute>
+    </box>
+  </image>
+  <image id="365521" name="000000365521.jpg" width="428" height="640">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="208.07" ytl="38.01" xbr="403.38" ybr="254.07" z_order="0">
+      <attribute name="confidence">0.9127</attribute>
+      <attribute name="height_px">216.06</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="103.61" ytl="164.16" xbr="164.41" ybr="292.12" z_order="0">
+      <attribute name="confidence">0.8017</attribute>
+      <attribute name="height_px">127.96</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="12.28" ytl="140.75" xbr="50.96" ybr="229.35" z_order="0">
+      <attribute name="confidence">0.7591</attribute>
+      <attribute name="height_px">88.6</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="364.61" ytl="299.13" xbr="390.61" ybr="339.57" z_order="0">
+      <attribute name="confidence">0.6538</attribute>
+      <attribute name="height_px">40.44</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="335.43" ytl="277.40" xbr="369.74" ybr="333.59" z_order="0">
+      <attribute name="confidence">0.621</attribute>
+      <attribute name="height_px">56.19</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="387.09" ytl="306.83" xbr="426.87" ybr="344.37" z_order="0">
+      <attribute name="confidence">0.4565</attribute>
+      <attribute name="height_px">37.54</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="55.66" ytl="193.21" xbr="101.17" ybr="254.64" z_order="0">
+      <attribute name="confidence">0.3179</attribute>
+      <attribute name="height_px">61.43</attribute>
+    </box>
+  </image>
+  <image id="376900" name="000000376900.jpg" width="480" height="640">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="77.29" ytl="172.51" xbr="236.00" ybr="600.97" z_order="0">
+      <attribute name="confidence">0.8831</attribute>
+      <attribute name="height_px">428.46</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="370.64" ytl="307.20" xbr="419.16" ybr="381.09" z_order="0">
+      <attribute name="confidence">0.5463</attribute>
+      <attribute name="height_px">73.89</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="330.99" ytl="298.62" xbr="377.90" ybr="382.20" z_order="0">
+      <attribute name="confidence">0.5278</attribute>
+      <attribute name="height_px">83.58</attribute>
+    </box>
+  </image>
+  <image id="378673" name="000000378673.jpg" width="640" height="426">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="237.03" ytl="47.59" xbr="416.44" ybr="269.29" z_order="0">
+      <attribute name="confidence">0.9175</attribute>
+      <attribute name="height_px">221.7</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="248.32" ytl="168.45" xbr="268.30" ybr="225.00" z_order="0">
+      <attribute name="confidence">0.5627</attribute>
+      <attribute name="height_px">56.54</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="600.87" ytl="147.22" xbr="620.75" ybr="170.65" z_order="0">
+      <attribute name="confidence">0.4158</attribute>
+      <attribute name="height_px">23.43</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="489.10" ytl="157.36" xbr="503.85" ybr="199.53" z_order="0">
+      <attribute name="confidence">0.4076</attribute>
+      <attribute name="height_px">42.16</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="198.34" ytl="177.24" xbr="214.22" ybr="223.50" z_order="0">
+      <attribute name="confidence">0.342</attribute>
+      <attribute name="height_px">46.26</attribute>
+    </box>
+  </image>
+  <image id="395180" name="000000395180.jpg" width="640" height="481">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="30.43" ytl="129.81" xbr="166.06" ybr="438.21" z_order="0">
+      <attribute name="confidence">0.9028</attribute>
+      <attribute name="height_px">308.41</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="446.69" ytl="188.54" xbr="458.49" ybr="203.68" z_order="0">
+      <attribute name="confidence">0.5344</attribute>
+      <attribute name="height_px">15.14</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="463.42" ytl="187.81" xbr="475.63" ybr="203.62" z_order="0">
+      <attribute name="confidence">0.5097</attribute>
+      <attribute name="height_px">15.81</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="493.34" ytl="188.17" xbr="507.09" ybr="204.40" z_order="0">
+      <attribute name="confidence">0.4943</attribute>
+      <attribute name="height_px">16.22</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="510.90" ytl="191.37" xbr="523.01" ybr="206.19" z_order="0">
+      <attribute name="confidence">0.4565</attribute>
+      <attribute name="height_px">14.82</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="476.75" ytl="189.49" xbr="490.38" ybr="204.06" z_order="0">
+      <attribute name="confidence">0.3953</attribute>
+      <attribute name="height_px">14.57</attribute>
+    </box>
+  </image>
+  <image id="421060" name="000000421060.jpg" width="640" height="418">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="142.41" ytl="146.01" xbr="293.83" ybr="279.52" z_order="0">
+      <attribute name="confidence">0.7824</attribute>
+      <attribute name="height_px">133.51</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="615.27" ytl="176.61" xbr="639.70" ybr="230.14" z_order="0">
+      <attribute name="confidence">0.5099</attribute>
+      <attribute name="height_px">53.53</attribute>
+    </box>
+  </image>
+  <image id="432898" name="000000432898.jpg" width="500" height="500">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="346.55" ytl="265.39" xbr="439.10" ybr="483.79" z_order="0">
+      <attribute name="confidence">0.9024</attribute>
+      <attribute name="height_px">218.4</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="319.64" ytl="284.99" xbr="329.97" ybr="310.70" z_order="0">
+      <attribute name="confidence">0.4574</attribute>
+      <attribute name="height_px">25.71</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="347.08" ytl="283.89" xbr="356.42" ybr="306.25" z_order="0">
+      <attribute name="confidence">0.4221</attribute>
+      <attribute name="height_px">22.36</attribute>
+    </box>
+  </image>
+  <image id="471789" name="000000471789.jpg" width="640" height="480">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="446.25" ytl="393.04" xbr="470.48" ybr="451.86" z_order="0">
+      <attribute name="confidence">0.772</attribute>
+      <attribute name="height_px">58.82</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="367.90" ytl="274.39" xbr="385.96" ybr="324.48" z_order="0">
+      <attribute name="confidence">0.684</attribute>
+      <attribute name="height_px">50.09</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="369.87" ytl="315.57" xbr="397.10" ybr="367.51" z_order="0">
+      <attribute name="confidence">0.664</attribute>
+      <attribute name="height_px">51.94</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="502.26" ytl="387.17" xbr="523.30" ybr="449.71" z_order="0">
+      <attribute name="confidence">0.6608</attribute>
+      <attribute name="height_px">62.53</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="116.92" ytl="355.47" xbr="133.60" ybr="380.15" z_order="0">
+      <attribute name="confidence">0.5838</attribute>
+      <attribute name="height_px">24.68</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="56.58" ytl="320.40" xbr="66.95" ybr="349.05" z_order="0">
+      <attribute name="confidence">0.5363</attribute>
+      <attribute name="height_px">28.65</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="265.96" ytl="242.02" xbr="282.82" ybr="263.35" z_order="0">
+      <attribute name="confidence">0.3222</attribute>
+      <attribute name="height_px">21.33</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="241.00" ytl="245.23" xbr="251.08" ybr="257.55" z_order="0">
+      <attribute name="confidence">0.3015</attribute>
+      <attribute name="height_px">12.32</attribute>
+    </box>
+  </image>
+  <image id="486104" name="000000486104.jpg" width="500" height="375">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="224.46" ytl="149.14" xbr="274.70" ybr="237.72" z_order="0">
+      <attribute name="confidence">0.8535</attribute>
+      <attribute name="height_px">88.57</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="83.89" ytl="131.57" xbr="122.71" ybr="235.21" z_order="0">
+      <attribute name="confidence">0.7994</attribute>
+      <attribute name="height_px">103.64</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="139.58" ytl="180.68" xbr="179.66" ybr="238.59" z_order="0">
+      <attribute name="confidence">0.7762</attribute>
+      <attribute name="height_px">57.91</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="139.40" ytl="129.44" xbr="165.79" ybr="191.24" z_order="0">
+      <attribute name="confidence">0.4167</attribute>
+      <attribute name="height_px">61.8</attribute>
+    </box>
+  </image>
+  <image id="490936" name="000000490936.jpg" width="480" height="640">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="7.58" ytl="129.77" xbr="42.86" ybr="227.21" z_order="0">
+      <attribute name="confidence">0.8117</attribute>
+      <attribute name="height_px">97.44</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="166.85" ytl="96.53" xbr="187.92" ybr="145.42" z_order="0">
+      <attribute name="confidence">0.6653</attribute>
+      <attribute name="height_px">48.88</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="226.34" ytl="103.53" xbr="240.16" ybr="145.93" z_order="0">
+      <attribute name="confidence">0.5599</attribute>
+      <attribute name="height_px">42.4</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="193.79" ytl="101.34" xbr="211.47" ybr="175.75" z_order="0">
+      <attribute name="confidence">0.4323</attribute>
+      <attribute name="height_px">74.41</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="269.67" ytl="93.05" xbr="280.41" ybr="125.87" z_order="0">
+      <attribute name="confidence">0.4054</attribute>
+      <attribute name="height_px">32.82</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="194.41" ytl="102.46" xbr="208.65" ybr="154.67" z_order="0">
+      <attribute name="confidence">0.3849</attribute>
+      <attribute name="height_px">52.21</attribute>
+    </box>
+  </image>
+  <image id="508917" name="000000508917.jpg" width="640" height="370">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="521.06" ytl="187.03" xbr="550.69" ybr="275.93" z_order="0">
+      <attribute name="confidence">0.7798</attribute>
+      <attribute name="height_px">88.9</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="24.66" ytl="177.20" xbr="59.89" ybr="268.58" z_order="0">
+      <attribute name="confidence">0.7639</attribute>
+      <attribute name="height_px">91.38</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="69.28" ytl="187.96" xbr="99.50" ybr="254.87" z_order="0">
+      <attribute name="confidence">0.5576</attribute>
+      <attribute name="height_px">66.91</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="163.04" ytl="196.65" xbr="184.42" ybr="236.10" z_order="0">
+      <attribute name="confidence">0.4058</attribute>
+      <attribute name="height_px">39.45</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="596.88" ytl="188.41" xbr="623.34" ybr="250.39" z_order="0">
+      <attribute name="confidence">0.3653</attribute>
+      <attribute name="height_px">61.97</attribute>
+    </box>
+  </image>
+  <image id="509014" name="000000509014.jpg" width="640" height="281">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="249.89" ytl="171.21" xbr="332.11" ybr="281.00" z_order="0">
+      <attribute name="confidence">0.8543</attribute>
+      <attribute name="height_px">109.79</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="198.36" ytl="156.74" xbr="223.12" ybr="220.62" z_order="0">
+      <attribute name="confidence">0.7051</attribute>
+      <attribute name="height_px">63.88</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="547.77" ytl="169.34" xbr="581.14" ybr="252.74" z_order="0">
+      <attribute name="confidence">0.6311</attribute>
+      <attribute name="height_px">83.4</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="335.81" ytl="186.66" xbr="406.18" ybr="244.17" z_order="0">
+      <attribute name="confidence">0.5554</attribute>
+      <attribute name="height_px">57.51</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="167.77" ytl="149.57" xbr="178.09" ybr="178.05" z_order="0">
+      <attribute name="confidence">0.4453</attribute>
+      <attribute name="height_px">28.48</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="620.60" ytl="176.88" xbr="639.80" ybr="210.73" z_order="0">
+      <attribute name="confidence">0.4054</attribute>
+      <attribute name="height_px">33.85</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="414.93" ytl="156.96" xbr="425.25" ybr="187.23" z_order="0">
+      <attribute name="confidence">0.3644</attribute>
+      <attribute name="height_px">30.28</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="435.04" ytl="158.91" xbr="449.19" ybr="194.57" z_order="0">
+      <attribute name="confidence">0.3284</attribute>
+      <attribute name="height_px">35.65</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="365.10" ytl="195.22" xbr="406.66" ybr="243.54" z_order="0">
+      <attribute name="confidence">0.3203</attribute>
+      <attribute name="height_px">48.32</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="463.04" ytl="156.48" xbr="479.11" ybr="201.45" z_order="0">
+      <attribute name="confidence">0.3149</attribute>
+      <attribute name="height_px">44.97</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="232.84" ytl="173.55" xbr="244.24" ybr="196.31" z_order="0">
+      <attribute name="confidence">0.3096</attribute>
+      <attribute name="height_px">22.76</attribute>
+    </box>
+  </image>
+  <image id="546823" name="000000546823.jpg" width="640" height="480">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="31.39" ytl="276.18" xbr="53.83" ybr="347.48" z_order="0">
+      <attribute name="confidence">0.6241</attribute>
+      <attribute name="height_px">71.3</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="120.92" ytl="276.62" xbr="140.79" ybr="332.78" z_order="0">
+      <attribute name="confidence">0.6163</attribute>
+      <attribute name="height_px">56.16</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="562.69" ytl="270.68" xbr="625.92" ybr="377.21" z_order="0">
+      <attribute name="confidence">0.5907</attribute>
+      <attribute name="height_px">106.52</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="258.54" ytl="262.51" xbr="279.79" ybr="319.05" z_order="0">
+      <attribute name="confidence">0.5871</attribute>
+      <attribute name="height_px">56.55</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="443.08" ytl="266.76" xbr="462.47" ybr="317.38" z_order="0">
+      <attribute name="confidence">0.3396</attribute>
+      <attribute name="height_px">50.62</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="427.76" ytl="267.13" xbr="447.96" ybr="311.27" z_order="0">
+      <attribute name="confidence">0.3099</attribute>
+      <attribute name="height_px">44.14</attribute>
+    </box>
+  </image>
+  <image id="553221" name="000000553221.jpg" width="640" height="427">
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="336.82" ytl="102.04" xbr="447.81" ybr="214.01" z_order="0">
+      <attribute name="confidence">0.8044</attribute>
+      <attribute name="height_px">111.97</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="402.59" ytl="290.60" xbr="410.28" ybr="310.64" z_order="0">
+      <attribute name="confidence">0.5856</attribute>
+      <attribute name="height_px">20.05</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="422.62" ytl="307.56" xbr="435.80" ybr="325.81" z_order="0">
+      <attribute name="confidence">0.5121</attribute>
+      <attribute name="height_px">18.25</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="311.03" ytl="289.93" xbr="318.70" ybr="303.81" z_order="0">
+      <attribute name="confidence">0.5016</attribute>
+      <attribute name="height_px">13.88</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="456.08" ytl="299.87" xbr="464.81" ybr="325.80" z_order="0">
+      <attribute name="confidence">0.447</attribute>
+      <attribute name="height_px">25.93</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="205.04" ytl="308.80" xbr="235.32" ybr="348.30" z_order="0">
+      <attribute name="confidence">0.3775</attribute>
+      <attribute name="height_px">39.5</attribute>
+    </box>
+    <box label="YOLO_PERSON" source="manual" occluded="0" xtl="183.59" ytl="294.56" xbr="191.14" ybr="312.27" z_order="0">
+      <attribute name="confidence">0.3566</attribute>
+      <attribute name="height_px">17.71</attribute>
+    </box>
+  </image>
+</annotations>

@@ -1,0 +1,1469 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <name>T048-DAY16-F-DEMO-SHORTLIST</name>
+      <size>10</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <labels>
+        <label>
+          <name>DETECTED_PERSON</name>
+          <color>#22c55e</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>confidence</name>
+              <mutable>False</mutable>
+              <input_type>text</input_type>
+              <default_value>0.0</default_value>
+              <values/>
+            </attribute>
+            <attribute>
+              <name>height_px</name>
+              <mutable>False</mutable>
+              <input_type>text</input_type>
+              <default_value>0.0</default_value>
+              <values/>
+            </attribute>
+            <attribute>
+              <name>matched_iou</name>
+              <mutable>False</mutable>
+              <input_type>text</input_type>
+              <default_value>0.0</default_value>
+              <values/>
+            </attribute>
+            <attribute>
+              <name>source_annotation_id</name>
+              <mutable>False</mutable>
+              <input_type>text</input_type>
+              <default_value/>
+              <values/>
+            </attribute>
+            <attribute>
+              <name>review_status</name>
+              <mutable>False</mutable>
+              <input_type>text</input_type>
+              <default_value>CONFIRMED</default_value>
+              <values/>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>RECOVERED_SMALL_PERSON</name>
+          <color>#3b82f6</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>confidence</name>
+              <mutable>False</mutable>
+              <input_type>text</input_type>
+              <default_value>0.0</default_value>
+              <values/>
+            </attribute>
+            <attribute>
+              <name>height_px</name>
+              <mutable>False</mutable>
+              <input_type>text</input_type>
+              <default_value>0.0</default_value>
+              <values/>
+            </attribute>
+            <attribute>
+              <name>matched_iou</name>
+              <mutable>False</mutable>
+              <input_type>text</input_type>
+              <default_value>0.0</default_value>
+              <values/>
+            </attribute>
+            <attribute>
+              <name>source_annotation_id</name>
+              <mutable>False</mutable>
+              <input_type>text</input_type>
+              <default_value/>
+              <values/>
+            </attribute>
+            <attribute>
+              <name>review_status</name>
+              <mutable>False</mutable>
+              <input_type>text</input_type>
+              <default_value>CONFIRMED</default_value>
+              <values/>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>UNRECOVERED_SMALL_PERSON</name>
+          <color>#ef4444</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>confidence</name>
+              <mutable>False</mutable>
+              <input_type>text</input_type>
+              <default_value>0.0</default_value>
+              <values/>
+            </attribute>
+            <attribute>
+              <name>height_px</name>
+              <mutable>False</mutable>
+              <input_type>text</input_type>
+              <default_value>0.0</default_value>
+              <values/>
+            </attribute>
+            <attribute>
+              <name>matched_iou</name>
+              <mutable>False</mutable>
+              <input_type>text</input_type>
+              <default_value>0.0</default_value>
+              <values/>
+            </attribute>
+            <attribute>
+              <name>source_annotation_id</name>
+              <mutable>False</mutable>
+              <input_type>text</input_type>
+              <default_value/>
+              <values/>
+            </attribute>
+            <attribute>
+              <name>review_status</name>
+              <mutable>False</mutable>
+              <input_type>text</input_type>
+              <default_value>CONFIRMED</default_value>
+              <values/>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>AUXILIARY_FALSE_POSITIVE</name>
+          <color>#f59e0b</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>confidence</name>
+              <mutable>False</mutable>
+              <input_type>text</input_type>
+              <default_value>0.0</default_value>
+              <values/>
+            </attribute>
+            <attribute>
+              <name>height_px</name>
+              <mutable>False</mutable>
+              <input_type>text</input_type>
+              <default_value>0.0</default_value>
+              <values/>
+            </attribute>
+            <attribute>
+              <name>matched_iou</name>
+              <mutable>False</mutable>
+              <input_type>text</input_type>
+              <default_value>0.0</default_value>
+              <values/>
+            </attribute>
+            <attribute>
+              <name>source_annotation_id</name>
+              <mutable>False</mutable>
+              <input_type>text</input_type>
+              <default_value/>
+              <values/>
+            </attribute>
+            <attribute>
+              <name>review_status</name>
+              <mutable>False</mutable>
+              <input_type>text</input_type>
+              <default_value>CONFIRMED</default_value>
+              <values/>
+            </attribute>
+          </attributes>
+        </label>
+      </labels>
+    </task>
+  </meta>
+  <image id="5586" name="000000005586.jpg" width="320" height="240">
+    <box label="DETECTED_PERSON" source="manual" occluded="0" xtl="140.53" ytl="69.89" xbr="177.93" ybr="160.23" z_order="0">
+      <attribute name="confidence">0.8182</attribute>
+      <attribute name="height_px">90.34</attribute>
+      <attribute name="matched_iou">0.8637</attribute>
+      <attribute name="source_annotation_id">495090</attribute>
+      <attribute name="review_status">YOLO_MATCHED</attribute>
+    </box>
+    <box label="DETECTED_PERSON" source="manual" occluded="0" xtl="131.10" ytl="169.11" xbr="199.89" ybr="226.33" z_order="0">
+      <attribute name="confidence">0.7837</attribute>
+      <attribute name="height_px">57.22</attribute>
+      <attribute name="matched_iou">0.94</attribute>
+      <attribute name="source_annotation_id">556391</attribute>
+      <attribute name="review_status">YOLO_MATCHED</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="65.60" ytl="36.61" xbr="76.45" ybr="44.75" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">8.14</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1236650</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="136.17" ytl="24.14" xbr="147.43" ybr="44.01" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">19.87</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1240536</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="146.46" ytl="29.57" xbr="155.25" ybr="44.02" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">14.45</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1244177</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="154.26" ytl="31.46" xbr="162.15" ybr="44.21" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">12.75</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1269178</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="186.46" ytl="32.30" xbr="197.85" ybr="44.12" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">11.82</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1281601</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="DETECTED_PERSON" source="manual" occluded="0" xtl="272.28" ytl="73.03" xbr="295.91" ybr="110.85" z_order="0">
+      <attribute name="confidence">0.6236</attribute>
+      <attribute name="height_px">37.82</attribute>
+      <attribute name="matched_iou">0.871</attribute>
+      <attribute name="source_annotation_id">1282261</attribute>
+      <attribute name="review_status">YOLO_MATCHED</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="178.00" ytl="26.34" xbr="186.24" ybr="43.89" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">17.55</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1282514</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="100.77" ytl="27.35" xbr="109.55" ybr="42.54" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">15.19</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1708407</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="DETECTED_PERSON" source="manual" occluded="0" xtl="291.53" ytl="62.07" xbr="301.73" ybr="104.31" z_order="0">
+      <attribute name="confidence">0.564</attribute>
+      <attribute name="height_px">42.24</attribute>
+      <attribute name="matched_iou">0.8759</attribute>
+      <attribute name="source_annotation_id">2015718</attribute>
+      <attribute name="review_status">YOLO_MATCHED</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="111.22" ytl="36.73" xbr="121.19" ybr="42.86" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">6.13</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">2032884</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="301.85" ytl="39.19" xbr="311.87" ybr="48.33" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">9.14</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">2204767</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+  </image>
+  <image id="12120" name="000000012120.jpg" width="640" height="428">
+    <box label="DETECTED_PERSON" source="manual" occluded="0" xtl="3.85" ytl="235.64" xbr="61.56" ybr="311.62" z_order="0">
+      <attribute name="confidence">0.83</attribute>
+      <attribute name="height_px">75.98</attribute>
+      <attribute name="matched_iou">0.8718</attribute>
+      <attribute name="source_annotation_id">1203494</attribute>
+      <attribute name="review_status">YOLO_MATCHED</attribute>
+    </box>
+    <box label="DETECTED_PERSON" source="manual" occluded="0" xtl="89.83" ytl="112.51" xbr="119.32" ybr="178.24" z_order="0">
+      <attribute name="confidence">0.7944</attribute>
+      <attribute name="height_px">65.73</attribute>
+      <attribute name="matched_iou">0.9054</attribute>
+      <attribute name="source_annotation_id">1213619</attribute>
+      <attribute name="review_status">YOLO_MATCHED</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="555.55" ytl="90.73" xbr="572.12" ybr="116.33" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">25.6</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1295280</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="532.99" ytl="86.41" xbr="559.42" ybr="117.16" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">30.75</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1302229</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="RECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="512.37" ytl="76.58" xbr="537.40" ybr="100.23" z_order="0">
+      <attribute name="confidence">0.3687</attribute>
+      <attribute name="height_px">23.65</attribute>
+      <attribute name="matched_iou">0.8298</attribute>
+      <attribute name="source_annotation_id">1316481</attribute>
+      <attribute name="review_status">SAHI_RECOVERED</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="447.60" ytl="77.33" xbr="468.54" ybr="105.38" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">28.05</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1316505</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="518.92" ytl="96.31" xbr="535.78" ybr="115.31" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">19.0</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1324175</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="632.46" ytl="103.91" xbr="640.00" ybr="124.81" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">20.9</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1740684</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="RECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="496.57" ytl="75.94" xbr="510.18" ybr="102.37" z_order="0">
+      <attribute name="confidence">0.3073</attribute>
+      <attribute name="height_px">26.43</attribute>
+      <attribute name="matched_iou">0.8589</attribute>
+      <attribute name="source_annotation_id">2030099</attribute>
+      <attribute name="review_status">SAHI_RECOVERED</attribute>
+    </box>
+    <box label="RECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="512.36" ytl="124.05" xbr="531.96" ybr="142.16" z_order="0">
+      <attribute name="confidence">0.6975</attribute>
+      <attribute name="height_px">18.11</attribute>
+      <attribute name="matched_iou">0.9359</attribute>
+      <attribute name="source_annotation_id">2031548</attribute>
+      <attribute name="review_status">SAHI_RECOVERED</attribute>
+    </box>
+    <box label="DETECTED_PERSON" source="manual" occluded="0" xtl="482.26" ytl="208.19" xbr="547.05" ybr="324.28" z_order="0">
+      <attribute name="confidence">0.8598</attribute>
+      <attribute name="height_px">116.09</attribute>
+      <attribute name="matched_iou">0.9562</attribute>
+      <attribute name="source_annotation_id">2152647</attribute>
+      <attribute name="review_status">YOLO_MATCHED</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="218.30" ytl="14.80" xbr="233.44" ybr="38.75" z_order="0">
+      <attribute name="confidence">0.3811</attribute>
+      <attribute name="height_px">23.95</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_12120_2</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="590.85" ytl="124.40" xbr="608.17" ybr="150.63" z_order="0">
+      <attribute name="confidence">0.3731</attribute>
+      <attribute name="height_px">26.23</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_12120_3</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="209.96" ytl="22.27" xbr="223.92" ybr="39.19" z_order="0">
+      <attribute name="confidence">0.3721</attribute>
+      <attribute name="height_px">16.91</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_12120_4</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="83.20" ytl="11.73" xbr="100.29" ybr="36.01" z_order="0">
+      <attribute name="confidence">0.3666</attribute>
+      <attribute name="height_px">24.28</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_12120_6</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="463.81" ytl="84.89" xbr="481.29" ybr="116.39" z_order="0">
+      <attribute name="confidence">0.3657</attribute>
+      <attribute name="height_px">31.5</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_12120_7</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="326.36" ytl="26.55" xbr="340.17" ybr="40.12" z_order="0">
+      <attribute name="confidence">0.3591</attribute>
+      <attribute name="height_px">13.57</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_12120_8</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="155.19" ytl="14.81" xbr="171.68" ybr="38.02" z_order="0">
+      <attribute name="confidence">0.3495</attribute>
+      <attribute name="height_px">23.21</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_12120_9</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="274.58" ytl="26.88" xbr="289.25" ybr="39.93" z_order="0">
+      <attribute name="confidence">0.3307</attribute>
+      <attribute name="height_px">13.05</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_12120_10</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="4.59" ytl="19.55" xbr="21.73" ybr="34.16" z_order="0">
+      <attribute name="confidence">0.3302</attribute>
+      <attribute name="height_px">14.62</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_12120_11</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="199.73" ytl="13.96" xbr="217.46" ybr="36.37" z_order="0">
+      <attribute name="confidence">0.3164</attribute>
+      <attribute name="height_px">22.41</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_12120_12</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+  </image>
+  <image id="39405" name="000000039405.jpg" width="640" height="480">
+    <box label="DETECTED_PERSON" source="manual" occluded="0" xtl="205.39" ytl="198.33" xbr="240.82" ybr="283.01" z_order="0">
+      <attribute name="confidence">0.7984</attribute>
+      <attribute name="height_px">84.68</attribute>
+      <attribute name="matched_iou">0.9654</attribute>
+      <attribute name="source_annotation_id">1225973</attribute>
+      <attribute name="review_status">YOLO_MATCHED</attribute>
+    </box>
+    <box label="DETECTED_PERSON" source="manual" occluded="0" xtl="454.62" ytl="158.66" xbr="498.37" ybr="210.72" z_order="0">
+      <attribute name="confidence">0.3841</attribute>
+      <attribute name="height_px">52.06</attribute>
+      <attribute name="matched_iou">0.8267</attribute>
+      <attribute name="source_annotation_id">1256401</attribute>
+      <attribute name="review_status">YOLO_MATCHED</attribute>
+    </box>
+    <box label="RECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="486.31" ytl="63.94" xbr="505.80" ybr="94.12" z_order="0">
+      <attribute name="confidence">0.4183</attribute>
+      <attribute name="height_px">30.18</attribute>
+      <attribute name="matched_iou">0.8905</attribute>
+      <attribute name="source_annotation_id">1261851</attribute>
+      <attribute name="review_status">SAHI_RECOVERED</attribute>
+    </box>
+    <box label="RECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="456.54" ytl="49.36" xbr="472.22" ybr="75.87" z_order="0">
+      <attribute name="confidence">0.4103</attribute>
+      <attribute name="height_px">26.51</attribute>
+      <attribute name="matched_iou">0.9143</attribute>
+      <attribute name="source_annotation_id">1285349</attribute>
+      <attribute name="review_status">SAHI_RECOVERED</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="562.66" ytl="458.43" xbr="584.28" ybr="480.00" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">21.57</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1288349</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="DETECTED_PERSON" source="manual" occluded="0" xtl="72.14" ytl="219.86" xbr="111.48" ybr="292.96" z_order="0">
+      <attribute name="confidence">0.4679</attribute>
+      <attribute name="height_px">73.1</attribute>
+      <attribute name="matched_iou">0.6902</attribute>
+      <attribute name="source_annotation_id">1293248</attribute>
+      <attribute name="review_status">YOLO_MATCHED</attribute>
+    </box>
+    <box label="RECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="257.70" ytl="88.02" xbr="273.09" ybr="108.60" z_order="0">
+      <attribute name="confidence">0.4928</attribute>
+      <attribute name="height_px">20.58</attribute>
+      <attribute name="matched_iou">0.9211</attribute>
+      <attribute name="source_annotation_id">1295918</attribute>
+      <attribute name="review_status">SAHI_RECOVERED</attribute>
+    </box>
+    <box label="DETECTED_PERSON" source="manual" occluded="0" xtl="19.39" ytl="321.08" xbr="47.24" ybr="376.41" z_order="0">
+      <attribute name="confidence">0.3309</attribute>
+      <attribute name="height_px">55.33</attribute>
+      <attribute name="matched_iou">0.9257</attribute>
+      <attribute name="source_annotation_id">1302380</attribute>
+      <attribute name="review_status">YOLO_MATCHED</attribute>
+    </box>
+    <box label="RECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="230.48" ytl="86.40" xbr="251.61" ybr="108.86" z_order="0">
+      <attribute name="confidence">0.5143</attribute>
+      <attribute name="height_px">22.46</attribute>
+      <attribute name="matched_iou">0.9131</attribute>
+      <attribute name="source_annotation_id">1306401</attribute>
+      <attribute name="review_status">SAHI_RECOVERED</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="236.95" ytl="45.36" xbr="252.89" ybr="75.61" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">30.25</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1309666</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="250.62" ytl="45.27" xbr="266.76" ybr="71.02" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">25.75</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1315050</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="553.80" ytl="430.65" xbr="579.96" ybr="458.15" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">27.5</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1717474</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="195.26" ytl="47.76" xbr="212.91" ybr="75.58" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">27.82</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">2003890</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="206.83" ytl="444.53" xbr="243.70" ybr="479.93" z_order="0">
+      <attribute name="confidence">0.7271</attribute>
+      <attribute name="height_px">35.4</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_39405_0</attribute>
+      <attribute name="review_status">UNMATCHED_FP</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="524.05" ytl="386.98" xbr="554.52" ybr="427.98" z_order="0">
+      <attribute name="confidence">0.7017</attribute>
+      <attribute name="height_px">41.0</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_39405_1</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="478.43" ytl="443.48" xbr="509.76" ybr="479.98" z_order="0">
+      <attribute name="confidence">0.649</attribute>
+      <attribute name="height_px">36.49</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_39405_2</attribute>
+      <attribute name="review_status">UNMATCHED_FP</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="433.47" ytl="89.97" xbr="450.54" ybr="109.67" z_order="0">
+      <attribute name="confidence">0.5922</attribute>
+      <attribute name="height_px">19.7</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_39405_3</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="402.63" ytl="436.60" xbr="437.77" ybr="479.52" z_order="0">
+      <attribute name="confidence">0.5622</attribute>
+      <attribute name="height_px">42.93</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_39405_4</attribute>
+      <attribute name="review_status">UNMATCHED_FP</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="569.46" ytl="83.35" xbr="593.86" ybr="110.93" z_order="0">
+      <attribute name="confidence">0.5595</attribute>
+      <attribute name="height_px">27.58</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_39405_5</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="462.32" ytl="90.76" xbr="480.60" ybr="110.37" z_order="0">
+      <attribute name="confidence">0.5594</attribute>
+      <attribute name="height_px">19.62</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_39405_6</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="506.33" ytl="440.02" xbr="537.20" ybr="479.87" z_order="0">
+      <attribute name="confidence">0.5545</attribute>
+      <attribute name="height_px">39.85</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_39405_7</attribute>
+      <attribute name="review_status">UNMATCHED_FP</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="179.12" ytl="447.69" xbr="207.68" ybr="480.00" z_order="0">
+      <attribute name="confidence">0.519</attribute>
+      <attribute name="height_px">32.31</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_39405_8</attribute>
+      <attribute name="review_status">UNMATCHED_FP</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="41.90" ytl="90.78" xbr="67.31" ybr="112.04" z_order="0">
+      <attribute name="confidence">0.5183</attribute>
+      <attribute name="height_px">21.26</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_39405_9</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="169.57" ytl="91.08" xbr="186.89" ybr="109.58" z_order="0">
+      <attribute name="confidence">0.5121</attribute>
+      <attribute name="height_px">18.5</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_39405_11</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="527.78" ytl="437.31" xbr="569.25" ybr="479.64" z_order="0">
+      <attribute name="confidence">0.4682</attribute>
+      <attribute name="height_px">42.32</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_39405_13</attribute>
+      <attribute name="review_status">UNMATCHED_FP</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="300.32" ytl="85.56" xbr="317.43" ybr="108.22" z_order="0">
+      <attribute name="confidence">0.4335</attribute>
+      <attribute name="height_px">22.66</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_39405_14</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="592.45" ytl="81.51" xbr="612.12" ybr="112.22" z_order="0">
+      <attribute name="confidence">0.4332</attribute>
+      <attribute name="height_px">30.7</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_39405_15</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="498.96" ytl="430.75" xbr="519.23" ybr="467.92" z_order="0">
+      <attribute name="confidence">0.4279</attribute>
+      <attribute name="height_px">37.17</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_39405_16</attribute>
+      <attribute name="review_status">UNMATCHED_FP</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="167.67" ytl="472.19" xbr="187.02" ybr="479.93" z_order="0">
+      <attribute name="confidence">0.4021</attribute>
+      <attribute name="height_px">7.75</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_39405_19</attribute>
+      <attribute name="review_status">UNMATCHED_FP</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="415.95" ytl="76.72" xbr="438.62" ybr="102.30" z_order="0">
+      <attribute name="confidence">0.3854</attribute>
+      <attribute name="height_px">25.58</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_39405_20</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="98.83" ytl="62.76" xbr="117.38" ybr="91.41" z_order="0">
+      <attribute name="confidence">0.3743</attribute>
+      <attribute name="height_px">28.65</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_39405_21</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="145.07" ytl="60.41" xbr="165.47" ybr="92.46" z_order="0">
+      <attribute name="confidence">0.368</attribute>
+      <attribute name="height_px">32.05</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_39405_22</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="602.31" ytl="415.29" xbr="638.23" ybr="451.25" z_order="0">
+      <attribute name="confidence">0.3591</attribute>
+      <attribute name="height_px">35.97</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_39405_23</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="201.52" ytl="91.19" xbr="215.44" ybr="109.31" z_order="0">
+      <attribute name="confidence">0.3576</attribute>
+      <attribute name="height_px">18.13</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_39405_24</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="522.54" ytl="94.36" xbr="542.03" ybr="111.97" z_order="0">
+      <attribute name="confidence">0.3524</attribute>
+      <attribute name="height_px">17.61</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_39405_25</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="386.38" ytl="75.50" xbr="409.20" ybr="108.17" z_order="0">
+      <attribute name="confidence">0.3498</attribute>
+      <attribute name="height_px">32.66</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_39405_26</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="126.46" ytl="65.13" xbr="152.35" ybr="93.72" z_order="0">
+      <attribute name="confidence">0.3479</attribute>
+      <attribute name="height_px">28.58</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_39405_27</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="449.10" ytl="398.68" xbr="487.73" ybr="432.85" z_order="0">
+      <attribute name="confidence">0.3451</attribute>
+      <attribute name="height_px">34.17</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_39405_28</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="330.61" ytl="88.46" xbr="345.10" ybr="107.46" z_order="0">
+      <attribute name="confidence">0.3399</attribute>
+      <attribute name="height_px">18.99</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_39405_30</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="441.94" ytl="48.94" xbr="458.03" ybr="78.03" z_order="0">
+      <attribute name="confidence">0.3379</attribute>
+      <attribute name="height_px">29.09</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_39405_31</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="448.44" ytl="77.01" xbr="467.93" ybr="110.17" z_order="0">
+      <attribute name="confidence">0.3284</attribute>
+      <attribute name="height_px">33.17</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_39405_32</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="186.04" ytl="89.12" xbr="202.14" ybr="109.66" z_order="0">
+      <attribute name="confidence">0.3222</attribute>
+      <attribute name="height_px">20.53</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_39405_33</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="470.32" ytl="48.33" xbr="490.18" ybr="81.61" z_order="0">
+      <attribute name="confidence">0.3159</attribute>
+      <attribute name="height_px">33.27</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_39405_34</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="243.84" ytl="450.25" xbr="274.54" ybr="480.00" z_order="0">
+      <attribute name="confidence">0.3015</attribute>
+      <attribute name="height_px">29.75</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_39405_35</attribute>
+      <attribute name="review_status">UNMATCHED_FP</attribute>
+    </box>
+  </image>
+  <image id="134322" name="000000134322.jpg" width="640" height="480">
+    <box label="DETECTED_PERSON" source="manual" occluded="0" xtl="5.15" ytl="365.61" xbr="16.68" ybr="407.76" z_order="0">
+      <attribute name="confidence">0.613</attribute>
+      <attribute name="height_px">42.15</attribute>
+      <attribute name="matched_iou">0.7521</attribute>
+      <attribute name="source_annotation_id">1206443</attribute>
+      <attribute name="review_status">YOLO_MATCHED</attribute>
+    </box>
+    <box label="DETECTED_PERSON" source="manual" occluded="0" xtl="206.22" ytl="373.79" xbr="219.60" ybr="404.20" z_order="0">
+      <attribute name="confidence">0.3399</attribute>
+      <attribute name="height_px">30.41</attribute>
+      <attribute name="matched_iou">0.7399</attribute>
+      <attribute name="source_annotation_id">1272263</attribute>
+      <attribute name="review_status">YOLO_MATCHED</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="106.62" ytl="300.87" xbr="113.59" ybr="328.59" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">27.72</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1284402</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="146.99" ytl="304.95" xbr="156.78" ybr="331.16" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">26.21</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1288688</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="203.32" ytl="315.02" xbr="207.37" ybr="332.97" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">17.95</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1292614</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="RECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="315.96" ytl="328.11" xbr="323.00" ybr="348.78" z_order="0">
+      <attribute name="confidence">0.4924</attribute>
+      <attribute name="height_px">20.67</attribute>
+      <attribute name="matched_iou">0.8323</attribute>
+      <attribute name="source_annotation_id">1296607</attribute>
+      <attribute name="review_status">SAHI_RECOVERED</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="321.01" ytl="318.44" xbr="326.39" ybr="342.30" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">23.86</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1318289</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="353.54" ytl="321.98" xbr="358.28" ybr="331.78" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">9.8</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1318751</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="394.91" ytl="324.56" xbr="401.58" ybr="345.06" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">20.5</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1323438</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="432.56" ytl="327.33" xbr="438.14" ybr="349.36" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">22.03</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1325676</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="DETECTED_PERSON" source="manual" occluded="0" xtl="24.50" ytl="367.94" xbr="43.85" ybr="408.26" z_order="0">
+      <attribute name="confidence">0.6292</attribute>
+      <attribute name="height_px">40.32</attribute>
+      <attribute name="matched_iou">0.9131</attribute>
+      <attribute name="source_annotation_id">1327228</attribute>
+      <attribute name="review_status">YOLO_MATCHED</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="41.38" ytl="298.76" xbr="49.38" ybr="323.93" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">25.17</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1706647</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="DETECTED_PERSON" source="manual" occluded="0" xtl="44.82" ytl="460.51" xbr="71.14" ybr="480.00" z_order="0">
+      <attribute name="confidence">0.4153</attribute>
+      <attribute name="height_px">19.49</attribute>
+      <attribute name="matched_iou">0.9245</attribute>
+      <attribute name="source_annotation_id">2006430</attribute>
+      <attribute name="review_status">YOLO_MATCHED</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="442.89" ytl="353.00" xbr="450.66" ybr="363.51" z_order="0">
+      <attribute name="confidence">0.5729</attribute>
+      <attribute name="height_px">10.5</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_134322_0</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="456.15" ytl="351.54" xbr="467.42" ybr="369.99" z_order="0">
+      <attribute name="confidence">0.5638</attribute>
+      <attribute name="height_px">18.44</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_134322_1</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="553.34" ytl="351.36" xbr="559.05" ybr="368.69" z_order="0">
+      <attribute name="confidence">0.5203</attribute>
+      <attribute name="height_px">17.33</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_134322_2</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="587.20" ytl="346.01" xbr="594.42" ybr="366.60" z_order="0">
+      <attribute name="confidence">0.4789</attribute>
+      <attribute name="height_px">20.59</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_134322_4</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="574.08" ytl="334.02" xbr="581.95" ybr="357.36" z_order="0">
+      <attribute name="confidence">0.4296</attribute>
+      <attribute name="height_px">23.34</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_134322_5</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="557.46" ytl="334.63" xbr="563.82" ybr="352.81" z_order="0">
+      <attribute name="confidence">0.4273</attribute>
+      <attribute name="height_px">18.18</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_134322_6</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="596.27" ytl="354.80" xbr="605.07" ybr="375.70" z_order="0">
+      <attribute name="confidence">0.4079</attribute>
+      <attribute name="height_px">20.9</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_134322_7</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="232.46" ytl="340.15" xbr="242.46" ybr="354.12" z_order="0">
+      <attribute name="confidence">0.3966</attribute>
+      <attribute name="height_px">13.97</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_134322_8</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="571.14" ytl="363.80" xbr="580.58" ybr="381.09" z_order="0">
+      <attribute name="confidence">0.3667</attribute>
+      <attribute name="height_px">17.29</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_134322_9</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="542.51" ytl="335.57" xbr="548.58" ybr="355.27" z_order="0">
+      <attribute name="confidence">0.3653</attribute>
+      <attribute name="height_px">19.7</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_134322_10</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="512.62" ytl="335.37" xbr="518.77" ybr="349.76" z_order="0">
+      <attribute name="confidence">0.3124</attribute>
+      <attribute name="height_px">14.39</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_134322_11</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+  </image>
+  <image id="143572" name="000000143572.jpg" width="640" height="424">
+    <box label="DETECTED_PERSON" source="manual" occluded="0" xtl="230.37" ytl="170.04" xbr="412.86" ybr="423.70" z_order="0">
+      <attribute name="confidence">0.8721</attribute>
+      <attribute name="height_px">253.66</attribute>
+      <attribute name="matched_iou">0.8548</attribute>
+      <attribute name="source_annotation_id">446088</attribute>
+      <attribute name="review_status">YOLO_MATCHED</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="237.12" ytl="137.66" xbr="261.30" ybr="164.58" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">26.92</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">561797</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="DETECTED_PERSON" source="manual" occluded="0" xtl="480.93" ytl="219.99" xbr="511.85" ybr="244.89" z_order="0">
+      <attribute name="confidence">0.4915</attribute>
+      <attribute name="height_px">24.9</attribute>
+      <attribute name="matched_iou">0.8265</attribute>
+      <attribute name="source_annotation_id">565709</attribute>
+      <attribute name="review_status">YOLO_MATCHED</attribute>
+    </box>
+    <box label="DETECTED_PERSON" source="manual" occluded="0" xtl="153.81" ytl="277.13" xbr="205.83" ybr="311.24" z_order="0">
+      <attribute name="confidence">0.6835</attribute>
+      <attribute name="height_px">34.11</attribute>
+      <attribute name="matched_iou">0.7949</attribute>
+      <attribute name="source_annotation_id">1190032</attribute>
+      <attribute name="review_status">YOLO_MATCHED</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="427.16" ytl="36.58" xbr="448.66" ybr="66.97" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">30.39</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">2024379</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="609.33" ytl="214.19" xbr="639.95" ybr="248.86" z_order="0">
+      <attribute name="confidence">0.7647</attribute>
+      <attribute name="height_px">34.67</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_143572_0</attribute>
+      <attribute name="review_status">UNMATCHED_FP</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="580.39" ytl="225.67" xbr="610.34" ybr="247.87" z_order="0">
+      <attribute name="confidence">0.6568</attribute>
+      <attribute name="height_px">22.2</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_143572_1</attribute>
+      <attribute name="review_status">UNMATCHED_FP</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="524.27" ytl="146.57" xbr="566.55" ybr="204.51" z_order="0">
+      <attribute name="confidence">0.5816</attribute>
+      <attribute name="height_px">57.94</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_143572_2</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="427.92" ytl="223.22" xbr="453.23" ybr="243.03" z_order="0">
+      <attribute name="confidence">0.5341</attribute>
+      <attribute name="height_px">19.81</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_143572_3</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="366.79" ytl="97.47" xbr="399.90" ybr="156.88" z_order="0">
+      <attribute name="confidence">0.5163</attribute>
+      <attribute name="height_px">59.41</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_143572_4</attribute>
+      <attribute name="review_status">UNMATCHED_FP</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="212.15" ytl="273.00" xbr="231.29" ybr="297.11" z_order="0">
+      <attribute name="confidence">0.5099</attribute>
+      <attribute name="height_px">24.1</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_143572_5</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="131.46" ytl="179.00" xbr="161.17" ybr="207.30" z_order="0">
+      <attribute name="confidence">0.5054</attribute>
+      <attribute name="height_px">28.3</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_143572_6</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="179.42" ytl="250.06" xbr="207.78" ybr="291.67" z_order="0">
+      <attribute name="confidence">0.4716</attribute>
+      <attribute name="height_px">41.61</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_143572_7</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="394.94" ytl="82.88" xbr="420.81" ybr="139.86" z_order="0">
+      <attribute name="confidence">0.4343</attribute>
+      <attribute name="height_px">56.98</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_143572_9</attribute>
+      <attribute name="review_status">UNMATCHED_FP</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="208.13" ytl="154.59" xbr="235.23" ybr="201.21" z_order="0">
+      <attribute name="confidence">0.3763</attribute>
+      <attribute name="height_px">46.62</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_143572_10</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="0.04" ytl="239.80" xbr="17.31" ybr="262.26" z_order="0">
+      <attribute name="confidence">0.3599</attribute>
+      <attribute name="height_px">22.46</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_143572_11</attribute>
+      <attribute name="review_status">UNMATCHED_FP</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="554.15" ytl="179.00" xbr="587.12" ybr="204.01" z_order="0">
+      <attribute name="confidence">0.3546</attribute>
+      <attribute name="height_px">25.01</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_143572_12</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="179.00" ytl="275.12" xbr="204.10" ybr="351.51" z_order="0">
+      <attribute name="confidence">0.3425</attribute>
+      <attribute name="height_px">76.38</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_143572_13</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="416.03" ytl="69.34" xbr="442.74" ybr="130.61" z_order="0">
+      <attribute name="confidence">0.3421</attribute>
+      <attribute name="height_px">61.27</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_143572_14</attribute>
+      <attribute name="review_status">UNMATCHED_FP</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="337.23" ytl="81.32" xbr="368.09" ybr="144.33" z_order="0">
+      <attribute name="confidence">0.34</attribute>
+      <attribute name="height_px">63.01</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_143572_15</attribute>
+      <attribute name="review_status">UNMATCHED_FP</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="383.96" ytl="137.64" xbr="408.36" ybr="173.17" z_order="0">
+      <attribute name="confidence">0.3368</attribute>
+      <attribute name="height_px">35.52</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_143572_16</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="35.45" ytl="143.69" xbr="64.38" ybr="205.58" z_order="0">
+      <attribute name="confidence">0.3362</attribute>
+      <attribute name="height_px">61.88</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_143572_17</attribute>
+      <attribute name="review_status">UNMATCHED_FP</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="599.70" ytl="145.98" xbr="639.95" ybr="215.15" z_order="0">
+      <attribute name="confidence">0.3281</attribute>
+      <attribute name="height_px">69.16</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_143572_18</attribute>
+      <attribute name="review_status">UNMATCHED_FP</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="180.81" ytl="216.54" xbr="199.38" ybr="223.85" z_order="0">
+      <attribute name="confidence">0.3176</attribute>
+      <attribute name="height_px">7.3</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_143572_19</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="495.03" ytl="145.11" xbr="528.14" ybr="202.67" z_order="0">
+      <attribute name="confidence">0.3037</attribute>
+      <attribute name="height_px">57.56</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_143572_20</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+  </image>
+  <image id="204329" name="000000204329.jpg" width="425" height="640">
+    <box label="DETECTED_PERSON" source="manual" occluded="0" xtl="172.63" ytl="272.46" xbr="202.01" ybr="290.46" z_order="0">
+      <attribute name="confidence">0.524</attribute>
+      <attribute name="height_px">18.0</attribute>
+      <attribute name="matched_iou">0.875</attribute>
+      <attribute name="source_annotation_id">225909</attribute>
+      <attribute name="review_status">YOLO_MATCHED</attribute>
+    </box>
+    <box label="DETECTED_PERSON" source="manual" occluded="0" xtl="241.64" ytl="244.97" xbr="250.46" ybr="272.37" z_order="0">
+      <attribute name="confidence">0.5537</attribute>
+      <attribute name="height_px">27.4</attribute>
+      <attribute name="matched_iou">0.8696</attribute>
+      <attribute name="source_annotation_id">226296</attribute>
+      <attribute name="review_status">YOLO_MATCHED</attribute>
+    </box>
+    <box label="DETECTED_PERSON" source="manual" occluded="0" xtl="226.84" ytl="277.87" xbr="245.58" ybr="292.22" z_order="0">
+      <attribute name="confidence">0.5216</attribute>
+      <attribute name="height_px">14.35</attribute>
+      <attribute name="matched_iou">0.6674</attribute>
+      <attribute name="source_annotation_id">255647</attribute>
+      <attribute name="review_status">YOLO_MATCHED</attribute>
+    </box>
+    <box label="RECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="17.10" ytl="270.53" xbr="54.19" ybr="280.28" z_order="0">
+      <attribute name="confidence">0.6246</attribute>
+      <attribute name="height_px">9.75</attribute>
+      <attribute name="matched_iou">0.95</attribute>
+      <attribute name="source_annotation_id">1249204</attribute>
+      <attribute name="review_status">SAHI_RECOVERED</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="346.15" ytl="238.53" xbr="416.52" ybr="244.97" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">6.44</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1684051</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="RECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="5.78" ytl="245.58" xbr="9.13" ybr="252.18" z_order="0">
+      <attribute name="confidence">0.4838</attribute>
+      <attribute name="height_px">6.6</attribute>
+      <attribute name="matched_iou">0.7111</attribute>
+      <attribute name="source_annotation_id">1692891</attribute>
+      <attribute name="review_status">SAHI_RECOVERED</attribute>
+    </box>
+    <box label="RECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="353.82" ytl="239.85" xbr="359.77" ybr="245.47" z_order="0">
+      <attribute name="confidence">0.5381</attribute>
+      <attribute name="height_px">5.62</attribute>
+      <attribute name="matched_iou">0.6711</attribute>
+      <attribute name="source_annotation_id">1720631</attribute>
+      <attribute name="review_status">SAHI_RECOVERED</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="29.01" ytl="272.90" xbr="33.74" ybr="276.85" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">3.95</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">2010355</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+  </image>
+  <image id="266981" name="000000266981.jpg" width="426" height="640">
+    <box label="DETECTED_PERSON" source="manual" occluded="0" xtl="159.58" ytl="408.69" xbr="201.55" ybr="510.57" z_order="0">
+      <attribute name="confidence">0.5621</attribute>
+      <attribute name="height_px">101.88</attribute>
+      <attribute name="matched_iou">0.755</attribute>
+      <attribute name="source_annotation_id">214463</attribute>
+      <attribute name="review_status">YOLO_MATCHED</attribute>
+    </box>
+    <box label="DETECTED_PERSON" source="manual" occluded="0" xtl="339.61" ytl="378.91" xbr="412.69" ybr="583.78" z_order="0">
+      <attribute name="confidence">0.8637</attribute>
+      <attribute name="height_px">204.87</attribute>
+      <attribute name="matched_iou">0.9577</attribute>
+      <attribute name="source_annotation_id">223891</attribute>
+      <attribute name="review_status">YOLO_MATCHED</attribute>
+    </box>
+    <box label="DETECTED_PERSON" source="manual" occluded="0" xtl="50.91" ytl="401.95" xbr="67.39" ybr="437.20" z_order="0">
+      <attribute name="confidence">0.5056</attribute>
+      <attribute name="height_px">35.25</attribute>
+      <attribute name="matched_iou">0.816</attribute>
+      <attribute name="source_annotation_id">253383</attribute>
+      <attribute name="review_status">YOLO_MATCHED</attribute>
+    </box>
+    <box label="RECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="72.78" ytl="409.39" xbr="82.56" ybr="432.03" z_order="0">
+      <attribute name="confidence">0.5179</attribute>
+      <attribute name="height_px">22.64</attribute>
+      <attribute name="matched_iou">0.8954</attribute>
+      <attribute name="source_annotation_id">263663</attribute>
+      <attribute name="review_status">SAHI_RECOVERED</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="219.51" ytl="406.28" xbr="230.29" ybr="419.07" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">12.79</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">445597</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="RECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="40.09" ytl="408.12" xbr="49.40" ybr="430.24" z_order="0">
+      <attribute name="confidence">0.3518</attribute>
+      <attribute name="height_px">22.12</attribute>
+      <attribute name="matched_iou">0.8578</attribute>
+      <attribute name="source_annotation_id">485280</attribute>
+      <attribute name="review_status">SAHI_RECOVERED</attribute>
+    </box>
+    <box label="RECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="97.80" ytl="399.68" xbr="106.58" ybr="414.39" z_order="0">
+      <attribute name="confidence">0.4635</attribute>
+      <attribute name="height_px">14.71</attribute>
+      <attribute name="matched_iou">0.7297</attribute>
+      <attribute name="source_annotation_id">1218047</attribute>
+      <attribute name="review_status">SAHI_RECOVERED</attribute>
+    </box>
+    <box label="RECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="106.68" ytl="403.83" xbr="115.67" ybr="413.36" z_order="0">
+      <attribute name="confidence">0.3627</attribute>
+      <attribute name="height_px">9.53</attribute>
+      <attribute name="matched_iou">0.7858</attribute>
+      <attribute name="source_annotation_id">1240186</attribute>
+      <attribute name="review_status">SAHI_RECOVERED</attribute>
+    </box>
+    <box label="RECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="136.24" ytl="401.78" xbr="144.62" ybr="411.58" z_order="0">
+      <attribute name="confidence">0.3099</attribute>
+      <attribute name="height_px">9.8</attribute>
+      <attribute name="matched_iou">0.9156</attribute>
+      <attribute name="source_annotation_id">1243062</attribute>
+      <attribute name="review_status">SAHI_RECOVERED</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="95.39" ytl="414.17" xbr="122.51" ybr="442.37" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">28.2</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">2014046</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="DETECTED_PERSON" source="manual" occluded="0" xtl="184.42" ytl="415.02" xbr="286.95" ybr="572.16" z_order="0">
+      <attribute name="confidence">0.8228</attribute>
+      <attribute name="height_px">157.14</attribute>
+      <attribute name="matched_iou">0.8417</attribute>
+      <attribute name="source_annotation_id">2164885</attribute>
+      <attribute name="review_status">YOLO_MATCHED</attribute>
+    </box>
+    <box label="RECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="87.17" ytl="405.60" xbr="96.05" ybr="432.17" z_order="0">
+      <attribute name="confidence">0.4701</attribute>
+      <attribute name="height_px">26.57</attribute>
+      <attribute name="matched_iou">0.7417</attribute>
+      <attribute name="source_annotation_id">2165166</attribute>
+      <attribute name="review_status">SAHI_RECOVERED</attribute>
+    </box>
+    <box label="RECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="116.59" ytl="402.78" xbr="123.77" ybr="411.24" z_order="0">
+      <attribute name="confidence">0.3946</attribute>
+      <attribute name="height_px">8.46</attribute>
+      <attribute name="matched_iou">0.6584</attribute>
+      <attribute name="source_annotation_id">2165744</attribute>
+      <attribute name="review_status">SAHI_RECOVERED</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="82.11" ytl="407.45" xbr="91.40" ybr="432.32" z_order="0">
+      <attribute name="confidence">0.4748</attribute>
+      <attribute name="height_px">24.88</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_266981_1</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+  </image>
+  <image id="282037" name="000000282037.jpg" width="640" height="449">
+    <box label="DETECTED_PERSON" source="manual" occluded="0" xtl="424.67" ytl="194.60" xbr="640.00" ybr="449.00" z_order="0">
+      <attribute name="confidence">0.8064</attribute>
+      <attribute name="height_px">254.4</attribute>
+      <attribute name="matched_iou">0.8119</attribute>
+      <attribute name="source_annotation_id">478100</attribute>
+      <attribute name="review_status">YOLO_MATCHED</attribute>
+    </box>
+    <box label="DETECTED_PERSON" source="manual" occluded="0" xtl="414.05" ytl="131.12" xbr="438.93" ybr="175.21" z_order="0">
+      <attribute name="confidence">0.7952</attribute>
+      <attribute name="height_px">44.09</attribute>
+      <attribute name="matched_iou">0.9086</attribute>
+      <attribute name="source_annotation_id">482318</attribute>
+      <attribute name="review_status">YOLO_MATCHED</attribute>
+    </box>
+    <box label="DETECTED_PERSON" source="manual" occluded="0" xtl="463.96" ytl="132.56" xbr="481.43" ybr="176.23" z_order="0">
+      <attribute name="confidence">0.6942</attribute>
+      <attribute name="height_px">43.67</attribute>
+      <attribute name="matched_iou">0.7193</attribute>
+      <attribute name="source_annotation_id">526653</attribute>
+      <attribute name="review_status">YOLO_MATCHED</attribute>
+    </box>
+    <box label="DETECTED_PERSON" source="manual" occluded="0" xtl="600.45" ytl="126.45" xbr="617.07" ybr="180.88" z_order="0">
+      <attribute name="confidence">0.7188</attribute>
+      <attribute name="height_px">54.43</attribute>
+      <attribute name="matched_iou">0.9099</attribute>
+      <attribute name="source_annotation_id">532966</attribute>
+      <attribute name="review_status">YOLO_MATCHED</attribute>
+    </box>
+    <box label="DETECTED_PERSON" source="manual" occluded="0" xtl="126.69" ytl="87.92" xbr="195.61" ybr="213.60" z_order="0">
+      <attribute name="confidence">0.8507</attribute>
+      <attribute name="height_px">125.68</attribute>
+      <attribute name="matched_iou">0.9194</attribute>
+      <attribute name="source_annotation_id">536670</attribute>
+      <attribute name="review_status">YOLO_MATCHED</attribute>
+    </box>
+    <box label="RECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="523.23" ytl="120.75" xbr="533.89" ybr="132.86" z_order="0">
+      <attribute name="confidence">0.3723</attribute>
+      <attribute name="height_px">12.11</attribute>
+      <attribute name="matched_iou">0.8799</attribute>
+      <attribute name="source_annotation_id">1686070</attribute>
+      <attribute name="review_status">SAHI_RECOVERED</attribute>
+    </box>
+    <box label="RECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="486.71" ytl="124.27" xbr="496.75" ybr="133.03" z_order="0">
+      <attribute name="confidence">0.6141</attribute>
+      <attribute name="height_px">8.76</attribute>
+      <attribute name="matched_iou">0.8581</attribute>
+      <attribute name="source_annotation_id">1691352</attribute>
+      <attribute name="review_status">SAHI_RECOVERED</attribute>
+    </box>
+    <box label="RECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="501.20" ytl="122.74" xbr="508.04" ybr="133.28" z_order="0">
+      <attribute name="confidence">0.6469</attribute>
+      <attribute name="height_px">10.54</attribute>
+      <attribute name="matched_iou">0.9153</attribute>
+      <attribute name="source_annotation_id">1694113</attribute>
+      <attribute name="review_status">SAHI_RECOVERED</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="519.81" ytl="82.16" xbr="526.99" ybr="100.74" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">18.58</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1696519</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="599.42" ytl="52.45" xbr="604.62" ybr="62.02" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">9.57</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1697423</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="RECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="89.27" ytl="134.78" xbr="99.99" ybr="160.28" z_order="0">
+      <attribute name="confidence">0.7773</attribute>
+      <attribute name="height_px">25.5</attribute>
+      <attribute name="matched_iou">0.8777</attribute>
+      <attribute name="source_annotation_id">1698181</attribute>
+      <attribute name="review_status">SAHI_RECOVERED</attribute>
+    </box>
+    <box label="RECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="74.33" ytl="131.14" xbr="84.86" ybr="160.41" z_order="0">
+      <attribute name="confidence">0.5873</attribute>
+      <attribute name="height_px">29.27</attribute>
+      <attribute name="matched_iou">0.8778</attribute>
+      <attribute name="source_annotation_id">1719519</attribute>
+      <attribute name="review_status">SAHI_RECOVERED</attribute>
+    </box>
+    <box label="RECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="82.07" ytl="133.93" xbr="91.58" ybr="160.23" z_order="0">
+      <attribute name="confidence">0.6731</attribute>
+      <attribute name="height_px">26.3</attribute>
+      <attribute name="matched_iou">0.8843</attribute>
+      <attribute name="source_annotation_id">2014732</attribute>
+      <attribute name="review_status">SAHI_RECOVERED</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="59.72" ytl="134.87" xbr="68.36" ybr="160.58" z_order="0">
+      <attribute name="confidence">0.7462</attribute>
+      <attribute name="height_px">25.72</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_282037_1</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="67.50" ytl="132.71" xbr="76.80" ybr="160.75" z_order="0">
+      <attribute name="confidence">0.7077</attribute>
+      <attribute name="height_px">28.04</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_282037_2</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+  </image>
+  <image id="304812" name="000000304812.jpg" width="428" height="640">
+    <box label="RECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="240.86" ytl="347.45" xbr="246.41" ybr="356.87" z_order="0">
+      <attribute name="confidence">0.4837</attribute>
+      <attribute name="height_px">9.42</attribute>
+      <attribute name="matched_iou">0.6674</attribute>
+      <attribute name="source_annotation_id">1205302</attribute>
+      <attribute name="review_status">SAHI_RECOVERED</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="175.46" ytl="404.15" xbr="195.74" ybr="419.69" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">15.54</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1236198</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="289.10" ytl="354.06" xbr="293.38" ybr="357.12" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">3.06</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1282621</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="78.68" ytl="349.09" xbr="81.72" ybr="355.39" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">6.3</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1696516</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="309.86" ytl="353.43" xbr="314.26" ybr="356.39" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">2.96</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1713351</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+  </image>
+  <image id="421060" name="000000421060.jpg" width="640" height="418">
+    <box label="DETECTED_PERSON" source="manual" occluded="0" xtl="139.61" ytl="149.90" xbr="291.81" ybr="277.19" z_order="0">
+      <attribute name="confidence">0.7824</attribute>
+      <attribute name="height_px">127.29</attribute>
+      <attribute name="matched_iou">0.9244</attribute>
+      <attribute name="source_annotation_id">467968</attribute>
+      <attribute name="review_status">YOLO_MATCHED</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="618.00" ytl="175.89" xbr="634.98" ybr="195.24" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">19.35</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">559063</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="107.39" ytl="89.18" xbr="110.84" ybr="97.22" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">8.04</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1189969</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="138.59" ytl="87.91" xbr="144.55" ybr="98.52" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">10.61</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1273108</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="303.91" ytl="212.04" xbr="317.88" ybr="223.31" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">11.27</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1693726</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="RECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="29.07" ytl="253.17" xbr="35.18" ybr="269.02" z_order="0">
+      <attribute name="confidence">0.4348</attribute>
+      <attribute name="height_px">15.85</attribute>
+      <attribute name="matched_iou">0.8334</attribute>
+      <attribute name="source_annotation_id">1697642</attribute>
+      <attribute name="review_status">SAHI_RECOVERED</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="132.90" ytl="89.95" xbr="136.89" ybr="96.86" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">6.91</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1706423</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="0.00" ytl="264.75" xbr="5.84" ybr="279.36" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">14.61</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">1708998</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="RECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="24.34" ytl="253.00" xbr="28.93" ybr="265.64" z_order="0">
+      <attribute name="confidence">0.4587</attribute>
+      <attribute name="height_px">12.64</attribute>
+      <attribute name="matched_iou">0.8163</attribute>
+      <attribute name="source_annotation_id">2016146</attribute>
+      <attribute name="review_status">SAHI_RECOVERED</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="5.03" ytl="267.90" xbr="7.06" ybr="280.38" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">12.48</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">2031796</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="UNRECOVERED_SMALL_PERSON" source="manual" occluded="0" xtl="575.47" ytl="19.93" xbr="577.99" ybr="26.89" z_order="0">
+      <attribute name="confidence">0.0</attribute>
+      <attribute name="height_px">6.96</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">2033187</attribute>
+      <attribute name="review_status">MISSED_BY_BOTH</attribute>
+    </box>
+    <box label="AUXILIARY_FALSE_POSITIVE" source="manual" occluded="0" xtl="495.55" ytl="9.26" xbr="498.32" ybr="15.79" z_order="0">
+      <attribute name="confidence">0.3062</attribute>
+      <attribute name="height_px">6.53</attribute>
+      <attribute name="matched_iou">0.0</attribute>
+      <attribute name="source_annotation_id">sahi_421060_2</attribute>
+      <attribute name="review_status">CROWD_AMBIGUOUS</attribute>
+    </box>
+  </image>
+</annotations>

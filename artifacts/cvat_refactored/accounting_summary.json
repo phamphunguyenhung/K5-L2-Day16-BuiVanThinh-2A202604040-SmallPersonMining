@@ -1,0 +1,44 @@
+{
+  "_meta": {
+    "status": "ACTIVE_SSOT",
+    "ttl": "14d",
+    "owner": "A02",
+    "created": "2026-11-30",
+    "expires": "2026-12-14"
+  },
+  "thresholds": {
+    "conf_threshold": 0.3,
+    "iou_threshold": 0.5,
+    "ioa_threshold": 0.5,
+    "small_person_max_height_px": 32.0
+  },
+  "frame_counts": {
+    "baseline_frames": 30,
+    "proposed_frames": 30,
+    "union_frames": 53,
+    "share_allowed_yes": 38,
+    "share_allowed_review": 15
+  },
+  "sahi_suppression": {
+    "raw_sahi_boxes_ge_030": 964,
+    "intra_sahi_suppressed": 187,
+    "yolo_overlap_suppressed": 288,
+    "cleaned_sahi_boxes": 489,
+    "yolo_boxes": 263
+  },
+  "gt_accounting": {
+    "total_gt_person_noncrowd": 618,
+    "total_gt_person_crowd": 33,
+    "total_small_gt_person": 348,
+    "detected_person": 203,
+    "total_small_fn": 292,
+    "recovered_small_fn": 119,
+    "unrecovered_small_fn": 173,
+    "invariant_holds": true
+  },
+  "auxiliary_fp_accounting": {
+    "auxiliary_false_positive_total": 293,
+    "crowd_ambiguous": 242,
+    "unmatched_fp": 51
+  }
+}
