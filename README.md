@@ -56,7 +56,7 @@
 | :--- | :--- | :--- | :--- |
 | **Bùi Văn Thịnh** *(Trưởng nhóm)* | `2A202604040` | [@buivanthinhtxt-del](https://github.com/buivanthinhtxt-del) | Nghiên cứu COCO/SAHI ([docs/RESEARCH.md](docs/RESEARCH.md)), chuẩn bị dữ liệu V1 & Thịnh V2, kiểm tra bản quyền `data_manifest.csv` & `thinh_v2_manifest.csv`, phân tích tương quan DEV. |
 | **Phạm Phú Nguyễn Hưng** | `2A202604062` | [@phamphunguyenhung](https://github.com/phamphunguyenhung) | Thiết kế giao thức chống rò rỉ V1/V2 ([docs/PROTOCOL.md](docs/PROTOCOL.md), [docs/PROTOCOL_V2.md](docs/PROTOCOL_V2.md)), xây dựng framework M38, khóa SHA-256, kiểm định `src/verify.py` & `verify_thinh_v2.py`, kiểm toán [docs/RUBRIC_AUDIT.md](docs/RUBRIC_AUDIT.md). |
-| **Lê Duy Bảo** | `2A202603257` | [@baodu1204](https://github.com/baodu1204) | Pipeline xuất CVAT XML 1.1 (`src/cvat_export.py`, `src/build_cvat_bundle.py`), tạo ảnh minh chứng, phân tích ca sai `225670`. *Đã import 6 task lên CVAT local (`localhost:8080`); đang chờ hoàn tất duyệt tay `PENDING_BAO_REVIEW` & đồng bộ server online.* |
+| **Lê Duy Bảo** | `2A202603257` | [@baodu1204](https://github.com/baodu1204) | Pipeline xuất CVAT XML 1.1 (`src/cvat_export.py`, `src/build_cvat_bundle.py`), tạo ảnh minh chứng, phân tích ca sai `225670`. *Đã import 6 task lên CVAT local; đã hoàn tất review 53 frame và 292 box FN; đang chờ đồng bộ server online.* |
 
 ---
 
@@ -184,7 +184,7 @@ flowchart LR
 
 ### 10 — CVAT Evidence Gallery
 
-> **Trạng thái CVAT hiện tại:** Gói V1 ([artifacts/cvat_t048_export.xml](artifacts/cvat_t048_export.xml)) và gói 1-click Thịnh V2 ([artifacts/v2_thinh_cvat_upload_bundle.zip](artifacts/v2_thinh_cvat_upload_bundle.zip)) đều đã xuất hoàn chỉnh (`53` ảnh union mỗi gói). Tuy nhiên, lần upload tự động lên `https://cvat.edufun.ai` trả về **`HTTP 401`** do token trong `.env.local` hết hạn ([artifacts/cvat_upload_status.json](artifacts/cvat_upload_status.json)), nên `53/53` frame đang ở trạng thái **`PENDING_BAO_REVIEW`** chờ Bảo làm mới token và duyệt tay.
+> **Trạng thái CVAT hiện tại:** Sáu task (`72–77`) đã được import và đối chiếu số frame/shape trên CVAT local (`localhost:8080`; [artifacts/cvat_task_index.json](artifacts/cvat_task_index.json)). Theo xác nhận của Bảo, checklist frame-level đã `53/53 COMPLETE` và checklist box-level `292/292 COMPLETE`. Đồng bộ lên CVAT online chưa hoàn tất; lần upload được ghi trong [artifacts/cvat_upload_status.json](artifacts/cvat_upload_status.json) trả về `HTTP 401`. Vì vậy `submission.json` vẫn giữ `status="partial"`.
 
 #### V1 Blind COCO Screenshots (`evidence/screenshots/` — 4/4 `share_allowed=yes`)
 
@@ -253,7 +253,7 @@ python -m unittest discover -s tests -v
 | **RUB-01** | 20 pts | `submission.json`, `docs/RESEARCH.md`, `docs/TECHNICAL_RESEARCH_V2.md`, `docs/PROTOCOL.md` | **PASS** |
 | **RUB-02** | 20 pts | `data_manifest.csv`, `artifacts/thinh_v2_manifest.csv`, `src/protocol/dataset_contract.py` (`7/7` PASS) | **PARTIAL** |
 | **RUB-03** | 25 pts | `evidence/selected.csv`, `reports/EXPERIMENT_RESULTS.md`, `reports/THINH_V2_EXPERIMENT_RESULTS.md`, `48/48` tests | **PARTIAL** |
-| **RUB-04** | 25 pts | `evidence/screenshots/`, `evidence/screenshots_v2_thinh/` (ND-safe), CVAT XML (`HTTP 401`, `PENDING_BAO_REVIEW`) | **PENDING_HUMAN_REVIEW** |
+| **RUB-04** | 25 pts | `evidence/screenshots/`, `evidence/screenshots_v2_thinh/` (ND-safe), CVAT XML, hai checklist review `COMPLETE`; online sync còn chờ (`HTTP 401`) | **PENDING_ONLINE_SYNC** |
 | **RUB-05** | 10 pts | `README.md`, `TEAM.md` (MSSV Bảo chờ xác minh), `docs/DEMO_SCRIPT.md`, `docs/DEFENSE_QA.md` | **PARTIAL** |
 | **RUB-06 (Bonus)** | +15 pts | Protocol V2 M38 framework, 6-bin matching, Quadro P1000 benchmarks, Pareto & Thinh V2 | **PARTIAL** |
 
@@ -265,7 +265,7 @@ python -m unittest discover -s tests -v
 - **Khả năng thu hồi trên đám đông dày đặc (Thịnh V2):** `M04_SAHI_t224` đạt **`100.00%` (`30/30`)** `Yield@30` (so với `93.33%` của Random), nâng `FN Recovery Rate` lên **`59.56%`** (`+26` hộp FN) trong `44.259s` GPU POOL.
 - **Kỷ luật khoa học nghiêm ngặt:** Tách cứng `DEV`/`POOL`/`private_gt`, khóa SHA-256 trước khi mở nhãn, và công bố minh bạch mọi hạn chế (`base_rate=0.9733`, `24` ảnh overlap, `69` ảnh ND).
 - **Tối ưu chi phí–hiệu năng trên DEV:** Bộ benchmark M38 chỉ ra `M04_SAHI_t320` là điểm Pareto cân bằng nhất (`AP=0.999`, `163.3 ms`) còn `M02_LowConf_Small` đạt `33.3%` FN Recovery chỉ trong `26.4 ms`.
-- **Hành động cuối để chốt `completed`:** Bảo làm mới token CVAT (`401`), hoàn tất rà soát `53` frame (`PENDING_BAO_REVIEW`), và cập nhật MSSV đầy đủ trong `TEAM.md`.
+- **Hành động cuối để chốt `completed`:** Đồng bộ các task cần nộp lên CVAT online bằng thông tin xác thực hợp lệ, lưu xác nhận đồng bộ và xác minh thông tin thành viên trong `TEAM.md`.
 
 ---
 
