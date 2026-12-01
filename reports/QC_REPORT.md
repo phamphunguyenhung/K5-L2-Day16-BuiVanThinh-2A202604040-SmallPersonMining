@@ -9,7 +9,7 @@ expires: 2026-12-14
 # BÁO CÁO KIỂM ĐỊNH CHẤT LƯỢNG ĐỘC LẬP (QC REPORT) — TEAM T048 · DAY 16 LAB A
 
 **Thời điểm kiểm định:** `2026-11-30`  
-**Trạng thái tổng thể:** **PASS (Automated Pipeline & Deliverables)** / **`partial` (Chờ 1 blocker CVAT & rà soát thủ công của Bảo)**
+**Trạng thái tổng thể:** **PASS (Automated Pipeline & Deliverables; CVAT review COMPLETE)** / **`partial` (Chờ xác nhận đồng bộ CVAT online)**
 
 ---
 
@@ -31,5 +31,5 @@ expires: 2026-12-14
 ## 2. Blocker Duy nhất Còn lại (Human / Live CVAT Gate)
 
 - **Vấn đề:** Khi chạy upload tự động lên `https://cvat.edufun.ai` (`artifacts/cvat_upload_status.json`), máy chủ trả về **`HTTP 401`** (`CVAT authentication failed (token invalid or expired)`).
-- **Ảnh hưởng:** Gói `artifacts/cvat_t048_export.xml` (53 ảnh union) đã xuất hợp lệ, nhưng 53 frame trong `artifacts/cvat_review_frames.csv` vẫn đang ở trạng thái **`PENDING_BAO_REVIEW`**. Do đó `submission.json` giữ nguyên `status="partial"` theo đúng nguyên tắc trung thực.
-- **Hướng khắc phục:** Thành viên **Bảo** đăng nhập lại `https://cvat.edufun.ai` để làm mới token, upload `artifacts/cvat_t048_export.xml`, hoàn tất rà soát thủ công 53 ảnh và đối chiếu bổ sung MSSV vào `TEAM.md` trước khi chuyển `submission.json` sang `completed`.
+- **Duyệt thủ công:** Theo xác nhận của Bảo, `artifacts/cvat_review_frames.csv` đã chuyển **53/53** frame sang `COMPLETE`; checklist box-level đã chuyển **292/292** box FN sang `COMPLETE`. Không thêm kết quả phân loại hoặc comment cho từng ca khi chưa có dữ liệu chi tiết.
+- **Ảnh hưởng:** Duyệt tay đã hoàn tất, nhưng đồng bộ online chưa hoàn tất nên `submission.json` tiếp tục giữ `status="partial"`.

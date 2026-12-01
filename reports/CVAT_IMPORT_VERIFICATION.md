@@ -10,7 +10,7 @@ expires: never
 
 **Vai trò kiểm định:** A05 (Independent Scientific QC)  
 **Ngày kiểm định:** `2026-11-30`  
-**Trạng thái:** **PASS (Toàn vẹn dữ liệu kỹ thuật & Khớp API 6/6 Task cục bộ)** / **`PENDING` (Chờ Bảo hoàn tất rà soát thủ công `292/292` ca FN)**
+**Trạng thái:** **PASS (Toàn vẹn dữ liệu kỹ thuật & Khớp API 6/6 Task cục bộ)** / **COMPLETE (Bảo đã hoàn tất rà soát `292/292` ca FN)**
 
 ---
 
@@ -18,7 +18,7 @@ expires: never
 
 Kiểm định độc lập xác nhận toàn bộ quá trình sao lưu–khôi phục Task 72, tách lớp và khử trùng lặp SAHI theo ngưỡng `IoA >= 0.50`, hạch toán phân loại Ground Truth loại trừ lẫn nhau, cũng như đồng bộ 6 Task (`72..77`) lên CVAT cục bộ đều **đạt chuẩn toàn vẹn dữ liệu** và **không làm sai lệch** các benchmark đã khóa của V1 (`4/30 vs 13/30`) và Thịnh V2 (`28/30 vs 30/30`).
 
-Tuy nhiên, trạng thái nghiệm thu con người (`human_review_status`) của thành viên **Bảo** trong [`bao_fn_review_checklist.csv`](file:///D:/06-Learning/AIA-VINGROUP/learning/day16/labs/K5-L2-Day16-Mau-Nop-Bai-A-E-v02/A/artifacts/bao_fn_review_checklist.csv) hiện vẫn ở mức **`PENDING` trên toàn bộ `292/292` dòng**, và cụm CVAT tại `http://localhost:8080` chỉ là **môi trường trình diễn cục bộ (local demonstration environment)**.
+Bảo đã hoàn tất rà soát thủ công: checklist box-level có **`292/292` dòng `COMPLETE`**, checklist frame-level có **`53/53` dòng `COMPLETE`**. Cụm CVAT tại `http://localhost:8080` là **môi trường cục bộ**; việc đồng bộ lên CVAT online vẫn là bước riêng.
 
 ---
 
@@ -104,11 +104,11 @@ Việc sao lưu–khôi phục Task 72 và tái cấu trúc các tệp XML CVAT 
 
 ---
 
-## 7. Trạng thái Rà soát Thủ công của Bảo (`PENDING` — `292/292` dòng)
+## 7. Trạng thái Rà soát Thủ công của Bảo (`COMPLETE` — `292/292` dòng)
 
 Kiểm tra trực tiếp [`bao_fn_review_checklist.csv`](file:///D:/06-Learning/AIA-VINGROUP/learning/day16/labs/K5-L2-Day16-Mau-Nop-Bai-A-E-v02/A/artifacts/bao_fn_review_checklist.csv) (`293` dòng gồm `1` dòng tiêu đề + `292` dòng dữ liệu):
 
 - **Tổng số ca cần rà soát:** **`292`** (`119` ca `automated_result = RECOVERED` và `173` ca `automated_result = UNRECOVERED`).
 - **Người phụ trách (`reviewer`):** `Bao` (`292/292` dòng).
-- **Trạng thái hiện tại (`human_review_status`):** **`PENDING` trên toàn bộ `292/292` dòng** (cột `comment` hiện đang trống ở tất cả các dòng).
-- **Kết luận QC:** Các bước tự động hóa, khử mảnh vỡ SAHI, bảo toàn benchmark và đồng bộ API 6 Task cục bộ đã hoàn tất và được xác nhận hợp lệ; tuy nhiên, **quy trình kiểm duyệt con người (Human-in-the-Loop QC) chưa đóng** cho tới khi Bảo trực tiếp kiểm tra Task 75 (`T048-03-FALSE-NEGATIVE-REVIEW`) và cập nhật kết quả rà soát vào checklist.
+- **Trạng thái hiện tại (`human_review_status`):** **`COMPLETE` trên toàn bộ `292/292` dòng**; checklist frame-level cũng đã được cập nhật `COMPLETE` cho `53/53` frame.
+- **Kết luận QC:** Bảo xác nhận đã hoàn tất review. Cột `comment` chưa có ghi chú phân loại riêng cho từng box; báo cáo này chỉ ghi nhận trạng thái hoàn tất, không suy diễn kết quả review từng ca. Đồng bộ API 6 task cục bộ đã hoàn tất.
