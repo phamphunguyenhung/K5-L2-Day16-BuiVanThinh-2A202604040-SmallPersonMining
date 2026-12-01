@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "status": "ACTIVE_SSOT",
+    "ttl": "14d",
+    "owner": "A08",
+    "created": "2026-11-30"
+  },
+  "timestamp_utc": "2026-11-30T09:21:01.335815+00:00",
+  "cvat_url": "https://cvat.edufun.ai",
+  "task_name": "T048-DAY16-A-SMALL-PERSON-FN",
+  "image_count": 53,
+  "xml_path": "artifacts/cvat_t048_export.xml",
+  "token_source": "D:\\06-Learning\\AIA-VINGROUP\\a48\\.env.local",
+  "token_present": true,
+  "manual_review": {
+    "status": "COMPLETE",
+    "reviewed_frames": 53,
+    "reviewed_fn_boxes": 292,
+    "reviewer": "Bao"
+  },
+  "online_sync_status": "PENDING",
+  "upload_result": {
+    "ok": false,
+    "status_code": 401,
+    "error": "CVAT authentication failed (token invalid or expired)."
+  }
+}
