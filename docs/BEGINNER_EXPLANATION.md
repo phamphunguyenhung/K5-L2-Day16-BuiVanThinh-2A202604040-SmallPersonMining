@@ -90,4 +90,4 @@ Nếu V1 giống như bản thử nghiệm đầu tiên chứng minh ý tưởng
 | :--- | :--- | :--- |
 | **Bùi Văn Thịnh** *(Trưởng nhóm)* | Dữ liệu, bản quyền & Bộ dữ liệu V2 mới | `200` ảnh `allowed`, tách `40 DEV / 160 POOL`, `0` trùng SHA-256/pHash, bộ dữ liệu V2 mới phải pass **9/9 Data Quality Gate** (`coverage >= 0.20`, `concentration <= 0.35`, `0` trùng V1). |
 | **Phạm Phú Nguyễn Hưng** | Giao thức V1/V2, Chống rò rỉ & Benchmark | Khóa SHA-256 (`783aabb`), V1 đạt `43.33%` vs `13.33%` (`+30 pp`, `3.25×`), V2 chạy **DEV-only** (`assert_dev_only`), khung M38 đo cả `p50_ms` (`24.0 ms` @640, `65.1 ms` @1280) và `FN Recovery`. |
-| **Bảo** | Xuất CVAT XML 1.1, Kiểm chứng mù & Ca sai | Quy trình **kiểm duyệt mù** trên CVAT (`YOLO_PRED`, `SAHI_CANDIDATE`, `MISSED_SMALL_PERSON`), phân biệt FN thật vs FP của miner (`image_id=225670`), mô phỏng `300 ảnh = 3,75 giờ` vs `K=30 = 22,5 phút`. |
+| **Lê Duy Bảo** | Xuất CVAT XML 1.1, Kiểm chứng mù & Ca sai | Quy trình **kiểm duyệt mù** trên CVAT (`GT_PERSON`, `YOLO_PERSON`, `SAHI_PERSON`, `MISSED_SMALL_PERSON`), phân biệt FN thật vs FP của miner (`image_id=225670`), mô phỏng `300 ảnh = 3,75 giờ` vs `K=30 = 22,5 phút`. |

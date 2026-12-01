@@ -116,7 +116,8 @@ expires: never
 
 ### Câu 22: Tại sao `submission.json` hiện giữ `status="partial"` và các bước hoàn tất CVAT còn lại là gì?
 - Khi chạy `src/build_cvat_bundle.py`, bước upload API tự động lên `https://cvat.edufun.ai` trả về **`HTTP 401`** (`CVAT authentication failed`, token trong `.env.local` hết hạn — `artifacts/cvat_upload_status.json`).
-- Do **53 frame** trong `artifacts/cvat_review_frames.csv` vẫn ở trạng thái **`PENDING_BAO_REVIEW`**, nhóm trung thực giữ `status = "partial"`. Thành viên Bảo cần làm mới token CVAT, upload `artifacts/cvat_t048_export.xml`, hoàn tất rà soát mù 53 frame (phân tách `MISSED_SMALL_PERSON` thật và FP của miner), cập nhật MSSV vào `TEAM.md` rồi chuyển `submission.json` sang `completed`.
+- Theo xác nhận của Bảo, hai checklist đã hoàn tất: **53/53 frame** trong `artifacts/cvat_review_frames.csv` và **292/292 box FN** đều ở trạng thái `COMPLETE`. Lần upload online gần nhất được ghi trong `artifacts/cvat_upload_status.json` trả về **`HTTP 401`**; đồng bộ lên `https://cvat.edufun.ai` vẫn chưa hoàn tất.
+- Vì vậy, nhóm giữ `submission.json` ở trạng thái `partial`. Bước tiếp theo là đồng bộ lên server online bằng thông tin xác thực hợp lệ và lưu bằng chứng xác nhận; chỉ chuyển `submission.json` sang `completed` sau khi nghiệm thu đồng bộ.
 
 ---
 

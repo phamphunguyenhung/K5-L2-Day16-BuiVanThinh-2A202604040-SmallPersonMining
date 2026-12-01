@@ -100,8 +100,7 @@ expires: never
   3. `03_proposed_fp_limitation.png` (`image_id=225670`, Rank 6 Proposed, `sahi_score=0.3021`, `gt_persons=0`, `verified=false`) — Ca sai điển hình: `aux_conf=0.25` sinh báo động giả trên chi tiết nền.
   4. `04_dense_crowd_or_tiebreaker.png` (`image_id=95862`, `sahi_score=0.0`, `yolo_person_count=12`, `3` FN nhỏ, `verified=true`) — Bằng chứng Tầng 2 tie-breaker hoạt động hiệu quả ở ảnh đông người.
 - **Trạng thái & Checklist rà soát thủ công của Bảo:**
-  - Upload tự động lên `https://cvat.edufun.ai` gặp **`HTTP 401`** (token `.env.local` hết hạn); 53 frame trong `artifacts/cvat_review_frames.csv` đang ở `PENDING_BAO_REVIEW`, nên `submission.json` giữ trung thực `status="partial"`.
-  - **Checklist bàn giao cho Bảo:** (1) Làm mới token CVAT trong `.env.local`, (2) Upload `artifacts/cvat_t048_export.xml`, (3) Duyệt mù 53 frame phân biệt `MISSED_SMALL_PERSON` thật vs FP của miner (`225670`), (4) Cập nhật `cvat_review_frames.csv` & MSSV vào `TEAM.md`, (5) Đổi `submission.json` → `completed`.
+  - Theo xác nhận của Bảo, hai checklist review đã hoàn tất: **53/53 frame** và **292/292 box FN** ở trạng thái `COMPLETE`.
 
 ---
 

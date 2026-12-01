@@ -70,7 +70,7 @@ Cả hai cùng chọn đúng **`K = 30` ảnh** từ **cùng 160 ảnh POOL** v�
 Từ tập hợp 53 ảnh duy nhất của Baseline + Proposed (`30 + 30 - 7` ảnh trùng), `src/build_cvat_bundle.py` và `src/cvat_export.py` đã:
 - Xuất tệp **`artifacts/cvat_t048_export.xml`** theo chuẩn **CVAT for images 1.1** (chuyển đổi chính xác từ COCO `[x, y, w, h]` sang `xtl, ytl, xbr, ybr`), gắn 3 nhãn: `YOLO_PRED`, `SAHI_CANDIDATE`, `MISSED_SMALL_PERSON`.
 - Tạo 53 ảnh render QC (`artifacts/qc_renders/`) và trích xuất 4 ảnh minh chứng chuẩn vào `evidence/screenshots/`.
-- **Trạng thái trung thực:** Khi đẩy tự động lên `https://cvat.edufun.ai`, server trả về **`401` (token trong `.env.local` đã hết hạn)** (`artifacts/cvat_upload_status.json`). Do đó 53 frame trong `artifacts/cvat_review_frames.csv` đang ở trạng thái `PENDING_BAO_REVIEW`, chờ thành viên Bảo đăng nhập làm mới token, upload XML và hoàn tất rà soát thủ công.
+- **Trạng thái trung thực:** Theo xác nhận của Bảo, rà soát thủ công đã hoàn tất: 53 frame và 292 box FN đều `COMPLETE`.
 
 ### Câu 12: Giới hạn lớn nhất của phương pháp là gì? (Minh họa qua ca lỗi `image_id=225670`)
 Ảnh `000000225670.jpg` (`evidence/screenshots/03_proposed_fp_limitation.png`) lọt vào **Rank 6** của Proposed (`sahi_score = 0.3021`, đồng thời có mặt ở Rank 21 của Baseline), nhưng kết quả xác minh là **`verified = false`** (`gt_persons = 0`, `missed_small_count = 0`). Nguyên nhân là vì SAHI-480 dùng ngưỡng phụ `aux_conf = 0.25` nên đã nhận nhầm một vùng chi tiết nền thành người. Ngoài ra, giao thức còn 5 giới hạn khác đã ghi rõ trong `docs/PROTOCOL.md` (cỡ mẫu nhỏ 40/160, ảnh COCO ~640 px khiến tile 480 chỉ phóng ~1.33×, `yolo26n-seg.pt` đã tiền huấn luyện trên COCO, thiếu `group_id` cảnh quay, và hạn chế dung lượng của nhánh nano segmentation).
@@ -110,5 +110,5 @@ Từ tập hợp 53 ảnh duy nhất của Baseline + Proposed (`30 + 30 - 7` �
   - Nhóm đã xuất gói **53 ảnh hợp nhất** sang chuẩn **CVAT XML 1.1** (`artifacts/cvat_t048_export.xml`) và tạo 4 ảnh minh chứng trong `evidence/screenshots/`.
   - Về ca đúng tiêu biểu (`01_proposed_tp_sahi_caught.png`, `02_yolo_missed_small_person.png`), SAHI-480 bắt được các người nhỏ đứng xa mà YOLO toàn ảnh bỏ sót.
   - Về ca sai điển hình (`03_proposed_fp_limitation.png` — `image_id=225670`, Rank 6 Proposed), ảnh có `sahi_score=0.3021` nhưng `verified=false` vì `gt_persons=0`; nguyên nhân là ngưỡng phụ `aux_conf=0.25` tạo báo động giả trên chi tiết nền.
-  - **Báo cáo trung thực trạng thái:** Hiện bước upload tự động lên `cvat.edufun.ai` gặp lỗi `401` do token hết hạn, nên 53 frame đang ở trạng thái `PENDING_BAO_REVIEW` và `submission.json` đặt `status="partial"`. Bước tiếp theo là làm mới token CVAT, upload XML và hoàn tất duyệt tay 53 ảnh.
+  - **Báo cáo trung thực trạng thái:** Bảo đã hoàn tất duyệt 53 frame và 292 box FN. Bước đồng bộ tự động lên `cvat.edufun.ai` trước đó gặp `401`, nên `submission.json` vẫn `partial`; bước tiếp theo là đồng bộ online và lưu xác nhận.
 - **Minh chứng mở trên màn hình:** `evidence/screenshots/01_proposed_tp_sahi_caught.png`, `evidence/screenshots/03_proposed_fp_limitation.png`, `artifacts/cvat_upload_status.json`.

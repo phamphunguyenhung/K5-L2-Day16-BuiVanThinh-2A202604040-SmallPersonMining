@@ -49,7 +49,7 @@ expires: never
     2. **`02_yolo_missed_small_person.png` (`image_id=282037`):** `sahi_score = 0.8426`, `verified = true` — zoom inset cho thấy rõ **`8` người nhỏ** `< 32 px` không có box xanh dương của YOLO.
     3. **`04_dense_crowd_or_tiebreaker.png` (`image_id=95862`):** `sahi_score = 0.0` nhưng `yolo_person_count = 12` — Tầng 2 tie-breaker kéo ảnh này vào Top-30 và bắt trúng **`3` người nhỏ bị sót**.
     4. **`03_proposed_fp_limitation.png` (`image_id=225670`):** Ca sai điển hình ở **Rank 6 Proposed** (`sahi_score = 0.3021`, `verified = false`, `gt_persons = 0`). Nguyên nhân là khi hạ ngưỡng phụ của SAHI xuống **`aux_conf = 0.25`** (thấp hơn `0.30`), lát cắt phóng to đã nhận nhầm chi tiết nền thành `1` người."
-  - *(4:05–4:30)* "Về trạng thái hiện tại, lệnh đẩy tự động lên `cvat.edufun.ai` gặp mã **`HTTP 401`** do token `.env.local` hết hạn, nên **53 frame** trong `cvat_review_frames.csv` đang chờ duyệt (`PENDING_BAO_REVIEW`) và nhóm giữ trung thực `submission.json` ở trạng thái **`partial`**."
+  - *(4:05–4:30)* "Hiện **6 task (72–77)** đã được import và đối chiếu trên CVAT local. Bảo đã hoàn tất duyệt: **53/53 frame** và **292/292 box FN** đều `COMPLETE`.
 
 ---
 
